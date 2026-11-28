@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
@@ -36,10 +38,16 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Coming soon */}
+      {/* Schedules link */}
       <section className="bg-slate-100 px-6 py-12 text-center">
         <h2 className="text-3xl font-bold">Schedules and Announcements</h2>
-        <p className="mt-3">Practice schedules, game times, and updates are coming soon.</p>
+        <p className="mt-3">Find practice times, game days, and locations.</p>
+        <Link
+          href="/schedules"
+          className="mt-6 inline-block rounded-lg bg-blue-900 px-6 py-3 font-semibold text-white"
+        >
+          View Schedules
+        </Link>
       </section>
 
       {/* Contact */}
