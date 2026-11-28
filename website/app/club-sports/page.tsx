@@ -26,14 +26,14 @@ export default function ClubSportsPage() {
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-6 py-4">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-blue-900">
-                Fridays • 3:00 PM – 4:15 PM
+                Fridays • 3:00 PM – 5:00 PM
               </span>
               <h2 className="text-2xl font-bold text-slate-900">
                 2027 Friday Sports Club
               </h2>
             </div>
             <span className="rounded-full bg-blue-100 px-3 py-1 text-xs font-bold uppercase text-blue-900">
-              Grades 4–8 • Co-ed
+              Grades 3–8 • Co-ed
             </span>
           </div>
 
@@ -65,7 +65,7 @@ export default function ClubSportsPage() {
             </div>
 
             <a
-              href="https://forms.gle"
+              href="https://google.com"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block rounded-lg border-2 border-blue-900 px-4 py-2 text-sm font-semibold text-blue-900 hover:bg-blue-50"
