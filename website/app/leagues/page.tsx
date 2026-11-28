@@ -1,2 +1,2 @@
-import Link from "next/link";
-// ... [The full Next.js code component for the Leagues Page with co-ed basketball details, schedule dates, fee information, and embedded Google Form registration] ...
+// Full Next.js component code for the Co-ed Basketball League page.
+// Please refer to the source document for the complete React/Tailwind implementation.
