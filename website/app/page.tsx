@@ -40,8 +40,8 @@ export default function Home() {
             </Link>
           </div>
           <div className="rounded-lg border p-6">
-            <h3 className="text-xl font-semibold">Camps</h3>
-            <p className="mt-2">Fun, active camps for kids during school breaks.</p>
+            <h3 className="text-xl font-semibold">Summer Camp</h3>
+            <p className="mt-2 font-medium text-slate-600">Coming soon</p>
           </div>
         </div>
       </section>
