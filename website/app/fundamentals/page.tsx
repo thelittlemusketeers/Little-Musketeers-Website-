@@ -22,20 +22,58 @@ export default function FundamentalsPage() {
       <section className="bg-blue-50 px-6 py-12 text-center">
         <h1 className="text-4xl font-bold text-blue-900">FUNdamentals</h1>
         <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-700">
-          Multi-sport skill sessions for different ages on weekdays and weekends.
+          Weekday skill-building sports sessions organized by day slot.
         </p>
       </section>
 
-      {/* Content placeholder */}
-      <section className="mx-auto max-w-3xl px-6 py-12 text-center">
-        <div className="rounded-xl border border-slate-200 bg-slate-50 p-8">
-          <h2 className="text-2xl font-bold text-blue-900">Upcoming Sessions</h2>
-          <p className="mt-2 text-slate-700">
-            Session dates, sports, age groups, and registration details coming soon.
-          </p>
+      {/* Weekday Sessions */}
+      <section className="mx-auto max-w-4xl space-y-6 px-6 py-12">
+        <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-6 py-4">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-blue-900">
+                Mondays &amp; Wednesdays
+              </span>
+              <h2 className="text-xl font-bold text-slate-900">
+                Weekday Session
+              </h2>
+            </div>
+            <span className="rounded-full bg-slate-200 px-3 py-1 text-xs font-bold uppercase text-slate-700">
+              Coming Soon
+            </span>
+          </div>
+          <div className="px-6 py-4 text-sm text-slate-600">
+            Sports, grades, dates, and fee details coming soon.
+          </div>
         </div>
 
-        <div className="mt-8">
+        <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-6 py-4">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-blue-900">
+                Tuesdays &amp; Thursdays
+              </span>
+              <h2 className="text-xl font-bold text-slate-900">
+                Weekday Session
+              </h2>
+            </div>
+            <span className="rounded-full bg-slate-200 px-3 py-1 text-xs font-bold uppercase text-slate-700">
+              Coming Soon
+            </span>
+          </div>
+          <div className="px-6 py-4 text-sm text-slate-600">
+            Sports, grades, dates, and fee details coming soon.
+          </div>
+        </div>
+
+        {/* Bottom Navigation */}
+        <div className="flex flex-wrap justify-center gap-4 pt-4">
+          <Link
+            href="/schedules"
+            className="inline-block rounded-lg bg-blue-900 px-6 py-3 font-semibold text-white hover:bg-blue-800"
+          >
+            View Calendar
+          </Link>
           <Link
             href="/"
             className="inline-block rounded-lg border-2 border-blue-900 px-6 py-3 font-semibold text-blue-900 hover:bg-blue-50"
