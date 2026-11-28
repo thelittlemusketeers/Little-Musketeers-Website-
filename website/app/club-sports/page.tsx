@@ -65,7 +65,7 @@ export default function ClubSportsPage() {
             </div>
 
             <a
-              href="https://google.com"
+              href="https://docs.google.com/forms/d/e/1FAIpQLScaUGJQDBZctIC1RY9M80cnLtE_BYH6WY5yNz20zUz88SpDdA/viewform?usp=header"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block rounded-lg border-2 border-blue-900 px-4 py-2 text-sm font-semibold text-blue-900 hover:bg-blue-50"
