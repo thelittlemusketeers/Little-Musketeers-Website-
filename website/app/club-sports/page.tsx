@@ -70,7 +70,7 @@ export default function ClubSportsPage() {
               rel="noopener noreferrer"
               className="inline-block rounded-lg border-2 border-blue-900 px-4 py-2 text-sm font-semibold text-blue-900 hover:bg-blue-50"
             >
-              Volunteer Coach Sign-Up
+              Register Now
             </a>
           </div>
         </div>

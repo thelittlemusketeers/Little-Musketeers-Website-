@@ -177,7 +177,7 @@ export default function LeaguesPage() {
             complete the online registration form.
           </p>
           <a
-            href="https://google.com"
+            href="https://docs.google.com/forms/d/e/1FAIpQLScH-9pLjw4g1N5lBIDBJt73JUYKxnf_hy-ZiROr3AbZNWv4wg/viewform?usp=header"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-5 inline-block rounded-lg bg-blue-900 px-8 py-3 font-semibold text-white hover:bg-blue-800"
