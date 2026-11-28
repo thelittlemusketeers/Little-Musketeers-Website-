@@ -1,58 +1,69 @@
 import Link from "next/link";
 
-export default function LeaguesPage() {
+export default function Home() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
       {/* Top bar */}
       <header className="bg-blue-900 px-6 py-4 text-white">
-        <div className="mx-auto flex max-w-4xl items-center justify-between">
-          <Link href="/" className="text-2xl font-bold hover:opacity-90">
-            Little Musketeers Sports
-          </Link>
-          <Link
-            href="/"
-            className="text-sm font-medium text-blue-100 hover:text-white"
-          >
-            ← Back to Home
-          </Link>
-        </div>
+        <h1 className="text-2xl font-bold">Little Musketeers Sports</h1>
       </header>
 
-      {/* Page title */}
-      <section className="bg-blue-50 px-6 py-12 text-center">
-        <h1 className="text-4xl font-bold text-blue-900">Leagues</h1>
-        <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-700">
-          Team play for different ages and skill levels. Register below to join!
+      {/* Welcome section */}
+      <section className="bg-blue-50 px-6 py-16 text-center">
+        <h2 className="text-4xl font-bold text-blue-900">
+          Youth Sports for Every Musketeer
+        </h2>
+        <p className="mx-auto mt-4 max-w-2xl text-lg">
+          After-school athletics, camps, and leagues for children from PK4
+          through middle school. Everything parents need, in one place.
         </p>
       </section>
 
-      {/* Registration Section */}
-      <section className="mx-auto max-w-3xl px-6 py-12 text-center">
-        <div className="rounded-xl border border-slate-200 bg-slate-50 p-8 shadow-sm">
-          <h2 className="text-2xl font-bold text-blue-900">
-            League Registration
-          </h2>
-          <p className="mx-auto mt-3 max-w-xl text-slate-700">
-            Complete our quick online registration form to reserve your child&apos;s
-            https://forms.gle/j92NfwyWjEG9Wme8A
-          </p>
-          <a
-            href="YOUR_GOOGLE_FORM_LINK_HERE"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-6 inline-block rounded-lg bg-blue-900 px-8 py-3 font-semibold text-white hover:bg-blue-800"
-          >
-            Register Now (Google Form)
-          </a>
+      {/* Programs */}
+      <section className="px-6 py-12">
+        <h2 className="mb-6 text-center text-3xl font-bold">Our Programs</h2>
+        <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-3">
+          <div className="rounded-lg border p-6">
+            <h3 className="text-xl font-semibold">After-School Athletics</h3>
+            <p className="mt-2">Sports and activities right after the school day.</p>
+          </div>
+          <div className="flex flex-col justify-between rounded-lg border p-6">
+            <div>
+              <h3 className="text-xl font-semibold">Leagues</h3>
+              <p className="mt-2">Team play for different ages and skill levels.</p>
+            </div>
+            <Link
+              href="/leagues"
+              className="mt-4 inline-block rounded-lg bg-blue-900 px-4 py-2 text-center text-sm font-semibold text-white hover:bg-blue-800"
+            >
+              View Leagues
+            </Link>
+          </div>
+          <div className="rounded-lg border p-6">
+            <h3 className="text-xl font-semibold">Camps</h3>
+            <p className="mt-2">Fun, active camps for kids during school breaks.</p>
+          </div>
         </div>
+      </section>
 
-        {/* Back button */}
-        <div className="mt-8">
+      {/* Schedules and announcements links */}
+      <section className="bg-slate-100 px-6 py-12 text-center">
+        <h2 className="text-3xl font-bold">Schedules and Announcements</h2>
+        <p className="mt-3">
+          Find practice times, game days, locations, and the latest updates.
+        </p>
+        <div className="mt-6 flex flex-wrap justify-center gap-4">
           <Link
-            href="/"
+            href="/schedules"
+            className="inline-block rounded-lg bg-blue-900 px-6 py-3 font-semibold text-white"
+          >
+            View Schedules
+          </Link>
+          <Link
+            href="/announcements"
             className="inline-block rounded-lg border-2 border-blue-900 px-6 py-3 font-semibold text-blue-900"
           >
-            Back to Home
+            View Announcements
           </Link>
         </div>
       </section>
