@@ -34,7 +34,7 @@ export default function LeaguesPage() {
         </h1>
         <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-700">
           We are excited to continue our Co-ed Basketball League for students in
-          Grades 1–4. This program focuses on skill development, teamwork, and
+          Grades 1–4. This program will focus on skill development, teamwork, and
           game understanding in a positive and structured environment.
         </p>
       </section>
@@ -44,10 +44,10 @@ export default function LeaguesPage() {
         <div className="flex flex-col items-center justify-between gap-4 rounded-xl border border-amber-300 bg-amber-50 px-6 py-4 sm:flex-row">
           <div>
             <p className="text-sm font-bold uppercase tracking-wide text-amber-900">
-              We Need Coaches!
+              We Need Coaches
             </p>
             <p className="text-sm text-amber-800">
-              Interested in volunteering as a parent coach? Fill out our quick coaching form.
+              Interested in coaching? Fill out the coaching volunteer form.
             </p>
           </div>
           <a
@@ -67,16 +67,17 @@ export default function LeaguesPage() {
               Program Structure
             </h2>
             <p className="mt-2 text-xs text-slate-600">
-              If enrollment allows, we will organize into two divisions:
+              If enrollment allows, we will organize the program into two divisions:
             </p>
             <ul className="mt-2 space-y-1 text-sm text-slate-800">
               <li><strong>Division 1:</strong> 1st &amp; 2nd Grade</li>
               <li><strong>Division 2:</strong> 3rd &amp; 4th Grade</li>
             </ul>
             <p className="mt-3 text-xs text-slate-600">
-              If enrollment is limited, grades may be combined to create balanced
-              teams. If participation numbers are too low to support a league,
-              the program will begin with structured training sessions and scrimmages.
+              If enrollment is limited, we may combine grades to create balanced
+              teams and provide a competitive experience for all participants. If
+              participation numbers are too low to support a league, the program
+              will begin with structured basketball training sessions and scrimmages.
             </p>
           </div>
 
@@ -98,6 +99,9 @@ export default function LeaguesPage() {
             <p className="mt-2 text-sm text-slate-700">
               Check payable to <strong>Variable Y Sports</strong> or{" "}
               <strong>Zelle Variable</strong>.
+            </p>
+            <p className="mt-3 text-xs font-semibold text-blue-900">
+              Coach Surita
             </p>
           </div>
         </div>
@@ -130,7 +134,7 @@ export default function LeaguesPage() {
               <li>Basketball fundamentals and skill development</li>
               <li>Dribbling, passing, shooting, and defense</li>
               <li>Small-sided scrimmages</li>
-              <li>Coaches observe players to help create balanced teams</li>
+              <li>Coaches will observe players to help create balanced teams</li>
             </ul>
           </div>
 
@@ -159,21 +163,18 @@ export default function LeaguesPage() {
           </div>
         </div>
 
-        {/* Player Registration Box */}
+        {/* On-Page Payment & Contact Info (No Google Redirect) */}
         <div className="rounded-xl border border-blue-200 bg-blue-50 px-6 py-8 text-center">
-          <h2 className="text-2xl font-bold text-blue-900">Register Here</h2>
-          <p className="mx-auto mt-2 max-w-xl text-sm text-slate-700">
-            Questions? Contact <strong>Coach Surita</strong>. Click below to
-            complete the online player registration form.
+          <h2 className="text-2xl font-bold text-blue-900">
+            Program Fee &amp; Registration Info
+          </h2>
+          <p className="mx-auto mt-2 max-w-xl text-base text-slate-800">
+            <strong>Program Fee: $175</strong> — Check payable to{" "}
+            <strong>Variable Y Sports</strong> or <strong>Zelle Variable</strong>.
           </p>
-          <a
-            href="https://google.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-5 inline-block rounded-lg bg-blue-900 px-8 py-3 font-semibold text-white hover:bg-blue-800"
-          >
-            Register Now
-          </a>
+          <p className="mt-2 text-sm font-semibold text-blue-900">
+            Questions? Contact Coach Surita
+          </p>
         </div>
 
         <div className="flex flex-wrap justify-center gap-4 pt-2">
