@@ -1,49 +1,104 @@
 import Link from "next/link";
 
-const schedule = [
-  { day: "Monday", time: "3:30 PM", activity: "Basketball Practice", location: "School Gym" },
-  { day: "Wednesday", time: "3:30 PM", activity: "Soccer Practice", location: "Back Field" },
-  { day: "Friday", time: "4:00 PM", activity: "Game Day", location: "To be announced" },
+const basketballSessions = [
+  {
+    day: "Wednesday",
+    date: "December 2",
+    time: "5:00 PM – 5:40 PM",
+  },
+  {
+    day: "Monday",
+    date: "December 7",
+    time: "5:00 PM – 5:40 PM",
+  },
+  {
+    day: "Wednesday",
+    date: "December 9",
+    time: "5:00 PM – 5:40 PM",
+  },
+  {
+    day: "Monday",
+    date: "December 14",
+    time: "5:00 PM – 5:40 PM",
+  },
 ];
 
 export default function SchedulesPage() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
+      {/* Top bar */}
       <header className="bg-blue-900 px-6 py-4 text-white">
-        <h1 className="text-2xl font-bold">Little Musketeers Sports</h1>
+        <div className="mx-auto flex max-w-4xl items-center justify-between">
+          <Link href="/" className="text-2xl font-bold hover:opacity-90">
+            Little Musketeers Sports
+          </Link>
+          <Link
+            href="/"
+            className="text-sm font-medium text-blue-100 hover:text-white"
+          >
+            ← Back to Home
+          </Link>
+        </div>
       </header>
 
-      <section className="mx-auto max-w-3xl px-6 py-12">
-        <Link href="/" className="text-blue-900 underline">
-          ← Back to Home
-        </Link>
-
-        <h2 className="mt-6 text-3xl font-bold">Practice and Game Schedule</h2>
-        <p className="mt-2 text-slate-600">
-          These are example times only. Real schedules will go here.
+      {/* Page title */}
+      <section className="bg-blue-50 px-6 py-12 text-center">
+        <h1 className="text-4xl font-bold text-blue-900">Schedules</h1>
+        <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-700">
+          Upcoming session dates and times for Little Musketeers Sports.
         </p>
+      </section>
 
-        <div className="mt-8 overflow-x-auto">
-          <table className="w-full border-collapse text-left">
-            <thead className="bg-blue-50">
-              <tr>
-                <th className="border p-3">Day</th>
-                <th className="border p-3">Time</th>
-                <th className="border p-3">Activity</th>
-                <th className="border p-3">Location</th>
-              </tr>
-            </thead>
-            <tbody>
-              {schedule.map((item) => (
-                <tr key={item.day + item.activity}>
-                  <td className="border p-3">{item.day}</td>
-                  <td className="border p-3">{item.time}</td>
-                  <td className="border p-3">{item.activity}</td>
-                  <td className="border p-3">{item.location}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+      {/* Basketball Schedule Card */}
+      <section className="mx-auto max-w-3xl px-6 py-12">
+        <div className="overflow-hidden rounded-xl border border-slate-200 shadow-sm">
+          {/* Program Header */}
+          <div className="border-b border-slate-200 bg-slate-50 px-6 py-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-2xl font-bold text-blue-900">Basketball</h2>
+              <span className="rounded-full bg-blue-100 px-3 py-1 text-sm font-semibold text-blue-900">
+                Grades PK4 &amp; Kindergarten
+              </span>
+            </div>
+            <p className="mt-1 text-sm text-slate-600">
+              All sessions run from 5:00 PM – 5:40 PM
+            </p>
+          </div>
+
+          {/* Session Rows */}
+          <div className="divide-y divide-slate-200 bg-white">
+            {basketballSessions.map((session) => (
+              <div
+                key={session.date}
+                className="flex flex-col justify-between gap-2 px-6 py-4 sm:flex-row sm:items-center"
+              >
+                <div>
+                  <span className="font-semibold text-slate-900">
+                    {session.day}, {session.date}
+                  </span>
+                </div>
+                <div className="text-sm font-medium text-slate-700">
+                  {session.time}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Bottom Navigation */}
+        <div className="mt-8 flex flex-wrap justify-center gap-4">
+          <Link
+            href="/announcements"
+            className="inline-block rounded-lg bg-blue-900 px-6 py-3 font-semibold text-white"
+          >
+            View Announcements
+          </Link>
+          <Link
+            href="/"
+            className="inline-block rounded-lg border-2 border-blue-900 px-6 py-3 font-semibold text-blue-900"
+          >
+            Back to Home
+          </Link>
         </div>
       </section>
     </main>
