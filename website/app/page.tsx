@@ -14,7 +14,7 @@ export default function Home() {
           Youth Sports for Every Musketeer
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-lg">
-          After-school athletics, camps, and leagues for children from PK4
+          FUNdamentals skill sessions, camps, and leagues for children from PK4
           through middle school. Everything parents need, in one place.
         </p>
       </section>
@@ -23,9 +23,20 @@ export default function Home() {
       <section className="px-6 py-12">
         <h2 className="mb-6 text-center text-3xl font-bold">Our Programs</h2>
         <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-3">
-          <div className="rounded-lg border p-6">
-            <h3 className="text-xl font-semibold">After-School Athletics</h3>
-            <p className="mt-2">Sports and activities right after the school day.</p>
+          <div className="flex flex-col justify-between rounded-lg border p-6">
+            <div>
+              <h3 className="text-xl font-semibold">FUNdamentals</h3>
+              <p className="mt-2">
+                Multi-sport skill sessions for different ages on weekdays and
+                weekends.
+              </p>
+            </div>
+            <Link
+              href="/fundamentals"
+              className="mt-4 inline-block rounded-lg bg-blue-900 px-4 py-2 text-center text-sm font-semibold text-white hover:bg-blue-800"
+            >
+              View FUNdamentals
+            </Link>
           </div>
           <div className="flex flex-col justify-between rounded-lg border p-6">
             <div>
@@ -46,25 +57,44 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Schedules and announcements links */}
-      <section className="bg-slate-100 px-6 py-12 text-center">
-        <h2 className="text-3xl font-bold">Schedules and Announcements</h2>
-        <p className="mt-3">
-          Find practice times, game days, locations, and the latest updates.
-        </p>
-        <div className="mt-6 flex flex-wrap justify-center gap-4">
-          <Link
-            href="/schedules"
-            className="inline-block rounded-lg bg-blue-900 px-6 py-3 font-semibold text-white"
-          >
-            View Schedules
-          </Link>
-          <Link
-            href="/announcements"
-            className="inline-block rounded-lg border-2 border-blue-900 px-6 py-3 font-semibold text-blue-900"
-          >
-            View Announcements
-          </Link>
+      {/* Separated Calendar and Announcements */}
+      <section className="bg-slate-100 px-6 py-12">
+        <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-2">
+          {/* Calendar Card */}
+          <div className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+            <div>
+              <h2 className="text-2xl font-bold text-blue-900">Calendar</h2>
+              <p className="mt-2 text-slate-700">
+                View practice dates, game days, and session times.
+              </p>
+            </div>
+            <div className="mt-6">
+              <Link
+                href="/schedules"
+                className="inline-block rounded-lg bg-blue-900 px-6 py-3 font-semibold text-white hover:bg-blue-800"
+              >
+                View Calendar
+              </Link>
+            </div>
+          </div>
+
+          {/* Announcements Card */}
+          <div className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+            <div>
+              <h2 className="text-2xl font-bold text-blue-900">Announcements</h2>
+              <p className="mt-2 text-slate-700">
+                Check weather updates, schedule changes, and important parent notices.
+              </p>
+            </div>
+            <div className="mt-6">
+              <Link
+                href="/announcements"
+                className="inline-block rounded-lg border-2 border-blue-900 px-6 py-3 font-semibold text-blue-900 hover:bg-blue-50"
+              >
+                View Announcements
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
     </main>

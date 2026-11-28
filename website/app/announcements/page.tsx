@@ -1,60 +1,94 @@
 import Link from "next/link";
 
-const announcements = [
-  {
-    date: "Dec 1",
-    type: "Cancellation",
-    title: "Practice canceled due to weather",
-    message: "Monday's outdoor practice is canceled because of rain. We will update you about makeup times.",
-  },
-  {
-    date: "Nov 28",
-    type: "Update",
-    title: "Game time change",
-    message: "Friday's game now starts at 4:30 PM instead of 4:00 PM.",
-  },
-  {
-    date: "Nov 25",
-    type: "Info",
-    title: "Registration is open",
-    message: "Spring season registration is now open. Contact us with any questions.",
-  },
-];
-
 export default function AnnouncementsPage() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
+      {/* Top bar */}
       <header className="bg-blue-900 px-6 py-4 text-white">
-        <h1 className="text-2xl font-bold">Little Musketeers Sports</h1>
+        <div className="mx-auto flex max-w-4xl items-center justify-between">
+          <Link href="/" className="text-2xl font-bold hover:opacity-90">
+            Little Musketeers Sports
+          </Link>
+          <Link
+            href="/"
+            className="text-sm font-medium text-blue-100 hover:text-white"
+          >
+            ← Back to Home
+          </Link>
+        </div>
       </header>
 
-      <section className="mx-auto max-w-3xl px-6 py-12">
-        <Link href="/" className="text-blue-900 underline">
-          ← Back to Home
-        </Link>
-
-        <h2 className="mt-6 text-3xl font-bold">Announcements</h2>
-        <p className="mt-2 text-slate-600">
-          These are example announcements only. Real updates will go here.
+      {/* Page title */}
+      <section className="bg-blue-50 px-6 py-12 text-center">
+        <h1 className="text-4xl font-bold text-blue-900">Announcements</h1>
+        <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-700">
+          Latest program updates, registration notices, and important reminders
+          for families.
         </p>
+      </section>
 
-        <div className="mt-8 space-y-4">
-          {announcements.map((item) => (
-            <div
-              key={item.date + item.title}
-              className={
-                item.type === "Cancellation"
-                  ? "rounded-lg border-l-4 border-red-600 bg-red-50 p-5"
-                  : "rounded-lg border-l-4 border-blue-900 bg-blue-50 p-5"
-              }
+      {/* Announcements List */}
+      <section className="mx-auto max-w-3xl space-y-6 px-6 py-12">
+        {/* Featured Basketball League Announcement */}
+        <article className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="rounded-full bg-blue-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-blue-900">
+              Registration Open
+            </span>
+            <span className="text-sm text-slate-500">Coach Surita</span>
+          </div>
+
+          <h2 className="mt-4 text-2xl font-bold text-blue-900">
+            Co-ed Basketball League (Grades 1–4)
+          </h2>
+
+          <p className="mt-3 text-slate-700">
+            Registration is now open for our Saturday Co-ed Basketball League
+            focused on skill development, teamwork, and game understanding in a
+            positive, structured environment.
+          </p>
+
+          {/* Key Highlights */}
+          <ul className="mt-5 space-y-2 rounded-lg bg-slate-50 p-4 text-sm text-slate-800">
+            <li>
+              <strong>Season Dates:</strong> Saturdays, January 30 – March 20
+              (opens with Training Camp on Jan. 30)
+            </li>
+            <li>
+              <strong>Session Times:</strong> 9:00 AM (Grades 1 &amp; 2) &nbsp;|&nbsp;
+              10:00 AM (Grades 3 &amp; 4)
+            </li>
+            <li>
+              <strong>Program Fee:</strong> $175 (Check payable to Variable Y
+              Sports or Zelle Variable)
+            </li>
+          </ul>
+
+          {/* Direct link to Leagues page */}
+          <div className="mt-6">
+            <Link
+              href="/leagues"
+              className="inline-block rounded-lg bg-blue-900 px-6 py-3 text-sm font-semibold text-white hover:bg-blue-800"
             >
-              <p className="text-sm font-semibold text-slate-600">
-                {item.date} · {item.type}
-              </p>
-              <h3 className="mt-1 text-xl font-semibold">{item.title}</h3>
-              <p className="mt-2">{item.message}</p>
-            </div>
-          ))}
+              View Full League Details &amp; Register →
+            </Link>
+          </div>
+        </article>
+
+        {/* Bottom Navigation */}
+        <div className="flex flex-wrap justify-center gap-4 pt-4">
+          <Link
+            href="/schedules"
+            className="inline-block rounded-lg bg-blue-900 px-6 py-3 font-semibold text-white hover:bg-blue-800"
+          >
+            View Calendar
+          </Link>
+          <Link
+            href="/"
+            className="inline-block rounded-lg border-2 border-blue-900 px-6 py-3 font-semibold text-blue-900 hover:bg-blue-50"
+          >
+            Back to Home
+          </Link>
         </div>
       </section>
     </main>
