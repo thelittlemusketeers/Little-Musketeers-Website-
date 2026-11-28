@@ -1,0 +1,53 @@
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-white text-slate-900">
+      {/* Top bar */}
+      <header className="bg-blue-900 px-6 py-4 text-white">
+        <h1 className="text-2xl font-bold">Little Musketeers Sports</h1>
+      </header>
+
+      {/* Welcome section */}
+      <section className="bg-blue-50 px-6 py-16 text-center">
+        <h2 className="text-4xl font-bold text-blue-900">
+          Youth Sports for Every Musketeer
+        </h2>
+        <p className="mx-auto mt-4 max-w-2xl text-lg">
+          After-school athletics, camps, and leagues for children from PK4
+          through middle school. Everything parents need, in one place.
+        </p>
+      </section>
+
+      {/* Programs */}
+      <section className="px-6 py-12">
+        <h2 className="mb-6 text-center text-3xl font-bold">Our Programs</h2>
+        <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-3">
+          <div className="rounded-lg border p-6">
+            <h3 className="text-xl font-semibold">After-School Athletics</h3>
+            <p className="mt-2">Sports and activities right after the school day.</p>
+          </div>
+          <div className="rounded-lg border p-6">
+            <h3 className="text-xl font-semibold">Leagues</h3>
+            <p className="mt-2">Team play for different ages and skill levels.</p>
+          </div>
+          <div className="rounded-lg border p-6">
+            <h3 className="text-xl font-semibold">Camps</h3>
+            <p className="mt-2">Fun, active camps for kids during school breaks.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Coming soon */}
+      <section className="bg-slate-100 px-6 py-12 text-center">
+        <h2 className="text-3xl font-bold">Schedules and Announcements</h2>
+        <p className="mt-3">Practice schedules, game times, and updates are coming soon.</p>
+      </section>
+
+      {/* Contact */}
+      <footer className="bg-blue-900 px-6 py-8 text-center text-white">
+        <h2 className="text-xl font-bold">Contact Us</h2>
+        <p className="mt-2">variableysports@gmail.com</p>
+        <p>786-575-8319</p>
+      </footer>
+    </main>
+  );
+}
