@@ -12,17 +12,16 @@ export default function Home() {
         </div>
       </header>
 
-      {/* Welcome section */}
-      <section className="border-b border-slate-200 bg-slate-100 px-6 py-16 text-center">
-        <h2 className="text-4xl font-extrabold text-emerald-950">
-          Youth Sports for Every Musketeer
-        </h2>
-        <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
-          FUNdamentals, club sports, leagues, and summer camp for children from
-          PK4 through middle school. Everything parents need, in one place.
-        </p>
-      </section>
-
+         {/* Welcome section */}
+   <section className="border-b border-slate-200 bg-slate-100 px-6 py-16 text-center">
+     <h2 className="text-4xl font-extrabold text-emerald-950">
+       Youth Sports for Every Musketeer
+     </h2>
+     <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
+       FUNdamentals, club sports, leagues, and summer camp for children from
+       PK4 through middle school. Everything parents need, in one place.
+     </p>
+   </section>
       {/* 4 Programs Grid */}
       <section className="px-6 py-12">
         <h2 className="mb-6 text-center text-3xl font-bold text-emerald-950">
