@@ -10,7 +10,7 @@ const schedule = [
   { date: "Saturday, March 13", title: "Game Day #4" },
   {
     date: "Saturday, March 20",
-    title: "Final Game Day, Championship & Medals (2 Games)",
+    title: "Final Game Day, Championship & Medals",
   },
 ];
 
