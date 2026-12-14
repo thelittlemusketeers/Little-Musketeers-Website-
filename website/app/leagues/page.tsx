@@ -82,17 +82,6 @@ export default function LeaguesPage() {
               <strong className="text-slate-900">$175</strong> — Check payable to
               Variable Y Sports or Zelle Variable.
             </p>
-            <p className="mt-2 text-sm text-slate-600">
-              Volunteer coaches needed (Fingerprints &amp; Virtus Online
-              required)!{" "}
-              <a
-                href="https://docs.google.com/forms/d/e/1FAIpQLScT4pQaABX2XnQa8oQZoLTn4ju6YxXzTesjSfntrKMVecuiDg/viewform?usp=header"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-semibold text-blue-900 underline hover:text-blue-700"
-              >
-                Sign up to coach here
-              </a>
               .
             </p>
           </div>
