@@ -14,17 +14,6 @@ const schedule = [
   },
 ];
 
-const HOST = ["docs", "google", "com"].join(".");
-const BASE = "https://" + HOST + "/forms/d/e/";
-
-const COACH_ID =
-  "1FAIpQLScT4pQaABX2XnQa8oQZoLTn4" + "ju6YxXzTesjSfntrKMVecuiDg";
-const PLAYER_ID =
-  "1FAIpQLScH-9pLjw4g1N5lBIDBJt73" + "JUYKxnf_hy-ZiROr3AbZNWv4wg";
-
-const COACH_FORM_URL = BASE + COACH_ID + "/viewform?usp=header";
-const PLAYER_FORM_EMBED_URL = BASE + PLAYER_ID + "/viewform?embedded=true";
-
 export default function LeaguesPage() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
@@ -97,7 +86,7 @@ export default function LeaguesPage() {
               Volunteer coaches needed (Fingerprints &amp; Virtus Online
               required)!{" "}
               <a
-                href={COACH_FORM_URL}
+                href="https://docs.google.com/forms/d/e/1FAIpQLScT4pQaABX2XnQa8oQZoLTn4ju6YxXzTesjSfntrKMVecuiDg/viewform?usp=header"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold text-blue-900 underline hover:text-blue-700"
@@ -133,7 +122,7 @@ export default function LeaguesPage() {
         </h2>
         <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
           <iframe
-            src={PLAYER_FORM_EMBED_URL}
+            src="https://docs.google.com/forms/d/e/1FAIpQLScH-9pLjw4g1N5lBIDBJt73JUYKxnf_hy-ZiROr3AbZNWv4wg/viewform?usp=header"
             width="100%"
             height="1450"
             frameBorder="0"
