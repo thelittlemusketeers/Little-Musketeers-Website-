@@ -94,7 +94,7 @@ export default function LeaguesPage() {
             <h2 className="text-lg font-bold text-emerald-950">Program Fee</h2>
             <p className="mt-3 text-sm text-slate-600">
               <strong className="text-slate-900">$175</strong> — Pay online via
-              Card or Apple Pay, or bring a check payable to Variable Y Sports.
+              Card or Apple Pay.
             </p>
             <a
               href={SQUARE_PAYMENT_URL}
