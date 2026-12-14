@@ -14,7 +14,7 @@ const schedule = [
   },
 ];
 
-const SQUARE_PAYMENT_URL = "PASTE_YOUR_SQUARE_LINK_HERE";
+const SQUARE_PAYMENT_URL = "https://square.link/u/GQuWxfna";
 
 export default function LeaguesPage() {
   return (
