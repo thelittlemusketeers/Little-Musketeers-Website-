@@ -14,6 +14,14 @@ const schedule = [
   },
 ];
 
+const COACH_FORM_URL =
+  "https://docs.google.com/forms/d/e/" +
+  "1FAIpQLScT4pQaABX2XnQa8oQZoLTn4ju6YxXzTesjSfntrKMVecuiDg/viewform?usp=header";
+
+const PLAYER_FORM_EMBED_URL =
+  "https://docs.google.com/forms/d/e/" +
+  "1FAIpQLScH-9pLjw4g1N5lBIDBJt73JUYKxnf_hy-ZiROr3AbZNWv4wg/viewform?embedded=true";
+
 export default function LeaguesPage() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
@@ -82,10 +90,11 @@ export default function LeaguesPage() {
               <strong className="text-slate-900">$175</strong> — Check payable to
               Variable Y Sports or Zelle Variable.
             </p>
-            <p className="https://docs.google.com/forms/d/e/1FAIpQLScT4pQaABX2XnQa8oQZoLTn4ju6YxXzTesjSfntrKMVecuiDg/viewform?usp=header">
-              Volunteer coaches needed!{" "}
+            <p className="mt-2 text-sm text-slate-600">
+              Volunteer coaches needed (Fingerprints &amp; Virtus Online
+              required)!{" "}
               <a
-                href="https://forms.gle"
+                href={COACH_FORM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold text-blue-900 underline hover:text-blue-700"
@@ -121,7 +130,7 @@ export default function LeaguesPage() {
         </h2>
         <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
           <iframe
-            src="https://google.com"
+            src={PLAYER_FORM_EMBED_URL}
             width="100%"
             height="1450"
             frameBorder="0"
