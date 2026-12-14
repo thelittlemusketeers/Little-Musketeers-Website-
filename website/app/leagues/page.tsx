@@ -82,7 +82,7 @@ export default function LeaguesPage() {
               <strong className="text-slate-900">$175</strong> — Check payable to
               Variable Y Sports or Zelle Variable.
             </p>
-            <p className="mt-2 text-sm text-slate-600">
+            <p className="https://docs.google.com/forms/d/e/1FAIpQLScT4pQaABX2XnQa8oQZoLTn4ju6YxXzTesjSfntrKMVecuiDg/viewform?usp=header">
               Volunteer coaches needed!{" "}
               <a
                 href="https://forms.gle"
