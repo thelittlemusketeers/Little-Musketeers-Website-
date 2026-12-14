@@ -82,7 +82,6 @@ export default function LeaguesPage() {
               <strong className="text-slate-900">$175</strong> — Check payable to
               Variable Y Sports or Zelle Variable.
             </p>
-              .
             </p>
           </div>
         </div>
