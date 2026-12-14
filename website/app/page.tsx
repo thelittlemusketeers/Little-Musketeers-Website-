@@ -15,11 +15,10 @@ export default function Home() {
          {/* Welcome section */}
    <section className="border-b border-slate-200 bg-slate-100 px-6 py-16 text-center">
      <h2 className="text-4xl font-extrabold text-emerald-950">
-       Youth Sports for Every Musketeer
+        Find Your Game. Build Your Skills.
      </h2>
      <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
-       FUNdamentals, club sports, leagues, and summer camp for children from
-       PK4 through middle school. Everything parents need, in one place.
+Little Musketeers Sports creates opportunities for students in PK3 through Grade 8 to discover sports, develop athletic skills, build confidence, and experience the excitement of being part of a team.
      </p>
    </section>
       {/* 4 Programs Grid */}
