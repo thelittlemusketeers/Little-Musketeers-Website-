@@ -139,7 +139,7 @@ export default function LeaguesPage() {
         </div>
         <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
           <iframe
-            src="PASTE_PLAYER_FORM_LINK_HERE"
+            src="https://docs.google.com/forms/d/e/1FAIpQLScH-9pLjw4g1N5lBIDBJt73JUYKxnf_hy-ZiROr3AbZNWv4wg/viewform?usp=header"
             width="100%"
             height="1450"
             frameBorder="0"
