@@ -3,40 +3,40 @@ import Link from "next/link";
 export default function FundamentalsPage() {
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900">
-      {/* Top bar: Warm Gold with Deep Forest Green Border (Inverted) */}
-      <header className="border-b-4 border-emerald-900 bg-amber-400 px-6 py-4 text-emerald-950">
+      {/* Top bar: Calm Charcoal Grey with Subtle Gold Trim */}
+      <header className="border-b-4 border-amber-400 bg-slate-800 px-6 py-4 text-white">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
           <Link
             href="/"
-            className="text-2xl font-extrabold tracking-tight hover:opacity-90"
+            className="text-2xl font-bold tracking-tight hover:opacity-90"
           >
-            Little Musketeers <span className="text-emerald-900">Sports</span>
+            Little Musketeers <span className="text-amber-400">Sports</span>
           </Link>
           <Link
             href="/"
-            className="text-sm font-bold text-emerald-950 hover:text-emerald-800"
+            className="text-sm font-medium text-slate-200 hover:text-amber-300"
           >
             &larr; Back to Home
           </Link>
         </div>
       </header>
 
-      {/* Page title: Deep Forest Green Hero Banner (Inverted) */}
-      <section className="border-b border-slate-200 bg-emerald-900 px-6 py-12 text-center text-white">
-        <span className="inline-block rounded-full border border-amber-300 bg-amber-400 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
+      {/* Page title: Soft Sage-Grey Hero Section */}
+      <section className="border-b border-slate-200 bg-emerald-50/70 px-6 py-12 text-center">
+        <span className="inline-block rounded-full border border-emerald-200 bg-white px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-900">
           Weekday Skill-Building
         </span>
-        <h1 className="mt-4 text-4xl font-extrabold text-white">
+        <h1 className="mt-4 text-4xl font-extrabold text-emerald-950">
           FUNdamentals
         </h1>
-        <p className="mx-auto mt-3 max-w-2xl text-lg text-emerald-100">
+        <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-600">
           Weekday skill-building sports sessions organized by day slot.
         </p>
       </section>
 
       {/* Weekday Sessions */}
       <section className="mx-auto max-w-4xl space-y-6 px-6 py-12">
-        <div className="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-amber-400 bg-white shadow-sm">
+        <div className="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-emerald-800 bg-white shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-100 px-6 py-4">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-800">
@@ -46,7 +46,7 @@ export default function FundamentalsPage() {
                 Weekday Session
               </h2>
             </div>
-            <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase text-emerald-950">
+            <span className="rounded-full border border-slate-300 bg-slate-200 px-3 py-1 text-xs font-bold uppercase text-slate-700">
               Coming Soon
             </span>
           </div>
@@ -55,7 +55,7 @@ export default function FundamentalsPage() {
           </div>
         </div>
 
-        <div className="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-emerald-800 bg-white shadow-sm">
+        <div className="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-amber-400 bg-white shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-100 px-6 py-4">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-800">
@@ -65,7 +65,7 @@ export default function FundamentalsPage() {
                 Weekday Session
               </h2>
             </div>
-            <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase text-emerald-950">
+            <span className="rounded-full border border-slate-300 bg-slate-200 px-3 py-1 text-xs font-bold uppercase text-slate-700">
               Coming Soon
             </span>
           </div>
@@ -78,7 +78,7 @@ export default function FundamentalsPage() {
         <div className="flex flex-wrap justify-center gap-4 pt-4">
           <Link
             href="/schedules"
-            className="inline-block rounded-lg bg-amber-400 px-6 py-3 font-bold text-emerald-950 shadow-sm transition hover:bg-amber-300"
+            className="inline-block rounded-lg bg-emerald-900 px-6 py-3 font-semibold text-white transition hover:bg-emerald-800"
           >
             View Calendar
           </Link>
