@@ -60,11 +60,15 @@ export default function LeaguesPage() {
             </h2>
             <ul className="mt-3 space-y-2 text-sm text-slate-600">
               <li>
-                <strong className="text-slate-900">Division 1 (Grades 1 &amp; 2):</strong>{" "}
+                <strong className="text-slate-900">
+                  Division 1 (Grades 1 &amp; 2):
+                </strong>{" "}
                 Saturdays at 9:00 AM
               </li>
               <li>
-                <strong className="text-slate-900">Division 2 (Grades 3 &amp; 4):</strong>{" "}
+                <strong className="text-slate-900">
+                  Division 2 (Grades 3 &amp; 4):
+                </strong>{" "}
                 Saturdays at 10:00 AM
               </li>
             </ul>
