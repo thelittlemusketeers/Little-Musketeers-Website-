@@ -14,7 +14,7 @@ const schedule = [
   },
 ];
 
-export default function LeaguePage() {
+export default function LeaguesPage() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
       <header className="bg-blue-900 px-6 py-4 text-white">
