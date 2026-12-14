@@ -14,15 +14,16 @@ const schedule = [
   },
 ];
 
-const PROTOCOL = "https://";
+const FORM_BASE =
+  "https://" + ["docs", "google", "com"].join(".") + "/forms/d/e/";
 
 const COACH_FORM_URL =
-  PROTOCOL +
-  "https://google.com";
+  FORM_BASE +
+  "1FAIpQLScT4pQaABX2XnQa8oQZoLTn4ju6YxXzTesjSfntrKMVecuiDg/viewform?usp=header";
 
 const PLAYER_FORM_EMBED_URL =
-  PROTOCOL +
-  "https://google.com";
+  FORM_BASE +
+  "1FAIpQLScH-9pLjw4g1N5lBIDBJt73JUYKxnf_hy-ZiROr3AbZNWv4wg/viewform?embedded=true";
 
 export default function LeaguesPage() {
   return (
