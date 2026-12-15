@@ -153,7 +153,6 @@ export default function ClubSportsPage() {
                 className="flex flex-col items-center justify-center rounded-lg border-2 border-emerald-900 bg-white px-4 py-3 text-center transition hover:bg-emerald-50"
               >
                 <span className="text-xs font-bold uppercase text-emerald-800">
-                  Session 1 Only
                 </span>
                 <span className="mt-0.5 text-sm font-extrabold text-emerald-950">
                   Volleyball — $150
@@ -167,7 +166,6 @@ export default function ClubSportsPage() {
                 className="flex flex-col items-center justify-center rounded-lg border-2 border-emerald-900 bg-white px-4 py-3 text-center transition hover:bg-emerald-50"
               >
                 <span className="text-xs font-bold uppercase text-emerald-800">
-                  Session 2 Only
                 </span>
                 <span className="mt-0.5 text-sm font-extrabold text-emerald-950">
                   Flag-Football — $150
