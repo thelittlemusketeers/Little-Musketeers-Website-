@@ -52,7 +52,7 @@ Little Musketeers Sports creates opportunities for students in PK3 through Grade
                 Club Sports
               </h3>
               <p className="mt-2 text-sm text-slate-600">
-                Multi-sport sessions, friendly competitions, and games for Grades 3-8.
+                Grades 3-8: Multi-sport sessions, friendly competitions, and games.
               </p>
             </div>
             <Link
