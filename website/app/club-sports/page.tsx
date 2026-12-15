@@ -121,7 +121,7 @@ export default function ClubSportsPage() {
               rel="noopener noreferrer"
               className="inline-block rounded-lg bg-amber-400 px-5 py-2.5 text-center text-sm font-bold text-emerald-950 shadow-sm transition hover:bg-amber-300"
             >
-              Pay Bundle: Both Sports ($275 — Save $25!) &rarr;
+              Pay Bundle: ($275 — Save $25!) &rarr;
             </a>
           </div>
         </div>
