@@ -34,7 +34,7 @@ Little Musketeers Sports creates opportunities for students in PK3 through Grade
                 FUNdamentals
               </h3>
               <p className="mt-2 text-sm text-slate-600">
-                Weekday skill-building sessions across different sports and ages.
+               Grades PK4–2 Introductory skills, coordination, and playful games
               </p>
             </div>
             <Link
