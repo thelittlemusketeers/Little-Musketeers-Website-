@@ -24,7 +24,7 @@ export default function FundamentalsPage() {
       {/* Page title */}
       <section className="border-b border-slate-200 bg-slate-100 px-6 py-12 text-center">
         <h1 className="text-4xl font-extrabold text-emerald-950">
-          FUNdamentals
+          FUNdamentals PK4–2
         </h1>
         <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-600">
           Playful, skill-building sports sessions designed to get young athletes moving and having fun.
