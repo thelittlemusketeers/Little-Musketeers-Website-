@@ -51,7 +51,7 @@ export default function ClubSportsPage() {
                 Fridays &bull; 3:00 PM – 5:00 PM
               </span>
               <h2 className="text-2xl font-bold text-emerald-950">
-                2027 Friday Sports Club
+                Friday Sports Club
               </h2>
             </div>
             <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase text-emerald-950">
