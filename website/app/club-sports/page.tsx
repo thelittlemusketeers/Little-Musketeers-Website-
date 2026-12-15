@@ -60,28 +60,48 @@ export default function ClubSportsPage() {
           </div>
 
           <div className="grid gap-4 border-b border-slate-200 px-6 py-5 sm:grid-cols-2">
-            <div className="rounded-lg border border-slate-200 border-t-4 border-t-emerald-800 bg-slate-50 p-4">
-              <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
-                Session 1
-              </p>
-              <h3 className="mt-1 text-lg font-bold text-emerald-950">
-                Volleyball
-              </h3>
-              <p className="mt-1 text-sm text-slate-700">
-                <strong>Dates:</strong> January 8, 15, 22, 29
-              </p>
+            <div className="flex flex-col justify-between rounded-lg border border-slate-200 border-t-4 border-t-emerald-800 bg-slate-50 p-4">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
+                  Session 1
+                </p>
+                <h3 className="mt-1 text-lg font-bold text-emerald-950">
+                  Volleyball
+                </h3>
+                <p className="mt-1 text-sm text-slate-700">
+                  <strong>Dates:</strong> January 8, 15, 22, 29
+                </p>
+              </div>
+              <a
+                href="https://square.link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-block rounded-lg border border-emerald-800 bg-white px-4 py-2 text-center text-xs font-bold text-emerald-900 transition hover:bg-emerald-50"
+              >
+                Pay Volleyball Only ($150) &rarr;
+              </a>
             </div>
 
-            <div className="rounded-lg border border-slate-200 border-t-4 border-t-amber-400 bg-slate-50 p-4">
-              <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
-                Session 2
-              </p>
-              <h3 className="mt-1 text-lg font-bold text-emerald-950">
-                Flag-Football
-              </h3>
-              <p className="mt-1 text-sm text-slate-700">
-                <strong>Dates:</strong> February 5, 19, 26 &nbsp;|&nbsp; March 5
-              </p>
+            <div className="flex flex-col justify-between rounded-lg border border-slate-200 border-t-4 border-t-amber-400 bg-slate-50 p-4">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
+                  Session 2
+                </p>
+                <h3 className="mt-1 text-lg font-bold text-emerald-950">
+                  Flag-Football
+                </h3>
+                <p className="mt-1 text-sm text-slate-700">
+                  <strong>Dates:</strong> February 5, 19, 26 &nbsp;|&nbsp; March 5
+                </p>
+              </div>
+              <a
+                href="https://square.link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-block rounded-lg border border-emerald-800 bg-white px-4 py-2 text-center text-xs font-bold text-emerald-900 transition hover:bg-emerald-50"
+              >
+                Pay Flag-Football Only ($150) &rarr;
+              </a>
             </div>
           </div>
 
@@ -99,24 +119,80 @@ export default function ClubSportsPage() {
             </div>
 
             <a
-              href="#register"
-              className="inline-block rounded-lg bg-amber-400 px-5 py-2.5 text-sm font-bold text-emerald-950 shadow-sm transition hover:bg-amber-300"
+              href="https://square.link"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block rounded-lg bg-amber-400 px-5 py-2.5 text-center text-sm font-bold text-emerald-950 shadow-sm transition hover:bg-amber-300"
             >
-              Register Now &darr;
+              Pay Bundle: Both Sports ($275 — Save $25!) &rarr;
             </a>
           </div>
         </div>
 
-        {/* Embedded Friday Sports Club Registration Form */}
+        {/* Embedded Friday Sports Club Registration Form & Square Checkout */}
         <div id="register" className="pt-6">
           <div className="mb-6 text-center">
             <span className="text-xs font-bold uppercase tracking-wider text-emerald-800">
-              Sign Up Online
+              Step 1: Register &bull; Step 2: Pay Online
             </span>
             <h2 className="mt-1 text-2xl font-bold text-emerald-950">
-              Friday Sports Club Registration Form
+              Friday Sports Club Registration &amp; Payment
             </h2>
           </div>
+
+          {/* Square Online Payment Box */}
+          <div className="mb-6 rounded-xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6 shadow-sm">
+            <h3 className="text-center text-lg font-bold text-emerald-950">
+              Pay Online with Card (Square)
+            </h3>
+            <p className="mt-1 text-center text-sm text-slate-600">
+              Select your session option below to complete payment securely via Square:
+            </p>
+            <div className="mt-5 grid gap-3 sm:grid-cols-3">
+              <a
+                href="https://square.link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex flex-col items-center justify-center rounded-lg border-2 border-emerald-900 bg-white px-4 py-3 text-center transition hover:bg-emerald-50"
+              >
+                <span className="text-xs font-bold uppercase text-emerald-800">
+                  Session 1 Only
+                </span>
+                <span className="mt-0.5 text-sm font-extrabold text-emerald-950">
+                  Volleyball — $150
+                </span>
+              </a>
+
+              <a
+                href="https://square.link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex flex-col items-center justify-center rounded-lg border-2 border-emerald-900 bg-white px-4 py-3 text-center transition hover:bg-emerald-50"
+              >
+                <span className="text-xs font-bold uppercase text-emerald-800">
+                  Session 2 Only
+                </span>
+                <span className="mt-0.5 text-sm font-extrabold text-emerald-950">
+                  Flag-Football — $150
+                </span>
+              </a>
+
+              <a
+                href="https://square.link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex flex-col items-center justify-center rounded-lg border-2 border-amber-400 bg-amber-400 px-4 py-3 text-center shadow-sm transition hover:bg-amber-300"
+              >
+                <span className="text-xs font-bold uppercase text-emerald-950">
+                  Both Sessions (Save $25)
+                </span>
+                <span className="mt-0.5 text-sm font-extrabold text-emerald-950">
+                  2-Sport Bundle — $275
+                </span>
+              </a>
+            </div>
+          </div>
+
           <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
             <iframe
               src="https://docs.google.com/forms/d/e/1FAIpQLScaUGJQDBZctIC1RY9M80cnLtE_BYH6WY5yNz20zUz88SpDdA/viewform?usp=header"
