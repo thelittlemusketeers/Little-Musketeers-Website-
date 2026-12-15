@@ -42,7 +42,7 @@ export default function ClubSportsPage() {
         </div>
       </section>
 
-      {/* Club Details */}
+      {/* Club Details & Payment Options */}
       <section className="mx-auto max-w-4xl space-y-6 px-6 py-12">
         <div className="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-emerald-800 bg-white shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-6 py-4">
@@ -51,7 +51,7 @@ export default function ClubSportsPage() {
                 Fridays &bull; 3:00 PM – 5:00 PM
               </span>
               <h2 className="text-2xl font-bold text-emerald-950">
-                Friday Sports Club
+                2027 Friday Sports Club
               </h2>
             </div>
             <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase text-emerald-950">
@@ -62,8 +62,6 @@ export default function ClubSportsPage() {
           <div className="grid gap-4 border-b border-slate-200 px-6 py-5 sm:grid-cols-2">
             <div className="flex flex-col justify-between rounded-lg border border-slate-200 border-t-4 border-t-emerald-800 bg-slate-50 p-4">
               <div>
-                <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
-                </p>
                 <h3 className="mt-1 text-lg font-bold text-emerald-950">
                   Volleyball
                 </h3>
@@ -83,8 +81,6 @@ export default function ClubSportsPage() {
 
             <div className="flex flex-col justify-between rounded-lg border border-slate-200 border-t-4 border-t-amber-400 bg-slate-50 p-4">
               <div>
-                <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
-                </p>
                 <h3 className="mt-1 text-lg font-bold text-emerald-950">
                   Flag-Football
                 </h3>
@@ -109,9 +105,7 @@ export default function ClubSportsPage() {
                 Program Fees
               </p>
               <p className="mt-1 font-bold text-emerald-950">
-                $150 (1 Sport) &nbsp;|&nbsp; $275 (2 sports)
-              </p>
-              <p className="text-xs text-slate-600">
+                $150 (1 Sport) &nbsp;|&nbsp; $275 (2 Sports)
               </p>
             </div>
 
@@ -121,71 +115,23 @@ export default function ClubSportsPage() {
               rel="noopener noreferrer"
               className="inline-block rounded-lg bg-amber-400 px-5 py-2.5 text-center text-sm font-bold text-emerald-950 shadow-sm transition hover:bg-amber-300"
             >
-              Pay Bundle: ($275 — Save $25!) &rarr;
+              Pay Bundle: Both Sports ($275 — Save $25!) &rarr;
             </a>
           </div>
         </div>
 
-        {/* Embedded Friday Sports Club Registration Form & Square Checkout */}
+        {/* Embedded Registration Form Only */}
         <div id="register" className="pt-6">
           <div className="mb-6 text-center">
             <span className="text-xs font-bold uppercase tracking-wider text-emerald-800">
-              Step 1: Register &bull; Step 2: Pay Online
+              Complete Registration Form
             </span>
             <h2 className="mt-1 text-2xl font-bold text-emerald-950">
-              Friday Sports Club Registration &amp; Payment
+              Friday Sports Club Registration
             </h2>
-          </div>
-
-          {/* Square Online Payment Box */}
-          <div className="mb-6 rounded-xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6 shadow-sm">
-            <h3 className="text-center text-lg font-bold text-emerald-950">
-              Pay Online with Card (Square)
-            </h3>
-            <p className="mt-1 text-center text-sm text-slate-600">
-              Select your session option below to complete payment securely via Square:
+            <p className="mt-1 text-sm text-slate-600">
+              Fill out your child&apos;s details below, then use the Square buttons above (or the links inside the form) to complete payment.
             </p>
-            <div className="mt-5 grid gap-3 sm:grid-cols-3">
-              <a
-                href="https://square.link"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center rounded-lg border-2 border-emerald-900 bg-white px-4 py-3 text-center transition hover:bg-emerald-50"
-              >
-                <span className="text-xs font-bold uppercase text-emerald-800">
-                </span>
-                <span className="mt-0.5 text-sm font-extrabold text-emerald-950">
-                  Volleyball — $150
-                </span>
-              </a>
-
-              <a
-                href="https://square.link"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center rounded-lg border-2 border-emerald-900 bg-white px-4 py-3 text-center transition hover:bg-emerald-50"
-              >
-                <span className="text-xs font-bold uppercase text-emerald-800">
-                </span>
-                <span className="mt-0.5 text-sm font-extrabold text-emerald-950">
-                  Flag-Football — $150
-                </span>
-              </a>
-
-              <a
-                href="https://square.link"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center rounded-lg border-2 border-amber-400 bg-amber-400 px-4 py-3 text-center shadow-sm transition hover:bg-amber-300"
-              >
-                <span className="text-xs font-bold uppercase text-emerald-950">
-                  Both Sessions (Save $25)
-                </span>
-                <span className="mt-0.5 text-sm font-extrabold text-emerald-950">
-                  2-Sport Bundle — $275
-                </span>
-              </a>
-            </div>
           </div>
 
           <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
