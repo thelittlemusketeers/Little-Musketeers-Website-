@@ -34,7 +34,7 @@ Little Musketeers Sports creates opportunities for students in PK3 through Grade
                 FUNdamentals
               </h3>
               <p className="mt-2 text-sm text-slate-600">
-               Grades PK4–2 Introductory skills, coordination, and playful games.
+               Grades PK4–2: Introductory skills, coordination, and playful games.
               </p>
             </div>
             <Link
