@@ -63,7 +63,6 @@ export default function ClubSportsPage() {
             <div className="flex flex-col justify-between rounded-lg border border-slate-200 border-t-4 border-t-emerald-800 bg-slate-50 p-4">
               <div>
                 <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
-                  Session 1
                 </p>
                 <h3 className="mt-1 text-lg font-bold text-emerald-950">
                   Volleyball
@@ -85,7 +84,6 @@ export default function ClubSportsPage() {
             <div className="flex flex-col justify-between rounded-lg border border-slate-200 border-t-4 border-t-amber-400 bg-slate-50 p-4">
               <div>
                 <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
-                  Session 2
                 </p>
                 <h3 className="mt-1 text-lg font-bold text-emerald-950">
                   Flag-Football
@@ -111,7 +109,7 @@ export default function ClubSportsPage() {
                 Program Fees
               </p>
               <p className="mt-1 font-bold text-emerald-950">
-                $150 (1 Session) &nbsp;|&nbsp; $275 (Both Sessions)
+                $150 (1 Sport) &nbsp;|&nbsp; $275 (2 sports)
               </p>
               <p className="text-xs text-slate-600">
               </p>
