@@ -45,11 +45,11 @@ Little Musketeers Sports creates opportunities for students in PK3 through Grade
             </Link>
           </div>
 
-          {/* 2. Club Sports Grades 3-8 */}
+          {/* 2. Club Sports  */}
           <div className="flex flex-col justify-between rounded-xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6 shadow-sm">
             <div>
               <h3 className="text-xl font-bold text-emerald-950">
-                Club Sports
+                Club Sports Grades 3-8
               </h3>
               <p className="mt-2 text-sm text-slate-600">
               Multi-sport sessions, friendly competitions, and games.
