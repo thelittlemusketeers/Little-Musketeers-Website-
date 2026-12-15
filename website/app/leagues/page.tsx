@@ -1,13 +1,13 @@
 import Link from "next/link";
 
 const schedule = [
-  { date: "Saturday, January 30", title: "Basketball Training Camp" },
+  { date: "Saturday, January 30", title: "Team Practice" },
   { date: "Saturday, February 6", title: "Team Practice" },
-  { date: "Saturday, February 13", title: "Team Practice" },
-  { date: "Saturday, February 20", title: "Game Day #1" },
-  { date: "Saturday, February 27", title: "Game Day #2" },
-  { date: "Saturday, March 6", title: "Game Day #3" },
-  { date: "Saturday, March 13", title: "Game Day #4" },
+  { date: "Saturday, February 13", title: "Game Day #1" },
+  { date: "Saturday, February 20", title: "Game Day #2" },
+  { date: "Saturday, February 27", title: "Game Day #3" },
+  { date: "Saturday, March 6", title: "Game Day #4" },
+  { date: "Saturday, March 13", title: "Game Day #5" },
   {
     date: "Saturday, March 20",
     title: "Final Game Day, Championship & Medals",
