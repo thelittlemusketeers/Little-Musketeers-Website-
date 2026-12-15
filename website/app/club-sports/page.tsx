@@ -114,7 +114,6 @@ export default function ClubSportsPage() {
                 $150 (1 Session) &nbsp;|&nbsp; $275 (Both Sessions)
               </p>
               <p className="text-xs text-slate-600">
-                $25 sibling discount per sibling
               </p>
             </div>
 
