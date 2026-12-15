@@ -27,7 +27,7 @@ export default function FundamentalsPage() {
           FUNdamentals
         </h1>
         <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-600">
-          Weekday skill-building sports sessions organized by day slot.
+          Playful, skill-building sports sessions designed to get young athletes moving and having fun.
         </p>
       </section>
 
