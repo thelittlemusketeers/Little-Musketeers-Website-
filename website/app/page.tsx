@@ -12,15 +12,18 @@ export default function Home() {
         </div>
       </header>
 
-         {/* Welcome section */}
-   <section className="border-b border-slate-200 bg-slate-100 px-6 py-16 text-center">
-     <h2 className="text-4xl font-extrabold text-emerald-950">
-        Find Your Game. Build Your Skills.
-     </h2>
-     <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
-Little Musketeers Sports creates opportunities for students in PK3 through Grade 8 to discover sports, develop athletic skills, build confidence, and experience the excitement of being part of a team.
-     </p>
-   </section>
+      {/* Welcome section */}
+      <section className="border-b border-slate-200 bg-slate-100 px-6 py-16 text-center">
+        <h2 className="text-4xl font-extrabold text-emerald-950">
+          Find Your Game. Build Your Skills.
+        </h2>
+        <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
+          Little Musketeers Sports creates opportunities for students in PK3
+          through Grade 8 to discover sports, develop athletic skills, build
+          confidence, and experience the excitement of being part of a team.
+        </p>
+      </section>
+
       {/* 4 Programs Grid */}
       <section className="px-6 py-12">
         <h2 className="mb-6 text-center text-3xl font-bold text-emerald-950">
@@ -30,11 +33,14 @@ Little Musketeers Sports creates opportunities for students in PK3 through Grade
           {/* 1. FUNdamentals */}
           <div className="flex flex-col justify-between rounded-xl border border-slate-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-sm">
             <div>
-              <h3 className="text-xl font-bold text-emerald-950">
-                FUNdamentals Grades PK4–2
+              <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
+                Grades PK4–3
+              </span>
+              <h3 className="mt-2 text-xl font-bold text-emerald-950">
+                FUNdamentals
               </h3>
               <p className="mt-2 text-sm text-slate-600">
-               Introductory skills, coordination, and playful games.
+                Core sports skills, coordination, and playful games.
               </p>
             </div>
             <Link
@@ -45,14 +51,17 @@ Little Musketeers Sports creates opportunities for students in PK3 through Grade
             </Link>
           </div>
 
-          {/* 2. Club Sports  */}
+          {/* 2. Club Sports */}
           <div className="flex flex-col justify-between rounded-xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6 shadow-sm">
             <div>
-              <h3 className="text-xl font-bold text-emerald-950">
-                Club Sports Grades 3-8
+              <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
+                Grades 3–8
+              </span>
+              <h3 className="mt-2 text-xl font-bold text-emerald-950">
+                Club Sports
               </h3>
               <p className="mt-2 text-sm text-slate-600">
-              Multi-sport sessions, friendly competitions, and games.
+                Multi-sport sessions, friendly competitions, and games.
               </p>
             </div>
             <Link
@@ -66,7 +75,12 @@ Little Musketeers Sports creates opportunities for students in PK3 through Grade
           {/* 3. Leagues */}
           <div className="flex flex-col justify-between rounded-xl border border-slate-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-sm">
             <div>
-              <h3 className="text-xl font-bold text-emerald-950">Leagues</h3>
+              <span className="inline-block rounded-full border border-slate-200 bg-slate-100 px-2.5 py-0.5 text-xs font-bold uppercase text-slate-700">
+                All Ages
+              </span>
+              <h3 className="mt-2 text-xl font-bold text-emerald-950">
+                Leagues
+              </h3>
               <p className="mt-2 text-sm text-slate-600">
                 Organized team play for different ages and skill levels.
               </p>
@@ -82,11 +96,14 @@ Little Musketeers Sports creates opportunities for students in PK3 through Grade
           {/* 4. Summer Camp */}
           <div className="flex flex-col justify-between rounded-xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6 shadow-sm">
             <div>
-              <h3 className="text-xl font-bold text-emerald-950">
+              <span className="inline-block rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
+                Coming Soon
+              </span>
+              <h3 className="mt-2 text-xl font-bold text-emerald-950">
                 Summer Camp
               </h3>
-              <p className="mt-2 inline-block rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-emerald-950">
-                Coming soon
+              <p className="mt-2 text-sm text-slate-600">
+                Seasonal camp sessions, games, and summer fun.
               </p>
             </div>
           </div>
