@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-900">
+    <main className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
       {/* Top bar */}
       <header className="border-b-4 border-amber-400 bg-emerald-900 px-6 py-4 text-white">
         <div className="mx-auto max-w-5xl">
@@ -111,7 +111,7 @@ export default function Home() {
       </section>
 
       {/* Separated Calendar and Announcements */}
-      <section className="border-t border-slate-200 bg-slate-100 px-6 py-12">
+      <section className="flex-1 border-t border-slate-200 bg-slate-100 px-6 py-12">
         <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
           <div className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
             <div>
@@ -151,6 +151,24 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Email-Only Contact Footer */}
+      <footer className="border-t-4 border-amber-400 bg-emerald-900 px-6 py-6 text-center text-sm text-emerald-100">
+        <div className="mx-auto max-w-5xl space-y-1">
+          <p className="font-bold text-white">
+            Little Musketeers <span className="text-amber-400">Sports</span>
+          </p>
+          <p>
+            Questions? Email us at{" "}
+            <a
+              href="mailto:VariableYSports@Gmail.com"
+              className="font-semibold text-amber-300 underline hover:text-amber-200"
+            >
+              VariableYSports@Gmail.com
+            </a>
+          </p>
+        </div>
+      </footer>
     </main>
   );
 }
