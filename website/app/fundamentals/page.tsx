@@ -24,7 +24,7 @@ export default function FundamentalsPage() {
       {/* Page title */}
       <section className="border-b border-slate-200 bg-slate-100 px-6 py-12 text-center">
         <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
-          Grades PK4–3 &bull; Co-ed &bull; 5:00 PM
+          Grades PK4–3 &bull; Co-ed &bull; 5:00 PM – 5:40 PM
         </span>
         <h1 className="mt-4 text-4xl font-extrabold text-emerald-950">
           FUNdamentals PK4–3
@@ -41,7 +41,7 @@ export default function FundamentalsPage() {
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-6 py-4">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-800">
-                Mondays &amp; Wednesdays &bull; 5:00 PM
+                Mondays &amp; Wednesdays &bull; 5:00 PM – 5:40 PM
               </span>
               <h2 className="text-xl font-bold text-emerald-950">
                 PK4 &amp; Kindergarten
@@ -118,7 +118,7 @@ export default function FundamentalsPage() {
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-6 py-4">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-800">
-                Tuesdays &amp; Thursdays &bull; 5:00 PM
+                Tuesdays &amp; Thursdays &bull; 5:00 PM – 5:40 PM
               </span>
               <h2 className="text-xl font-bold text-emerald-950">
                 Grades K–3
