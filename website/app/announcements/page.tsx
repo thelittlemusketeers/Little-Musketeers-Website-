@@ -2,75 +2,167 @@ import Link from "next/link";
 
 export default function AnnouncementsPage() {
   return (
-    <main className="min-h-screen bg-white text-slate-900">
+    <main className="min-h-screen bg-slate-50 text-slate-900">
       {/* Top bar */}
-      <header className="bg-blue-900 px-6 py-4 text-white">
+      <header className="border-b-4 border-amber-400 bg-emerald-900 px-6 py-4 text-white">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
-          <Link href="/" className="text-2xl font-bold hover:opacity-90">
-            Little Musketeers Sports
+          <Link
+            href="/"
+            className="text-2xl font-bold tracking-tight hover:opacity-90"
+          >
+            Little Musketeers <span className="text-amber-400">Sports</span>
           </Link>
           <Link
             href="/"
-            className="text-sm font-medium text-blue-100 hover:text-white"
+            className="text-sm font-medium text-emerald-100 hover:text-amber-300"
           >
-            ← Back to Home
+            &larr; Back to Home
           </Link>
         </div>
       </header>
 
       {/* Page title */}
-      <section className="bg-blue-50 px-6 py-12 text-center">
-        <h1 className="text-4xl font-bold text-blue-900">Announcements</h1>
-        <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-700">
+      <section className="border-b border-slate-200 bg-slate-100 px-6 py-12 text-center">
+        <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
+          Winter / Spring 2027
+        </span>
+        <h1 className="mt-4 text-4xl font-extrabold text-emerald-950">
+          Announcements
+        </h1>
+        <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-600">
           Latest program updates, registration notices, and important reminders
           for families.
         </p>
       </section>
 
       {/* Announcements List */}
-      <section className="mx-auto max-w-3xl space-y-6 px-6 py-12">
-        {/* Featured Basketball League Announcement */}
-        <article className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+      <section className="mx-auto max-w-4xl space-y-6 px-6 py-12">
+        {/* 1. Friday Club Sports Announcement */}
+        <article className="rounded-xl border border-slate-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-sm sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="rounded-full bg-blue-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-blue-900">
-              Registration Open
+            <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
+              Starts January 8
             </span>
             <span className="text-sm text-slate-500">Coach Surita</span>
           </div>
 
-          <h2 className="mt-4 text-2xl font-bold text-blue-900">
+          <h2 className="mt-4 text-2xl font-bold text-emerald-950">
+            2027 Friday Sports Club (Grades 3–8)
+          </h2>
+
+          <p className="mt-3 text-slate-600">
+            Registration is open for our co-ed Friday afternoon sessions featuring
+            Volleyball and Flag-Football skill development, friendly competitions,
+            and modified games.
+          </p>
+
+          <ul className="mt-5 space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm text-slate-800">
+            <li>
+              <strong>Session Dates:</strong> Fridays, January 8 – March 5
+              (Volleyball in Jan; Flag-Football in Feb/Mar)
+            </li>
+            <li>
+              <strong>Session Time:</strong> 3:00 PM – 5:00 PM
+            </li>
+            <li>
+              <strong>Program Fee:</strong> $150 (1 Sport) &nbsp;|&nbsp; $275
+              (Both Sports — Save $25) via Square
+            </li>
+          </ul>
+
+          <div className="mt-6">
+            <Link
+              href="/club-sports"
+              className="inline-block rounded-lg bg-emerald-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800"
+            >
+              View Club Sports &amp; Register &rarr;
+            </Link>
+          </div>
+        </article>
+
+        {/* 2. FUNdamentals PK4-3 Announcement */}
+        <article className="rounded-xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6 shadow-sm sm:p-8">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
+              Starts January 11
+            </span>
+            <span className="text-sm text-slate-500">Coach Surita</span>
+          </div>
+
+          <h2 className="mt-4 text-2xl font-bold text-emerald-950">
+            Winter/Spring FUNdamentals (Grades PK4–3)
+          </h2>
+
+          <p className="mt-3 text-slate-600">
+            Weekday skill-building sessions across Soccer, Track &amp; Field,
+            Volleyball, and Flag Football designed to build coordination,
+            confidence, and teamwork.
+          </p>
+
+          <ul className="mt-5 space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm text-slate-800">
+            <li>
+              <strong>Mon / Wed (PK4 &amp; Kindergarten):</strong> Soccer (Jan 11 –
+              Feb 8) &amp; Track &amp; Field (Feb 24 – Mar 24)
+            </li>
+            <li>
+              <strong>Tue / Thu (Grades K–3):</strong> Volleyball for Grades 1–3
+              (Jan 12 – Feb 4) &amp; Flag Football for Grades K–2 (Feb 16 – Mar 11)
+            </li>
+            <li>
+              <strong>Session Time:</strong> 5:00 PM – 5:40 PM
+            </li>
+          </ul>
+
+          <div className="mt-6">
+            <Link
+              href="/fundamentals"
+              className="inline-block rounded-lg bg-emerald-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800"
+            >
+              View FUNdamentals &amp; Register &rarr;
+            </Link>
+          </div>
+        </article>
+
+        {/* 3. Basketball League Announcement */}
+        <article className="rounded-xl border border-slate-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-sm sm:p-8">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
+              Starts January 30
+            </span>
+            <span className="text-sm text-slate-500">Coach Surita</span>
+          </div>
+
+          <h2 className="mt-4 text-2xl font-bold text-emerald-950">
             Co-ed Basketball League (Grades 1–4)
           </h2>
 
-          <p className="mt-3 text-slate-700">
+          <p className="mt-3 text-slate-600">
             Registration is now open for our Saturday Co-ed Basketball League
             focused on skill development, teamwork, and game understanding in a
             positive, structured environment.
           </p>
 
-          {/* Key Highlights */}
-          <ul className="mt-5 space-y-2 rounded-lg bg-slate-50 p-4 text-sm text-slate-800">
+          <ul className="mt-5 space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm text-slate-800">
             <li>
               <strong>Season Dates:</strong> Saturdays, January 30 – March 20
               (opens with Training Camp on Jan. 30)
             </li>
             <li>
-              <strong>Session Times:</strong> 9:00 AM (Grades 1 &amp; 2) &nbsp;|&nbsp;
-              10:00 AM (Grades 3 &amp; 4)
+              <strong>Session Times:</strong> 9:00 AM (Grades 1 &amp; 2)
+              &nbsp;|&nbsp; 10:00 AM (Grades 3 &amp; 4)
             </li>
             <li>
-              <strong>Program Fee:</strong> $175 (Check payable to Variable Y
-              Sports or Zelle Variable)
+              <strong>Program Fee:</strong> $175 — Pay online via Square (or
+              Check payable to Variable Y Sports)
             </li>
           </ul>
 
-          {/* Direct link to Leagues page */}
           <div className="mt-6">
             <Link
               href="/leagues"
-              className="inline-block rounded-lg bg-blue-900 px-6 py-3 text-sm font-semibold text-white hover:bg-blue-800"
+              className="inline-block rounded-lg bg-amber-400 px-6 py-3 text-sm font-bold text-emerald-950 shadow-sm transition hover:bg-amber-300"
             >
-              View Full League Details &amp; Register →
+              View Full League Details &amp; Register &rarr;
             </Link>
           </div>
         </article>
@@ -79,13 +171,13 @@ export default function AnnouncementsPage() {
         <div className="flex flex-wrap justify-center gap-4 pt-4">
           <Link
             href="/schedules"
-            className="inline-block rounded-lg bg-blue-900 px-6 py-3 font-semibold text-white hover:bg-blue-800"
+            className="inline-block rounded-lg bg-emerald-900 px-6 py-3 font-semibold text-white transition hover:bg-emerald-800"
           >
             View Calendar
           </Link>
           <Link
             href="/"
-            className="inline-block rounded-lg border-2 border-blue-900 px-6 py-3 font-semibold text-blue-900 hover:bg-blue-50"
+            className="inline-block rounded-lg border-2 border-emerald-900 px-6 py-3 font-semibold text-emerald-900 transition hover:bg-emerald-50"
           >
             Back to Home
           </Link>
