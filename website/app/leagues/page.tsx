@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const schedule = [
-  { date: "Saturday, January 30", title: "Team Practice" },
+  { date: "Saturday, January 30", title: "Team Practice & Training Camp" },
   { date: "Saturday, February 6", title: "Team Practice" },
   { date: "Saturday, February 13", title: "Game Day #1" },
   { date: "Saturday, February 20", title: "Game Day #2" },
@@ -39,36 +39,30 @@ export default function LeaguesPage() {
 
       {/* Hero Section */}
       <section className="border-b border-slate-200 bg-slate-100 px-6 py-12 text-center">
-        <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-4 py-1 text-sm font-bold text-emerald-950">
-          Grades 1–4
+        <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
+          Grades 1–4 &bull; Co-ed &bull; Saturdays
         </span>
-        <h1 className="mt-4 text-3xl font-extrabold text-emerald-950 sm:text-4xl">
+        <h1 className="mt-4 text-4xl font-extrabold text-emerald-950">
           Co-ed Basketball League
         </h1>
-        <p className="mx-auto mt-3 max-w-2xl text-slate-600">
+        <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-600">
           Focused on skill development, teamwork, and game understanding in a
           positive and structured environment.
         </p>
-        <div className="mt-6 flex flex-wrap justify-center gap-3">
-          <a
-            href="#register"
-            className="inline-block rounded-lg bg-amber-400 px-7 py-3 text-sm font-bold text-emerald-950 shadow-sm transition hover:bg-amber-300"
-          >
-            Step 1: Register Below
-          </a>
+        <div className="mt-6">
           <a
             href={SQUARE_PAYMENT_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block rounded-lg bg-emerald-900 px-7 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-800"
+            className="inline-block rounded-lg bg-amber-400 px-7 py-3 text-sm font-bold text-emerald-950 shadow-sm transition hover:bg-amber-300"
           >
-            Step 2: Pay $175 Online &rarr;
+            Register &amp; Pay: $175 &rarr;
           </a>
         </div>
       </section>
 
       {/* Info Cards & Schedule */}
-      <section className="mx-auto max-w-4xl px-6 py-12">
+      <section className="mx-auto max-w-4xl space-y-8 px-6 py-12">
         <div className="grid gap-6 sm:grid-cols-2">
           <div className="rounded-xl border border-slate-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-sm">
             <h2 className="text-lg font-bold text-emerald-950">
@@ -90,24 +84,27 @@ export default function LeaguesPage() {
             </ul>
           </div>
 
-          <div className="rounded-xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6 shadow-sm">
-            <h2 className="text-lg font-bold text-emerald-950">Program Fee</h2>
-            <p className="mt-3 text-sm text-slate-600">
-              <strong className="text-slate-900">$175</strong> — Pay online via
-              Card or Apple Pay.
-            </p>
+          <div className="flex flex-col justify-between rounded-xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6 shadow-sm">
+            <div>
+              <h2 className="text-lg font-bold text-emerald-950">Program Fee</h2>
+              <p className="mt-3 text-sm text-slate-600">
+                <strong className="text-slate-900">$175</strong> — Pay online via
+                Card or Apple Pay. After checkout, you&apos;ll be redirected to
+                submit your player&apos;s grade and shirt size.
+              </p>
+            </div>
             <a
               href={SQUARE_PAYMENT_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-block rounded-lg bg-emerald-900 px-5 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-800"
+              className="mt-4 inline-block rounded-lg bg-emerald-900 px-5 py-2.5 text-center text-sm font-bold text-white shadow-sm transition hover:bg-emerald-800"
             >
-              Pay $175 Online &rarr;
+              Register &amp; Pay: $175 &rarr;
             </a>
           </div>
         </div>
 
-        <div className="mt-10">
+        <div>
           <h2 className="text-2xl font-bold text-emerald-950">
             Saturday Session Dates
           </h2>
@@ -117,7 +114,9 @@ export default function LeaguesPage() {
                 key={item.date}
                 className="flex flex-col justify-between px-6 py-4 transition hover:bg-slate-50 sm:flex-row sm:items-center"
               >
-                <span className="font-semibold text-emerald-900">{item.date}</span>
+                <span className="font-semibold text-emerald-900">
+                  {item.date}
+                </span>
                 <span className="text-sm font-medium text-slate-600">
                   {item.title}
                 </span>
@@ -125,53 +124,21 @@ export default function LeaguesPage() {
             ))}
           </div>
         </div>
-      </section>
 
-      {/* Embedded Registration Form */}
-      <section id="register" className="mx-auto max-w-4xl px-6 pb-16">
-        <div className="mb-6 text-center">
-          <span className="text-xs font-bold uppercase tracking-wider text-emerald-800">
-            Step 1 of 2
-          </span>
-          <h2 className="mt-1 text-2xl font-bold text-emerald-950">
-            Player Registration Form
-          </h2>
-        </div>
-        <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
-          <iframe
-            src="https://docs.google.com/forms/d/e/1FAIpQLScH-9pLjw4g1N5lBIDBJt73JUYKxnf_hy-ZiROr3AbZNWv4wg/viewform?usp=header"
-            width="100%"
-            height="1450"
-            frameBorder="0"
-            marginHeight={0}
-            marginWidth={0}
-            title="Co-ed Basketball League Registration"
+        {/* Bottom Navigation */}
+        <div className="flex flex-wrap justify-center gap-4 pt-4">
+          <Link
+            href="/schedules"
+            className="inline-block rounded-lg bg-emerald-900 px-6 py-3 font-semibold text-white transition hover:bg-emerald-800"
           >
-            Loading…
-          </iframe>
-        </div>
-
-        {/* Step 2 Payment Box Below Form */}
-        <div className="mt-8 rounded-xl border-2 border-amber-400 bg-emerald-900 p-8 text-center text-white shadow-md">
-          <span className="text-xs font-bold uppercase tracking-wider text-amber-300">
-            Step 2 of 2 — Complete Your Registration
-          </span>
-          <h3 className="mt-2 text-2xl font-bold">
-            Ready to Lock In Your Spot?
-          </h3>
-          <p className="mx-auto mt-2 max-w-lg text-sm text-emerald-100">
-            After submitting the registration form above, click below to pay
-            your $175 league fee securely by Credit Card, Debit Card, or Apple
-            Pay.
-          </p>
-          <a
-            href={SQUARE_PAYMENT_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-5 inline-block rounded-lg bg-amber-400 px-8 py-3.5 text-base font-extrabold text-emerald-950 shadow-sm transition hover:bg-amber-300"
+            View Calendar
+          </Link>
+          <Link
+            href="/"
+            className="inline-block rounded-lg border-2 border-emerald-900 px-6 py-3 font-semibold text-emerald-900 transition hover:bg-emerald-50"
           >
-            Pay $175 Online Now &rarr;
-          </a>
+            Back to Home
+          </Link>
         </div>
       </section>
     </main>
