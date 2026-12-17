@@ -43,7 +43,6 @@ export default function AnnouncementsPage() {
             <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
               Starts January 8
             </span>
-            <span className="text-sm text-slate-500">Coach Surita</span>
           </div>
 
           <h2 className="mt-4 text-2xl font-bold text-emerald-950">
@@ -86,7 +85,6 @@ export default function AnnouncementsPage() {
             <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
               Starts January 11
             </span>
-            <span className="text-sm text-slate-500">Coach Surita</span>
           </div>
 
           <h2 className="mt-4 text-2xl font-bold text-emerald-950">
@@ -129,7 +127,6 @@ export default function AnnouncementsPage() {
             <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
               Starts January 30
             </span>
-            <span className="text-sm text-slate-500">Coach Surita</span>
           </div>
 
           <h2 className="mt-4 text-2xl font-bold text-emerald-950">
@@ -166,6 +163,18 @@ export default function AnnouncementsPage() {
             </Link>
           </div>
         </article>
+
+        {/* Email-Only Contact Note */}
+        <div className="rounded-xl border border-slate-200 bg-white px-6 py-4 text-center text-xs text-slate-600 shadow-sm">
+          Have a question? Email us anytime at{" "}
+          <a
+            href="mailto:VariableYSports@Gmail.com"
+            className="font-semibold text-emerald-900 underline"
+          >
+            VariableYSports@Gmail.com
+          </a>
+          .
+        </div>
 
         {/* Bottom Navigation */}
         <div className="flex flex-wrap justify-center gap-4 pt-4">
