@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+const SQUARE_BASE = "https://square.link";
+
 const monWedSessions = [
   {
     session: "Session 1",
@@ -7,7 +9,7 @@ const monWedSessions = [
     grades: "PK4 & K",
     dates: "Jan 11, 13, 20, 25, 27 | Feb 1, 3, 8",
     weather: "Feb 17, 22",
-    link: "https://square.link",
+    code: "BY4C27lG",
     border: "border-t-emerald-800",
   },
   {
@@ -16,7 +18,7 @@ const monWedSessions = [
     grades: "PK4 & K",
     dates: "Feb 24 | Mar 1, 3, 8, 10, 17, 22, 24",
     weather: "To be announced",
-    link: "https://square.link",
+    code: "BE0Mkn6J",
     border: "border-t-amber-400",
   },
 ];
@@ -28,7 +30,7 @@ const tueThuSessions = [
     grades: "Grades 1–3",
     dates: "Jan 12, 14, 19, 21, 26, 28 | Feb 2, 4",
     weather: "Feb 9, 11",
-    link: "https://square.link",
+    code: "WzzY7ce9",
     border: "border-t-emerald-800",
   },
   {
@@ -37,10 +39,12 @@ const tueThuSessions = [
     grades: "Grades K–2",
     dates: "Feb 16, 18, 23, 25 | Mar 2, 4, 9, 11",
     weather: "Mar 16, 18",
-    link: "https://square.link",
+    code: "sCuFrCwJ",
     border: "border-t-amber-400",
   },
 ];
+
+const BUNDLE_CODE = "GKVQyDMy";
 
 export default function FundamentalsPage() {
   return (
@@ -89,7 +93,7 @@ export default function FundamentalsPage() {
                   <p className="mt-2 text-sm text-slate-700"><strong>Dates:</strong> {item.dates}</p>
                   <p className="mt-1 text-xs text-slate-500"><strong>Weather Flex:</strong> {item.weather}</p>
                 </div>
-                <a href={item.link} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block rounded-lg border border-emerald-800 bg-white px-4 py-2 text-center text-xs font-bold text-emerald-900 transition hover:bg-emerald-50">
+                <a href={`${SQUARE_BASE}/${item.code}`} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block rounded-lg border border-emerald-800 bg-white px-4 py-2 text-center text-xs font-bold text-emerald-900 transition hover:bg-emerald-50">
                   Register &amp; Pay: {item.sport} ($200) &rarr;
                 </a>
               </div>
@@ -122,7 +126,7 @@ export default function FundamentalsPage() {
                   <p className="mt-2 text-sm text-slate-700"><strong>Dates:</strong> {item.dates}</p>
                   <p className="mt-1 text-xs text-slate-500"><strong>Weather Flex:</strong> {item.weather}</p>
                 </div>
-                <a href={item.link} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block rounded-lg border border-emerald-800 bg-white px-4 py-2 text-center text-xs font-bold text-emerald-900 transition hover:bg-emerald-50">
+                <a href={`${SQUARE_BASE}/${item.code}`} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block rounded-lg border border-emerald-800 bg-white px-4 py-2 text-center text-xs font-bold text-emerald-900 transition hover:bg-emerald-50">
                   Register &amp; Pay: {item.sport} ($200) &rarr;
                 </a>
               </div>
@@ -136,7 +140,7 @@ export default function FundamentalsPage() {
             <p className="text-xs font-bold uppercase text-emerald-800">2-Sport Bundle &bull; Save $60</p>
             <p className="mt-1 text-base font-bold text-emerald-950">Any Two FUNdamentals Sports — $340</p>
           </div>
-          <a href="https://square.link" target="_blank" rel="noopener noreferrer" className="inline-block shrink-0 rounded-lg bg-amber-400 px-5 py-2.5 text-center text-xs font-bold text-emerald-950 shadow-sm transition hover:bg-amber-300">
+          <a href={`${SQUARE_BASE}/${BUNDLE_CODE}`} target="_blank" rel="noopener noreferrer" className="inline-block shrink-0 rounded-lg bg-amber-400 px-5 py-2.5 text-center text-xs font-bold text-emerald-950 shadow-sm transition hover:bg-amber-300">
             Register &amp; Pay: 2-Sport Bundle ($340) &rarr;
           </a>
         </div>
