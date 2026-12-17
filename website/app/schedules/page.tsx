@@ -24,7 +24,7 @@ const sessions: SessionItem[] = [
     program: "Club Sports",
     dayGroup: "Fridays",
     sessionWave: "January Start",
-    title: "Friday Volleyball (Session 1)",
+    title: "Volleyball (Session 1)",
     grades: "Grades 3–8",
     days: "Fridays",
     time: "3:00 PM – 5:00 PM",
@@ -70,7 +70,7 @@ const sessions: SessionItem[] = [
     program: "Club Sports",
     dayGroup: "Fridays",
     sessionWave: "February Start",
-    title: "Friday Flag-Football (Session 2)",
+    title: "Flag-Football (Session 2)",
     grades: "Grades 3–8",
     days: "Fridays",
     time: "3:00 PM – 5:00 PM",
@@ -202,9 +202,9 @@ export default function SchedulesPage() {
             </button>
           </div>
         ) : (
-          visibleSessions.map((item) => (
+          visibleSessions.map((item, idx) => (
             <div
-              key={item.title}
+              key={`${item.program}-${item.title}-${idx}`}
               className={`flex flex-col justify-between gap-4 rounded-xl border border-slate-200 border-t-4 bg-white p-6 shadow-sm sm:flex-row sm:items-center ${
                 item.sessionWave === "January Start"
                   ? "border-t-emerald-800"
