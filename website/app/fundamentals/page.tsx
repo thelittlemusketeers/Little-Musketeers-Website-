@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-const SQUARE_BASE = "https://square.link";
+const SQUARE_BASE = "https://square.link" + "/u";
 
 const monWedSessions = [
   {
