@@ -24,7 +24,7 @@ export default function FundamentalsPage() {
       {/* Page title */}
       <section className="border-b border-slate-200 bg-slate-100 px-6 py-12 text-center">
         <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
-          Grades PK4–3 &bull; Co-ed &bull; All Sessions at 5:00 PM
+          Grades PK4–3 &bull; Co-ed &bull; 5:00 PM
         </span>
         <h1 className="mt-4 text-4xl font-extrabold text-emerald-950">
           FUNdamentals PK4–3
@@ -44,26 +44,21 @@ export default function FundamentalsPage() {
                 Mondays &amp; Wednesdays &bull; 5:00 PM
               </span>
               <h2 className="text-xl font-bold text-emerald-950">
-                PK4 &amp; Kindergarten Sessions
+                PK4 &amp; Kindergarten
               </h2>
             </div>
             <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase text-emerald-950">
-              Grades PK4 &amp; K
+              PK4 &amp; K
             </span>
           </div>
 
           <div className="grid gap-4 px-6 py-5 sm:grid-cols-2">
-            {/* Mon/Wed Session 1: Soccer */}
+            {/* Session 1: Soccer */}
             <div className="flex flex-col justify-between rounded-lg border border-slate-200 border-t-4 border-t-emerald-800 bg-slate-50 p-4">
               <div>
-                <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
-                    Session 1
-                  </p>
-                  <span className="rounded bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-900">
-                    PK4 &amp; K
-                  </span>
-                </div>
+                <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
+                  Session 1
+                </p>
                 <h3 className="mt-1 text-lg font-bold text-emerald-950">
                   Soccer
                 </h3>
@@ -74,7 +69,7 @@ export default function FundamentalsPage() {
                   <strong>February:</strong> 1, 3, 8
                 </p>
                 <p className="mt-2 text-xs text-slate-500">
-                  <strong>Weather Flex Dates:</strong> Feb 17, 22
+                  <strong>Weather Flex:</strong> Feb 17, 22
                 </p>
               </div>
               <a
@@ -87,17 +82,12 @@ export default function FundamentalsPage() {
               </a>
             </div>
 
-            {/* Mon/Wed Session 2: Track & Field */}
+            {/* Session 2: Track & Field */}
             <div className="flex flex-col justify-between rounded-lg border border-slate-200 border-t-4 border-t-amber-400 bg-slate-50 p-4">
               <div>
-                <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
-                    Session 2
-                  </p>
-                  <span className="rounded bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-900">
-                    PK4 &amp; K
-                  </span>
-                </div>
+                <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
+                  Session 2
+                </p>
                 <h3 className="mt-1 text-lg font-bold text-emerald-950">
                   Track &amp; Field
                 </h3>
@@ -108,7 +98,7 @@ export default function FundamentalsPage() {
                   <strong>March:</strong> 1, 3, 8, 10, 17, 22, 24
                 </p>
                 <p className="mt-2 text-xs text-slate-500">
-                  <strong>Weather Flex Dates:</strong> To be announced
+                  <strong>Weather Flex:</strong> To be announced
                 </p>
               </div>
               <a
@@ -131,7 +121,7 @@ export default function FundamentalsPage() {
                 Tuesdays &amp; Thursdays &bull; 5:00 PM
               </span>
               <h2 className="text-xl font-bold text-emerald-950">
-                Grades K–3 Sessions
+                Grades K–3
               </h2>
             </div>
             <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase text-emerald-950">
@@ -140,7 +130,7 @@ export default function FundamentalsPage() {
           </div>
 
           <div className="grid gap-4 px-6 py-5 sm:grid-cols-2">
-            {/* Tue/Thu Session 1: Volleyball */}
+            {/* Session 1: Volleyball */}
             <div className="flex flex-col justify-between rounded-lg border border-slate-200 border-t-4 border-t-emerald-800 bg-slate-50 p-4">
               <div>
                 <div className="flex items-center justify-between gap-2">
@@ -161,7 +151,7 @@ export default function FundamentalsPage() {
                   <strong>February:</strong> 2, 4
                 </p>
                 <p className="mt-2 text-xs text-slate-500">
-                  <strong>Weather Flex Dates:</strong> Feb 9, 11
+                  <strong>Weather Flex:</strong> Feb 9, 11
                 </p>
               </div>
               <a
@@ -174,7 +164,7 @@ export default function FundamentalsPage() {
               </a>
             </div>
 
-            {/* Tue/Thu Session 2: Flag Football */}
+            {/* Session 2: Flag Football */}
             <div className="flex flex-col justify-between rounded-lg border border-slate-200 border-t-4 border-t-amber-400 bg-slate-50 p-4">
               <div>
                 <div className="flex items-center justify-between gap-2">
@@ -195,7 +185,7 @@ export default function FundamentalsPage() {
                   <strong>March:</strong> 2, 4, 9, 11
                 </p>
                 <p className="mt-2 text-xs text-slate-500">
-                  <strong>Weather Flex Dates:</strong> Mar 16, 18
+                  <strong>Weather Flex:</strong> Mar 16, 18
                 </p>
               </div>
               <a
@@ -206,3 +196,26 @@ export default function FundamentalsPage() {
               >
                 Register &amp; Pay: Flag Football ($200) &rarr;
               </a>
+            </div>
+          </div>
+        </div>
+
+        {/* Bottom Navigation */}
+        <div className="flex flex-wrap justify-center gap-4 pt-4">
+          <Link
+            href="/schedules"
+            className="inline-block rounded-lg bg-emerald-900 px-6 py-3 font-semibold text-white transition hover:bg-emerald-800"
+          >
+            View Calendar
+          </Link>
+          <Link
+            href="/"
+            className="inline-block rounded-lg border-2 border-emerald-900 px-6 py-3 font-semibold text-emerald-900 transition hover:bg-emerald-50"
+          >
+            Back to Home
+          </Link>
+        </div>
+      </section>
+    </main>
+  );
+}
