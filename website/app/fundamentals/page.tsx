@@ -28,7 +28,7 @@ const tueThuSessions = [
     grades: "Grades 1–3",
     dates: "Jan 12, 14, 19, 21, 26, 28 | Feb 2, 4",
     weather: "Feb 9, 11",
-    link: "https://square.link/u/WzzY7ce9",
+    link: "https://square.link",
     border: "border-t-emerald-800",
   },
   {
