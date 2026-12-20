@@ -24,12 +24,12 @@ export default function Home() {
         </p>
       </section>
 
-      {/* 4 Programs Grid */}
+      {/* Programs Grid */}
       <section className="px-6 py-12">
         <h2 className="mb-6 text-center text-3xl font-bold text-emerald-950">
           Our Programs
         </h2>
-        <div className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {/* 1. FUNdamentals */}
           <div className="flex flex-col justify-between rounded-xl border border-slate-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-sm">
             <div>
@@ -49,6 +49,22 @@ export default function Home() {
             >
               View FUNdamentals
             </Link>
+          </div>
+
+          {/* Saturday Sports */}
+          <div className="flex flex-col justify-between rounded-xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6 shadow-sm">
+            <div>
+              <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
+                PK3
+              </span>
+              <h3 className="mt-2 text-xl font-bold text-emerald-950">
+                Saturday Sports
+              </h3>
+              <p className="mt-2 text-sm text-slate-600">
+                Saturday sports opportunities for PK3 students. Program
+                details coming soon.
+              </p>
+            </div>
           </div>
 
           {/* 2. Club Sports */}
