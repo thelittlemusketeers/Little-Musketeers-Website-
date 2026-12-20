@@ -14,7 +14,7 @@ const programs: Program[] = [
   {
     title: "FUNdamentals",
     grades: "Grades PK4–3",
-    schedule: "Days & Times Coming Soon (Update in data file)",
+    schedule: "Mon/Wed & Tue/Thu · 5:00–5:40 PM",
     description: "Core sports skills, coordination, and playful games.",
     href: "/fundamentals",
   },
@@ -29,23 +29,22 @@ const programs: Program[] = [
   {
     title: "Club Sports",
     grades: "Grades 3–8",
-    schedule: "Days & Times Coming Soon (Update in data file)",
+    schedule: "Fridays · 3:00–5:00 PM",
     description: "Multi-sport sessions, friendly competitions, and games.",
     href: "/club-sports",
   },
   {
     title: "Leagues",
     grades: "All Ages",
-    schedule: "Season Dates Coming Soon",
+    schedule: "Saturdays · 9:00 AM & 10:00 AM",
     description: "Organized team play for different ages and skill levels.",
     href: "/leagues",
   },
   {
     title: "Summer Camp",
-    grades: "All Ages",
-    schedule: "Seasonal dates and times coming soon",
+    grades: "Grades PK4–7",
+    schedule: "Summer sessions",
     description: "Seasonal camp sessions, games, and summer fun.",
-    status: "Coming Soon",
     href: "#contact",
   },
 ];
