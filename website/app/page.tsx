@@ -58,28 +58,27 @@ export default function Home() {
       <header className="sticky top-0 z-50 shadow-sm">
         <nav
           aria-label="Main navigation"
-          className="border-b-4 border-amber-300 bg-emerald-900 px-4 text-white sm:px-6"
+          className="border-b border-stone-300 bg-[#d7be82] px-4 text-emerald-950 sm:px-6"
         >
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 py-2.5 sm:flex-row">
             <Link
               href="/"
-              className="shrink-0 text-lg font-extrabold tracking-tight text-white"
+              className="shrink-0 text-lg font-extrabold tracking-tight text-emerald-950"
             >
-              Little Musketeers{" "}
-              <span className="text-amber-300">Sports</span>
+              Little Musketeers Sports
             </Link>
-            <div className="flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-2 pb-1 text-sm font-semibold text-emerald-50 sm:w-auto sm:justify-end sm:gap-6 sm:pb-0">
-              <Link className="whitespace-nowrap hover:text-amber-300" href="/">
+            <div className="flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-2 pb-1 text-sm font-semibold text-emerald-950 sm:w-auto sm:justify-end sm:gap-6 sm:pb-0">
+              <Link className="whitespace-nowrap hover:underline" href="/">
                 Home
               </Link>
               <a
-                className="whitespace-nowrap hover:text-amber-300"
+                className="whitespace-nowrap hover:underline"
                 href="#programs"
               >
                 Programs
               </a>
               <a
-                className="whitespace-nowrap hover:text-amber-300"
+                className="whitespace-nowrap hover:underline"
                 href="#contact"
               >
                 Contact / FAQ
@@ -176,19 +175,18 @@ export default function Home() {
 
       <footer
         id="contact"
-        className="scroll-mt-36 bg-emerald-900 px-5 py-7 text-white sm:px-8"
+        className="scroll-mt-36 border-t border-stone-300 bg-[#d7be82] px-5 py-7 text-emerald-950 sm:px-8"
       >
         <div className="mx-auto flex max-w-6xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="font-bold">
-              Little Musketeers{" "}
-              <span className="text-amber-300">Sports</span>
+              Little Musketeers Sports
             </p>
-            <p className="mt-1 text-sm text-white/75">
+            <p className="mt-1 text-sm text-emerald-950">
               Questions? Email us at{" "}
               <a
                 href="mailto:VariableYSports@Gmail.com"
-                className="font-semibold text-amber-300 underline underline-offset-2 hover:text-white"
+                className="font-semibold text-emerald-950 underline underline-offset-2 hover:text-emerald-800"
               >
                 VariableYSports@Gmail.com
               </a>

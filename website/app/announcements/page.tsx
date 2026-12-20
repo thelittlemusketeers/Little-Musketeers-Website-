@@ -4,17 +4,17 @@ export default function AnnouncementsPage() {
   return (
     <main className="min-h-screen bg-stone-100 text-slate-800">
       {/* Top bar */}
-      <header className="border-b-4 border-amber-300 bg-emerald-900 px-6 py-4 text-white">
+      <header className="border-b border-stone-300 bg-[#d7be82] px-6 py-4 text-emerald-950">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
           <Link
             href="/"
             className="text-2xl font-bold tracking-tight hover:opacity-90"
           >
-            Little Musketeers <span className="text-amber-300">Sports</span>
+            Little Musketeers Sports
           </Link>
           <Link
             href="/"
-            className="text-sm font-medium text-white hover:text-amber-300"
+            className="text-sm font-medium text-emerald-950 hover:underline"
           >
             &larr; Back to Home
           </Link>

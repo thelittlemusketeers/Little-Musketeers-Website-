@@ -3,17 +3,17 @@ import Link from "next/link";
 export default function ClubSportsPage() {
   return (
     <main className="min-h-screen bg-stone-100 text-slate-800">
-      <header className="border-b-4 border-amber-300 bg-emerald-900 px-4 py-3 text-white sm:px-6">
+      <header className="border-b border-stone-300 bg-[#d7be82] px-4 py-3 text-emerald-950 sm:px-6">
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <Link
             href="/"
             className="shrink-0 text-xl font-bold tracking-tight hover:opacity-90 sm:text-2xl"
           >
-            Little Musketeers <span className="text-amber-300">Sports</span>
+            Little Musketeers Sports
           </Link>
           <Link
             href="/"
-            className="self-start whitespace-nowrap text-sm font-medium text-white hover:text-amber-300 sm:self-auto"
+            className="self-start whitespace-nowrap text-sm font-medium text-emerald-950 hover:underline sm:self-auto"
           >
             &larr; Back to Home
           </Link>
