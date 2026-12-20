@@ -54,7 +54,7 @@ export default function Home() {
   return (
     <main
       id="home"
-      className="min-h-screen bg-amber-50 text-slate-800"
+      className="min-h-screen bg-slate-50 text-slate-800"
     >
       <header className="sticky top-0 z-50 shadow-sm">
         <nav
@@ -104,15 +104,12 @@ export default function Home() {
 
       <section
         aria-labelledby="hero-heading"
-        className="border-b border-amber-200 bg-white px-5 py-16 text-center text-emerald-950 sm:px-8 sm:py-24"
+        className="border-b border-slate-200 bg-slate-50 px-5 py-16 text-center text-emerald-950 sm:px-8 sm:py-24"
       >
         <div className="mx-auto max-w-4xl">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-800 sm:text-sm">
-            Little Musketeers • PK3 through Grade 8
-          </p>
           <h1
             id="hero-heading"
-            className="mx-auto mt-4 max-w-3xl text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl"
+            className="mx-auto max-w-3xl text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl"
           >
             Find Your Game. Build Your Skills.
           </h1>
@@ -141,26 +138,18 @@ export default function Home() {
       <section
         id="programs"
         aria-labelledby="programs-heading"
-        className="scroll-mt-36 bg-amber-50 px-5 py-14 sm:px-8 sm:py-16"
+        className="scroll-mt-36 bg-slate-50 px-5 py-14 sm:px-8 sm:py-16"
       >
         <div className="mx-auto max-w-6xl">
-          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-800">
-                Choose your next step
-              </p>
-              <h2
-                id="programs-heading"
-                className="mt-2 text-3xl font-extrabold tracking-tight text-emerald-950 sm:text-4xl"
-              >
-                Programs
-              </h2>
-            </div>
-            <p className="max-w-xl text-sm leading-6 text-slate-700">
-              From first skills to team play, there&apos;s a place to learn,
-              grow, and enjoy the game.
-            </p>
-          </div>
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-800">
+            Choose your next step
+          </p>
+          <h2
+            id="programs-heading"
+            className="mt-2 text-3xl font-extrabold tracking-tight text-emerald-950 sm:text-4xl"
+          >
+            Programs
+          </h2>
 
           <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {programs.map((program) => (
@@ -202,7 +191,7 @@ export default function Home() {
       <section
         id="parent-hub"
         aria-label="Calendar and announcements"
-        className="scroll-mt-36 border-t border-emerald-100 bg-emerald-50 px-6 py-12 sm:px-8"
+        className="scroll-mt-36 border-t border-slate-200 bg-slate-50 px-6 py-12 sm:px-8"
       >
         <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
           <section className="flex flex-col justify-between rounded-2xl border border-emerald-100 bg-white p-6 shadow-md shadow-emerald-950/5">
