@@ -137,23 +137,23 @@ export default function Home() {
   return (
     <main
       id="home"
-      className="min-h-screen bg-gradient-to-br from-[#1B4332] via-[#2B6041] to-[#9A7840] text-slate-800"
+      className="min-h-screen bg-amber-50 text-slate-800"
     >
       <header className="sticky top-0 z-50 shadow-sm">
-        <div className="bg-[#153A2A] px-4 py-2 text-sm text-white sm:px-6">
+        <div className="bg-emerald-900 px-4 py-2 text-sm text-white sm:px-6">
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-1 sm:flex-row">
-            <p className="font-bold uppercase tracking-[0.14em] text-[#F3E3B7]">
+            <p className="font-bold uppercase tracking-[0.14em] text-amber-300">
               This Week at Little Musketeers
             </p>
-            <p className="text-center text-xs sm:text-right sm:text-sm">
+            <p className="text-center text-xs text-white sm:text-right sm:text-sm">
               Field status: Check confirmed updates
-              <span className="mx-2 text-[#B58A3A]" aria-hidden="true">
+              <span className="mx-2 text-amber-400" aria-hidden="true">
                 •
               </span>
               Questions?{" "}
               <a
                 href="mailto:VariableYSports@Gmail.com"
-                className="font-semibold text-[#F3E3B7] underline decoration-[#B58A3A] underline-offset-2 hover:text-white"
+                className="font-semibold text-amber-300 underline decoration-amber-400 underline-offset-2 hover:text-white"
               >
                 VariableYSports@Gmail.com
               </a>
@@ -163,7 +163,7 @@ export default function Home() {
 
         <nav
           aria-label="Main navigation"
-          className="border-b border-white/15 bg-[#1B4332]/95 px-4 text-white backdrop-blur sm:px-6"
+          className="border-b border-amber-400 bg-emerald-900/95 px-4 text-white backdrop-blur sm:px-6"
         >
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 py-3 sm:flex-row">
             <Link
@@ -171,32 +171,32 @@ export default function Home() {
               className="shrink-0 text-lg font-extrabold tracking-tight text-white"
             >
               Little Musketeers{" "}
-              <span className="text-[#B58A3A]">Sports</span>
+              <span className="text-amber-400">Sports</span>
             </Link>
             <div className="flex w-full items-center gap-5 overflow-x-auto pb-1 text-sm font-semibold text-white/90 sm:w-auto sm:gap-6 sm:pb-0">
-              <Link className="whitespace-nowrap hover:text-[#F3E3B7]" href="/">
+              <Link className="whitespace-nowrap hover:text-amber-300" href="/">
                 Home
               </Link>
               <a
-                className="whitespace-nowrap hover:text-[#F3E3B7]"
+                className="whitespace-nowrap hover:text-amber-300"
                 href="#programs"
               >
                 Programs
               </a>
               <Link
-                className="whitespace-nowrap hover:text-[#F3E3B7]"
+                className="whitespace-nowrap hover:text-amber-300"
                 href="/schedules"
               >
                 Weekly Schedule
               </Link>
               <Link
-                className="whitespace-nowrap hover:text-[#F3E3B7]"
+                className="whitespace-nowrap hover:text-amber-300"
                 href="/announcements"
               >
                 Announcements
               </Link>
               <a
-                className="whitespace-nowrap hover:text-[#F3E3B7]"
+                className="whitespace-nowrap hover:text-amber-300"
                 href="#contact"
               >
                 Contact / FAQ
@@ -208,10 +208,10 @@ export default function Home() {
 
       <section
         aria-labelledby="hero-heading"
-        className="bg-transparent px-5 py-16 text-white sm:px-8 sm:py-24"
+        className="warm-hero px-5 py-16 text-emerald-950 sm:px-8 sm:py-24"
       >
         <div className="mx-auto max-w-6xl">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#F3E3B7] sm:text-sm">
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-800 sm:text-sm">
             Little Musketeers • PK3 through Grade 8
           </p>
           <h1
@@ -220,7 +220,7 @@ export default function Home() {
           >
             Find Your Game. Build Your Skills.
           </h1>
-          <p className="mt-5 max-w-2xl text-base leading-7 text-white/85 sm:text-lg sm:leading-8">
+          <p className="mt-5 max-w-2xl text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">
             Little Musketeers Sports creates opportunities for students in PK3
             through Grade 8 to discover sports, develop athletic skills, build
             confidence, and experience the excitement of being part of a team.
@@ -228,13 +228,13 @@ export default function Home() {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
               href="#programs"
-              className="inline-flex min-h-12 items-center justify-center rounded-md bg-[#B58A3A] px-6 py-3 text-sm font-bold text-[#102A1E] transition hover:bg-[#C2A05E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F3E3B7]"
+              className="inline-flex min-h-12 items-center justify-center rounded-md bg-amber-400 px-6 py-3 text-sm font-bold text-emerald-950 transition hover:bg-amber-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-900"
             >
               View Programs
             </a>
             <Link
               href="/schedules"
-              className="inline-flex min-h-12 items-center justify-center rounded-md border border-white/80 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F3E3B7]"
+              className="inline-flex min-h-12 items-center justify-center rounded-md border border-emerald-900 px-6 py-3 text-sm font-bold text-emerald-900 transition hover:bg-emerald-900/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500"
             >
               This Week&apos;s Schedule
             </Link>
@@ -245,22 +245,22 @@ export default function Home() {
       <section
         id="programs"
         aria-labelledby="programs-heading"
-        className="scroll-mt-36 px-5 py-14 sm:px-8 sm:py-16"
+        className="scroll-mt-36 bg-amber-50 px-5 py-14 sm:px-8 sm:py-16"
       >
         <div className="mx-auto max-w-6xl">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#F3E3B7]">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-800">
                 Choose your next step
               </p>
               <h2
                 id="programs-heading"
-                className="mt-2 text-3xl font-extrabold tracking-tight text-white sm:text-4xl"
+                className="mt-2 text-3xl font-extrabold tracking-tight text-emerald-950 sm:text-4xl"
               >
                 Programs
               </h2>
             </div>
-            <p className="max-w-xl text-sm leading-6 text-white/85">
+            <p className="max-w-xl text-sm leading-6 text-slate-700">
               From first skills to team play, there&apos;s a place to learn,
               grow, and enjoy the game.
             </p>
@@ -279,10 +279,10 @@ export default function Home() {
                   type="button"
                   aria-pressed={isActive}
                   onClick={() => setActiveFilter(filter.id)}
-                  className={`min-h-10 shrink-0 rounded-full border px-4 py-2 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F3E3B7] ${
+                  className={`min-h-10 shrink-0 rounded-full border px-4 py-2 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-900 ${
                     isActive
-                      ? "border-[#B58A3A] bg-[#B58A3A] text-[#102A1E]"
-                      : "border-white/35 bg-white/95 text-slate-700 hover:border-[#B58A3A] hover:bg-[#F6F0E2]"
+                      ? "border-amber-400 bg-amber-400 text-emerald-950"
+                      : "border-slate-300 bg-white text-slate-700 hover:border-amber-400 hover:bg-amber-50"
                   }`}
                 >
                   {filter.label}
@@ -298,10 +298,10 @@ export default function Home() {
             {visiblePrograms.map((program) => (
               <article
                 key={program.title}
-                className="flex min-h-64 flex-col rounded-xl border border-slate-200 border-t-4 border-t-[#1B4332] bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:p-6"
+                className="flex min-h-64 flex-col rounded-xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:p-6"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="rounded-full border border-[#B58A3A]/60 bg-[#F3EAD7] px-3 py-1 text-xs font-bold uppercase tracking-wide text-[#1B4332]">
+                  <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
                     {program.grades}
                   </span>
                   {program.status && (
@@ -310,7 +310,7 @@ export default function Home() {
                     </span>
                   )}
                 </div>
-                <h3 className="mt-4 text-xl font-bold text-[#1B4332]">
+                <h3 className="mt-4 text-xl font-bold text-emerald-950">
                   {program.title}
                 </h3>
                 <p className="mt-2 text-sm font-semibold text-slate-700">
@@ -321,7 +321,7 @@ export default function Home() {
                 </p>
                 <Link
                   href={program.href}
-                  className="mt-5 inline-flex min-h-11 items-center justify-center rounded-md bg-[#1B4332] px-4 py-2 text-sm font-bold text-white transition hover:bg-[#0B2216] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B58A3A]"
+                  className="mt-5 inline-flex min-h-11 items-center justify-center rounded-md bg-emerald-900 px-4 py-2 text-sm font-bold text-white transition hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400"
                 >
                   View Details
                 </Link>
@@ -334,16 +334,16 @@ export default function Home() {
       <section
         id="parent-hub"
         aria-labelledby="parent-hub-heading"
-        className="scroll-mt-36 px-5 py-14 sm:px-8 sm:py-16"
+        className="scroll-mt-36 border-t border-emerald-100 bg-emerald-50 px-5 py-14 sm:px-8 sm:py-16"
       >
         <div className="mx-auto max-w-6xl">
           <div className="mb-7">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#F3E3B7]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-800">
               The latest for families
             </p>
             <h2
               id="parent-hub-heading"
-              className="mt-2 text-3xl font-extrabold tracking-tight text-white sm:text-4xl"
+              className="mt-2 text-3xl font-extrabold tracking-tight text-emerald-950 sm:text-4xl"
             >
               Parent Hub
             </h2>
@@ -356,19 +356,19 @@ export default function Home() {
             >
               <div className="flex flex-wrap items-end justify-between gap-3">
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#8B692E]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-amber-800">
                     Plan the week
                   </p>
                   <h3
                     id="weekly-snapshot-heading"
-                    className="mt-1 text-xl font-bold text-[#1B4332]"
+                    className="mt-1 text-xl font-bold text-emerald-950"
                   >
                     Weekly Session Snapshot
                   </h3>
                 </div>
                 <Link
                   href="/schedules"
-                  className="text-sm font-bold text-[#1B4332] underline decoration-[#B58A3A] underline-offset-4 hover:text-[#0B2216]"
+                  className="text-sm font-bold text-emerald-900 underline decoration-amber-500 underline-offset-4 hover:text-emerald-800"
                 >
                   Full schedule
                 </Link>
@@ -380,7 +380,7 @@ export default function Home() {
                     key={item.day}
                     className="flex flex-col gap-1 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4"
                   >
-                    <span className="w-24 shrink-0 text-sm font-bold text-[#1B4332]">
+                    <span className="w-24 shrink-0 text-sm font-bold text-emerald-900">
                       {item.day}
                     </span>
                     <span className="flex-1 text-sm text-slate-700">
@@ -392,7 +392,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-3 rounded-lg bg-[#F3EAD7] px-4 py-3 text-sm text-[#1B4332]">
+              <p className="mt-3 rounded-lg bg-amber-100 px-4 py-3 text-sm text-emerald-950">
                 PK3 Saturday Sports dates are coming soon.
               </p>
             </section>
@@ -403,19 +403,19 @@ export default function Home() {
             >
               <div className="flex items-end justify-between gap-3">
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#8B692E]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-amber-800">
                     Family information
                   </p>
                   <h3
                     id="parent-updates-heading"
-                    className="mt-1 text-xl font-bold text-[#1B4332]"
+                    className="mt-1 text-xl font-bold text-emerald-950"
                   >
                     Parent Announcements &amp; Weather Updates
                   </h3>
                 </div>
                 <Link
                   href="/announcements"
-                  className="shrink-0 text-sm font-bold text-[#1B4332] underline decoration-[#B58A3A] underline-offset-4 hover:text-[#0B2216]"
+                  className="shrink-0 text-sm font-bold text-emerald-900 underline decoration-amber-500 underline-offset-4 hover:text-emerald-800"
                 >
                   All updates
                 </Link>
@@ -424,7 +424,7 @@ export default function Home() {
               <div className="mt-5 divide-y divide-slate-100">
                 {parentUpdates.map((update) => (
                   <article key={update.label} className="py-4 first:pt-0">
-                    <p className="text-xs font-bold uppercase tracking-wide text-[#8B692E]">
+                    <p className="text-xs font-bold uppercase tracking-wide text-amber-800">
                       {update.label}
                     </p>
                     <h4 className="mt-1 font-bold text-slate-800">
@@ -435,7 +435,7 @@ export default function Home() {
                     </p>
                     <Link
                       href={update.href}
-                      className="mt-2 inline-block text-sm font-semibold text-[#1B4332] underline decoration-slate-300 underline-offset-4 hover:decoration-[#B58A3A]"
+                      className="mt-2 inline-block text-sm font-semibold text-emerald-900 underline decoration-slate-300 underline-offset-4 hover:decoration-amber-400"
                     >
                       Read details
                     </Link>
@@ -449,19 +449,19 @@ export default function Home() {
 
       <footer
         id="contact"
-        className="scroll-mt-36 bg-[#1B4332] px-5 py-9 text-white sm:px-8"
+        className="scroll-mt-36 bg-emerald-900 px-5 py-9 text-white sm:px-8"
       >
         <div className="mx-auto flex max-w-6xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="font-bold">
               Little Musketeers{" "}
-              <span className="text-[#B58A3A]">Sports</span>
+              <span className="text-amber-400">Sports</span>
             </p>
             <p className="mt-1 text-sm text-white/75">
               Questions? Email us at{" "}
               <a
                 href="mailto:VariableYSports@Gmail.com"
-                className="font-semibold text-[#F3E3B7] underline underline-offset-2 hover:text-white"
+                className="font-semibold text-amber-300 underline underline-offset-2 hover:text-white"
               >
                 VariableYSports@Gmail.com
               </a>
@@ -469,7 +469,7 @@ export default function Home() {
           </div>
           <Link
             href="/announcements"
-            className="text-sm font-semibold text-white underline decoration-[#B58A3A] underline-offset-4 hover:text-[#F3E3B7]"
+            className="text-sm font-semibold text-white underline decoration-amber-400 underline-offset-4 hover:text-amber-300"
           >
             Parent announcements
           </Link>
