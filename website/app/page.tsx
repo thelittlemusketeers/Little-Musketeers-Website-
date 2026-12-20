@@ -70,39 +70,6 @@ const programFilters: { id: ProgramFilter; label: string }[] = [
   { id: "camps", label: "Camps" },
 ];
 
-const weeklySnapshot = [
-  {
-    day: "Monday",
-    activity: "FUNdamentals",
-    details: "5:00–5:40 PM",
-  },
-  {
-    day: "Tuesday",
-    activity: "FUNdamentals",
-    details: "5:00–5:40 PM",
-  },
-  {
-    day: "Wednesday",
-    activity: "FUNdamentals",
-    details: "5:00–5:40 PM",
-  },
-  {
-    day: "Thursday",
-    activity: "FUNdamentals",
-    details: "5:00–5:40 PM",
-  },
-  {
-    day: "Friday",
-    activity: "Club Sports",
-    details: "3:00–5:00 PM",
-  },
-  {
-    day: "Saturday",
-    activity: "Leagues & PK3 Saturday Sports",
-    details: "League times vary • PK3 dates coming soon",
-  },
-];
-
 const parentUpdates = [
   {
     label: "Registration",
@@ -140,63 +107,42 @@ export default function Home() {
       className="min-h-screen bg-amber-50 text-slate-800"
     >
       <header className="sticky top-0 z-50 shadow-sm">
-        <div className="bg-emerald-900 px-4 py-2 text-sm text-white sm:px-6">
-          <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-1 sm:flex-row">
-            <p className="font-bold uppercase tracking-[0.14em] text-amber-300">
-              This Week at Little Musketeers
-            </p>
-            <p className="text-center text-xs text-white sm:text-right sm:text-sm">
-              Field status: Check confirmed updates
-              <span className="mx-2 text-amber-400" aria-hidden="true">
-                •
-              </span>
-              Questions?{" "}
-              <a
-                href="mailto:VariableYSports@Gmail.com"
-                className="font-semibold text-amber-300 underline decoration-amber-400 underline-offset-2 hover:text-white"
-              >
-                VariableYSports@Gmail.com
-              </a>
-            </p>
-          </div>
-        </div>
-
         <nav
           aria-label="Main navigation"
-          className="border-b border-amber-400 bg-emerald-900/95 px-4 text-white backdrop-blur sm:px-6"
+          className="border-b border-slate-200 bg-slate-100 px-4 text-emerald-950 sm:px-6"
         >
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 py-3 sm:flex-row">
             <Link
               href="/"
-              className="shrink-0 text-lg font-extrabold tracking-tight text-white"
+              className="shrink-0 text-lg font-extrabold tracking-tight text-emerald-950"
             >
               Little Musketeers{" "}
-              <span className="text-amber-400">Sports</span>
+              <span className="text-emerald-800">Sports</span>
             </Link>
-            <div className="flex w-full items-center gap-5 overflow-x-auto pb-1 text-sm font-semibold text-white/90 sm:w-auto sm:gap-6 sm:pb-0">
-              <Link className="whitespace-nowrap hover:text-amber-300" href="/">
+            <div className="flex w-full items-center gap-5 overflow-x-auto pb-1 text-sm font-semibold text-emerald-900 sm:w-auto sm:gap-6 sm:pb-0">
+              <Link className="whitespace-nowrap hover:text-amber-700" href="/">
                 Home
               </Link>
               <a
-                className="whitespace-nowrap hover:text-amber-300"
+                className="whitespace-nowrap hover:text-amber-700"
                 href="#programs"
               >
                 Programs
               </a>
               <Link
-                className="whitespace-nowrap hover:text-amber-300"
+                className="whitespace-nowrap hover:text-amber-700"
                 href="/schedules"
               >
                 Weekly Schedule
               </Link>
               <Link
-                className="whitespace-nowrap hover:text-amber-300"
+                className="whitespace-nowrap hover:text-amber-700"
                 href="/announcements"
               >
                 Announcements
               </Link>
               <a
-                className="whitespace-nowrap hover:text-amber-300"
+                className="whitespace-nowrap hover:text-amber-700"
                 href="#contact"
               >
                 Contact / FAQ
@@ -351,50 +297,36 @@ export default function Home() {
 
           <div className="grid gap-6 lg:grid-cols-2">
             <section
-              aria-labelledby="weekly-snapshot-heading"
-              className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6"
+              aria-labelledby="schedule-access-heading"
+              className="flex flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6"
             >
-              <div className="flex flex-wrap items-end justify-between gap-3">
-                <div>
-                  <p className="text-xs font-bold uppercase tracking-wider text-amber-800">
-                    Plan the week
-                  </p>
-                  <h3
-                    id="weekly-snapshot-heading"
-                    className="mt-1 text-xl font-bold text-emerald-950"
-                  >
-                    Weekly Session Snapshot
-                  </h3>
-                </div>
+              <p className="text-xs font-bold uppercase tracking-wider text-amber-800">
+                Schedules &amp; registration
+              </p>
+              <h3
+                id="schedule-access-heading"
+                className="mt-1 text-xl font-bold text-emerald-950"
+              >
+                Weekly Schedule
+              </h3>
+              <p className="mt-3 text-sm leading-6 text-slate-600">
+                Check session dates and times before heading out. Confirmed
+                changes will be posted in Announcements.
+              </p>
+              <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
                 <Link
                   href="/schedules"
-                  className="text-sm font-bold text-emerald-900 underline decoration-amber-500 underline-offset-4 hover:text-emerald-800"
+                  className="inline-flex min-h-11 items-center justify-center rounded-lg bg-emerald-900 px-4 py-2 text-sm font-bold text-white transition hover:bg-emerald-800"
                 >
-                  Full schedule
+                  View weekly schedule
                 </Link>
+                <p className="text-sm text-slate-600">
+                  <span className="font-semibold text-emerald-950">
+                    PK3 Saturday Sports:
+                  </span>{" "}
+                  Dates coming soon.
+                </p>
               </div>
-
-              <ul className="mt-5 divide-y divide-slate-100">
-                {weeklySnapshot.map((item) => (
-                  <li
-                    key={item.day}
-                    className="flex flex-col gap-1 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4"
-                  >
-                    <span className="w-24 shrink-0 text-sm font-bold text-emerald-900">
-                      {item.day}
-                    </span>
-                    <span className="flex-1 text-sm text-slate-700">
-                      {item.activity}
-                    </span>
-                    <span className="text-xs text-slate-500 sm:text-right">
-                      {item.details}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-3 rounded-lg bg-amber-100 px-4 py-3 text-sm text-emerald-950">
-                PK3 Saturday Sports dates are coming soon.
-              </p>
             </section>
 
             <section
