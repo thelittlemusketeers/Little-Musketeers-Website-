@@ -151,11 +151,11 @@ export default function Home() {
             Programs
           </h2>
 
-          <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {programs.map((program) => (
               <article
                 key={program.title}
-                className="flex min-h-64 flex-col rounded-xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:p-6"
+                className="flex min-h-60 flex-col rounded-xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:p-5"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
