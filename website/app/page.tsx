@@ -119,7 +119,7 @@ export default function Home() {
               Little Musketeers{" "}
               <span className="text-emerald-800">Sports</span>
             </Link>
-            <div className="flex w-full items-center gap-5 overflow-x-auto pb-1 text-sm font-semibold text-emerald-900 sm:w-auto sm:gap-6 sm:pb-0">
+            <div className="flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-2 pb-1 text-sm font-semibold text-emerald-900 sm:w-auto sm:justify-end sm:gap-6 sm:pb-0">
               <Link className="whitespace-nowrap hover:text-amber-700" href="/">
                 Home
               </Link>
