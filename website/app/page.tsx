@@ -27,42 +27,42 @@ export default function Home() {
       </section>
 
       {/* Programs Grid */}
-      <section className="px-6 py-14 sm:py-16">
-        <h2 className="mb-6 text-center text-3xl font-bold text-emerald-950">
+      <section className="bg-stone-50 px-6 py-16 sm:py-20">
+        <h2 className="mb-8 text-center text-3xl font-bold text-emerald-950">
           Our Programs
         </h2>
-        <div className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mx-auto grid max-w-5xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {/* 1. FUNdamentals */}
-          <div className="flex flex-col justify-between rounded-2xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5">
+          <div className="flex flex-col rounded-xl border border-stone-200 bg-white p-6">
             <div>
-              <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
+              <span className="text-xs font-semibold uppercase tracking-wide text-emerald-800">
                 Grades PK4–3
               </span>
-              <h3 className="mt-2 text-xl font-bold text-emerald-950">
+              <h3 className="mt-3 text-lg font-bold text-emerald-950">
                 FUNdamentals
               </h3>
-              <p className="mt-2 text-sm text-slate-600">
+              <p className="mt-2 text-sm leading-6 text-slate-600">
                 Core sports skills, coordination, and playful games.
               </p>
             </div>
             <Link
               href="/fundamentals"
-              className="mt-4 inline-block rounded-lg bg-emerald-900 px-4 py-2 text-center text-sm font-semibold text-white transition hover:bg-emerald-800"
+              className="mt-5 inline-flex w-fit text-sm font-semibold text-emerald-800 underline-offset-4 transition hover:text-emerald-700 hover:underline"
             >
               View FUNdamentals
             </Link>
           </div>
 
           {/* Saturday Sports */}
-          <div className="flex flex-col justify-between rounded-2xl border border-amber-100 border-t-4 border-t-amber-400 bg-white p-6 shadow-md shadow-emerald-950/5">
+          <div className="flex flex-col rounded-xl border border-stone-200 bg-white p-6">
             <div>
-              <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
+              <span className="text-xs font-semibold uppercase tracking-wide text-emerald-800">
                 PK3
               </span>
-              <h3 className="mt-2 text-xl font-bold text-emerald-950">
+              <h3 className="mt-3 text-lg font-bold text-emerald-950">
                 Saturday Sports
               </h3>
-              <p className="mt-2 text-sm text-slate-600">
+              <p className="mt-2 text-sm leading-6 text-slate-600">
                 Saturday sports opportunities for PK3 students. Program
                 details coming soon.
               </p>
@@ -70,57 +70,57 @@ export default function Home() {
           </div>
 
           {/* 2. Club Sports */}
-          <div className="flex flex-col justify-between rounded-2xl border border-amber-100 border-t-4 border-t-amber-400 bg-white p-6 shadow-md shadow-emerald-950/5">
+          <div className="flex flex-col rounded-xl border border-stone-200 bg-white p-6">
             <div>
-              <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
+              <span className="text-xs font-semibold uppercase tracking-wide text-emerald-800">
                 Grades 3–8
               </span>
-              <h3 className="mt-2 text-xl font-bold text-emerald-950">
+              <h3 className="mt-3 text-lg font-bold text-emerald-950">
                 Club Sports
               </h3>
-              <p className="mt-2 text-sm text-slate-600">
+              <p className="mt-2 text-sm leading-6 text-slate-600">
                 Multi-sport sessions, friendly competitions, and games.
               </p>
             </div>
             <Link
               href="/club-sports"
-              className="mt-4 inline-block rounded-lg bg-emerald-900 px-4 py-2 text-center text-sm font-semibold text-white transition hover:bg-emerald-800"
+              className="mt-5 inline-flex w-fit text-sm font-semibold text-emerald-800 underline-offset-4 transition hover:text-emerald-700 hover:underline"
             >
               View Club Sports
             </Link>
           </div>
 
           {/* 3. Leagues */}
-          <div className="flex flex-col justify-between rounded-2xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5">
+          <div className="flex flex-col rounded-xl border border-stone-200 bg-white p-6">
             <div>
-              <span className="inline-block rounded-full border border-slate-200 bg-slate-100 px-2.5 py-0.5 text-xs font-bold uppercase text-slate-700">
+              <span className="text-xs font-semibold uppercase tracking-wide text-slate-600">
                 All Ages
               </span>
-              <h3 className="mt-2 text-xl font-bold text-emerald-950">
+              <h3 className="mt-3 text-lg font-bold text-emerald-950">
                 Leagues
               </h3>
-              <p className="mt-2 text-sm text-slate-600">
+              <p className="mt-2 text-sm leading-6 text-slate-600">
                 Organized team play for different ages and skill levels.
               </p>
             </div>
             <Link
               href="/leagues"
-              className="mt-4 inline-block rounded-lg bg-amber-400 px-4 py-2 text-center text-sm font-bold text-emerald-950 transition hover:bg-amber-300"
+              className="mt-5 inline-flex w-fit text-sm font-semibold text-emerald-800 underline-offset-4 transition hover:text-emerald-700 hover:underline"
             >
               View Leagues
             </Link>
           </div>
 
           {/* 4. Summer Camp */}
-          <div className="flex flex-col justify-between rounded-2xl border border-amber-100 border-t-4 border-t-amber-400 bg-white p-6 shadow-md shadow-emerald-950/5">
+          <div className="flex flex-col rounded-xl border border-stone-200 bg-white p-6">
             <div>
-              <span className="inline-block rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
+              <span className="text-xs font-semibold uppercase tracking-wide text-amber-700">
                 Coming Soon
               </span>
-              <h3 className="mt-2 text-xl font-bold text-emerald-950">
+              <h3 className="mt-3 text-lg font-bold text-emerald-950">
                 Summer Camp
               </h3>
-              <p className="mt-2 text-sm text-slate-600">
+              <p className="mt-2 text-sm leading-6 text-slate-600">
                 Seasonal camp sessions, games, and summer fun.
               </p>
             </div>
