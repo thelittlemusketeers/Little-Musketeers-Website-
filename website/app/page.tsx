@@ -33,9 +33,9 @@ export default function Home() {
         </h2>
         <div className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {/* 1. FUNdamentals */}
-          <div className="flex flex-col justify-between rounded-2xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5">
+          <div className="flex flex-col justify-between rounded-2xl border border-stone-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5">
             <div>
-              <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
+              <span className="inline-block rounded-full border border-[#e2d7bf] bg-[#f6f0e2] px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
                 Grades PK4–3
               </span>
               <h3 className="mt-2 text-xl font-bold text-emerald-950">
@@ -54,9 +54,9 @@ export default function Home() {
           </div>
 
           {/* Saturday Sports */}
-          <div className="flex flex-col justify-between rounded-2xl border border-amber-100 border-t-4 border-t-amber-400 bg-white p-6 shadow-md shadow-emerald-950/5">
+          <div className="flex flex-col justify-between rounded-2xl border border-stone-200 border-t-4 border-t-[#d6c6a5] bg-white p-6 shadow-md shadow-emerald-950/5">
             <div>
-              <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
+              <span className="inline-block rounded-full border border-[#e2d7bf] bg-[#f6f0e2] px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
                 PK3
               </span>
               <h3 className="mt-2 text-xl font-bold text-emerald-950">
@@ -70,9 +70,9 @@ export default function Home() {
           </div>
 
           {/* 2. Club Sports */}
-          <div className="flex flex-col justify-between rounded-2xl border border-amber-100 border-t-4 border-t-amber-400 bg-white p-6 shadow-md shadow-emerald-950/5">
+          <div className="flex flex-col justify-between rounded-2xl border border-stone-200 border-t-4 border-t-[#d6c6a5] bg-white p-6 shadow-md shadow-emerald-950/5">
             <div>
-              <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
+              <span className="inline-block rounded-full border border-[#e2d7bf] bg-[#f6f0e2] px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
                 Grades 3–8
               </span>
               <h3 className="mt-2 text-xl font-bold text-emerald-950">
@@ -91,7 +91,7 @@ export default function Home() {
           </div>
 
           {/* 3. Leagues */}
-          <div className="flex flex-col justify-between rounded-2xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5">
+          <div className="flex flex-col justify-between rounded-2xl border border-stone-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5">
             <div>
               <span className="inline-block rounded-full border border-slate-200 bg-slate-100 px-2.5 py-0.5 text-xs font-bold uppercase text-slate-700">
                 All Ages
@@ -105,16 +105,16 @@ export default function Home() {
             </div>
             <Link
               href="/leagues"
-              className="mt-4 inline-block rounded-lg bg-amber-400 px-4 py-2 text-center text-sm font-bold text-emerald-950 transition hover:bg-amber-300"
+              className="mt-4 inline-block rounded-lg bg-[#ddcfad] px-4 py-2 text-center text-sm font-bold text-emerald-950 transition hover:bg-[#d3c29d]"
             >
               View Leagues
             </Link>
           </div>
 
           {/* 4. Summer Camp */}
-          <div className="flex flex-col justify-between rounded-2xl border border-amber-100 border-t-4 border-t-amber-400 bg-white p-6 shadow-md shadow-emerald-950/5">
+          <div className="flex flex-col justify-between rounded-2xl border border-stone-200 border-t-4 border-t-[#d6c6a5] bg-white p-6 shadow-md shadow-emerald-950/5">
             <div>
-              <span className="inline-block rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
+              <span className="inline-block rounded-full bg-[#f6f0e2] px-2.5 py-0.5 text-xs font-bold uppercase text-emerald-950">
                 Coming Soon
               </span>
               <h3 className="mt-2 text-xl font-bold text-emerald-950">
