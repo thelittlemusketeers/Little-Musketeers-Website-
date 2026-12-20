@@ -53,7 +53,7 @@ export default function Home() {
   return (
     <main
       id="home"
-      className="min-h-screen bg-slate-50 text-slate-800"
+      className="min-h-screen bg-stone-100 text-slate-800"
     >
       <header className="sticky top-0 z-50 shadow-sm">
         <nav
@@ -91,7 +91,7 @@ export default function Home() {
 
       <section
         aria-labelledby="hero-heading"
-        className="border-b border-slate-200 bg-slate-50 px-5 py-12 text-center text-emerald-950 sm:px-8 sm:py-16"
+        className="border-b border-slate-200 bg-stone-100 px-5 py-12 text-center text-emerald-950 sm:px-8 sm:py-16"
       >
         <div className="mx-auto max-w-4xl">
           <h1
@@ -101,9 +101,11 @@ export default function Home() {
             Find Your Game. Build Your Skills.
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-6 text-slate-700 sm:text-base">
-            The Little Musketeers Sports Program helps students in PK3 through
-            Grade 8 build athletic skills, confidence, and teamwork through
-            sports.
+            From PK3 through Grade 8, Little Musketeers brings the energy, fun,
+            and FUNdamentals to every game! Students try different sports,
+            practice their skills, and build confidence while learning teamwork
+            and sportsmanship. Whether they’re just starting out or ready for a
+            new challenge, there’s a place for everyone to grow and play.
           </p>
         </div>
       </section>
@@ -111,7 +113,7 @@ export default function Home() {
       <section
         id="programs"
         aria-labelledby="programs-heading"
-        className="scroll-mt-36 bg-slate-50 px-5 py-10 sm:px-8 sm:py-12"
+        className="scroll-mt-36 bg-stone-100 px-5 py-10 sm:px-8 sm:py-12"
       >
         <div className="mx-auto max-w-6xl">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-800">

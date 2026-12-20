@@ -116,7 +116,7 @@ export default function SchedulesPage() {
   });
 
   return (
-    <main className="min-h-screen bg-amber-50 text-slate-900">
+    <main className="min-h-screen bg-stone-100 text-slate-900">
       {/* Top Banner */}
       <header className="border-b-4 border-amber-400 bg-emerald-900 px-6 py-4 text-white">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
