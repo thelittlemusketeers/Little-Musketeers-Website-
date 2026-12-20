@@ -9,9 +9,6 @@ export default function Home() {
           <h1 className="text-2xl font-bold tracking-tight">
             Little Musketeers <span className="text-amber-400">Sports</span>
           </h1>
-          <p className="mt-1 text-sm font-medium text-emerald-100">
-            Sports opportunities for everyone
-          </p>
         </div>
       </header>
 
