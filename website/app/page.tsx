@@ -137,10 +137,10 @@ export default function Home() {
   return (
     <main
       id="home"
-      className="min-h-screen bg-gradient-to-br from-[#123524] via-[#214B34] to-[#8A6B33] text-slate-800"
+      className="min-h-screen bg-gradient-to-br from-[#1B4332] via-[#2B6041] to-[#9A7840] text-slate-800"
     >
       <header className="sticky top-0 z-50 shadow-sm">
-        <div className="bg-[#0B2216] px-4 py-2 text-sm text-white sm:px-6">
+        <div className="bg-[#153A2A] px-4 py-2 text-sm text-white sm:px-6">
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-1 sm:flex-row">
             <p className="font-bold uppercase tracking-[0.14em] text-[#F3E3B7]">
               This Week at Little Musketeers
@@ -163,7 +163,7 @@ export default function Home() {
 
         <nav
           aria-label="Main navigation"
-          className="border-b border-white/15 bg-[#123524]/95 px-4 text-white backdrop-blur sm:px-6"
+          className="border-b border-white/15 bg-[#1B4332]/95 px-4 text-white backdrop-blur sm:px-6"
         >
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 py-3 sm:flex-row">
             <Link
@@ -298,10 +298,10 @@ export default function Home() {
             {visiblePrograms.map((program) => (
               <article
                 key={program.title}
-                className="flex min-h-64 flex-col rounded-xl border border-slate-200 border-t-4 border-t-[#123524] bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:p-6"
+                className="flex min-h-64 flex-col rounded-xl border border-slate-200 border-t-4 border-t-[#1B4332] bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:p-6"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="rounded-full border border-[#B58A3A]/60 bg-[#F3EAD7] px-3 py-1 text-xs font-bold uppercase tracking-wide text-[#123524]">
+                  <span className="rounded-full border border-[#B58A3A]/60 bg-[#F3EAD7] px-3 py-1 text-xs font-bold uppercase tracking-wide text-[#1B4332]">
                     {program.grades}
                   </span>
                   {program.status && (
@@ -310,7 +310,7 @@ export default function Home() {
                     </span>
                   )}
                 </div>
-                <h3 className="mt-4 text-xl font-bold text-[#123524]">
+                <h3 className="mt-4 text-xl font-bold text-[#1B4332]">
                   {program.title}
                 </h3>
                 <p className="mt-2 text-sm font-semibold text-slate-700">
@@ -321,7 +321,7 @@ export default function Home() {
                 </p>
                 <Link
                   href={program.href}
-                  className="mt-5 inline-flex min-h-11 items-center justify-center rounded-md bg-[#123524] px-4 py-2 text-sm font-bold text-white transition hover:bg-[#0B2216] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B58A3A]"
+                  className="mt-5 inline-flex min-h-11 items-center justify-center rounded-md bg-[#1B4332] px-4 py-2 text-sm font-bold text-white transition hover:bg-[#0B2216] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B58A3A]"
                 >
                   View Details
                 </Link>
@@ -361,14 +361,14 @@ export default function Home() {
                   </p>
                   <h3
                     id="weekly-snapshot-heading"
-                    className="mt-1 text-xl font-bold text-[#123524]"
+                    className="mt-1 text-xl font-bold text-[#1B4332]"
                   >
                     Weekly Session Snapshot
                   </h3>
                 </div>
                 <Link
                   href="/schedules"
-                  className="text-sm font-bold text-[#123524] underline decoration-[#B58A3A] underline-offset-4 hover:text-[#0B2216]"
+                  className="text-sm font-bold text-[#1B4332] underline decoration-[#B58A3A] underline-offset-4 hover:text-[#0B2216]"
                 >
                   Full schedule
                 </Link>
@@ -380,7 +380,7 @@ export default function Home() {
                     key={item.day}
                     className="flex flex-col gap-1 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4"
                   >
-                    <span className="w-24 shrink-0 text-sm font-bold text-[#123524]">
+                    <span className="w-24 shrink-0 text-sm font-bold text-[#1B4332]">
                       {item.day}
                     </span>
                     <span className="flex-1 text-sm text-slate-700">
@@ -392,7 +392,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-3 rounded-lg bg-[#F3EAD7] px-4 py-3 text-sm text-[#123524]">
+              <p className="mt-3 rounded-lg bg-[#F3EAD7] px-4 py-3 text-sm text-[#1B4332]">
                 PK3 Saturday Sports dates are coming soon.
               </p>
             </section>
@@ -408,14 +408,14 @@ export default function Home() {
                   </p>
                   <h3
                     id="parent-updates-heading"
-                    className="mt-1 text-xl font-bold text-[#123524]"
+                    className="mt-1 text-xl font-bold text-[#1B4332]"
                   >
                     Parent Announcements &amp; Weather Updates
                   </h3>
                 </div>
                 <Link
                   href="/announcements"
-                  className="shrink-0 text-sm font-bold text-[#123524] underline decoration-[#B58A3A] underline-offset-4 hover:text-[#0B2216]"
+                  className="shrink-0 text-sm font-bold text-[#1B4332] underline decoration-[#B58A3A] underline-offset-4 hover:text-[#0B2216]"
                 >
                   All updates
                 </Link>
@@ -435,7 +435,7 @@ export default function Home() {
                     </p>
                     <Link
                       href={update.href}
-                      className="mt-2 inline-block text-sm font-semibold text-[#123524] underline decoration-slate-300 underline-offset-4 hover:decoration-[#B58A3A]"
+                      className="mt-2 inline-block text-sm font-semibold text-[#1B4332] underline decoration-slate-300 underline-offset-4 hover:decoration-[#B58A3A]"
                     >
                       Read details
                     </Link>
@@ -449,7 +449,7 @@ export default function Home() {
 
       <footer
         id="contact"
-        className="scroll-mt-36 bg-[#123524] px-5 py-9 text-white sm:px-8"
+        className="scroll-mt-36 bg-[#1B4332] px-5 py-9 text-white sm:px-8"
       >
         <div className="mx-auto flex max-w-6xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div>
