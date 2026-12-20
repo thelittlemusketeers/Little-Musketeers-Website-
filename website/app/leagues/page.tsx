@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SiteFooter, SiteHeader } from "../site-chrome";
 
 const schedule = [
   { date: "Saturday, January 30", title: "Team Practice & Training Camp" },
@@ -18,27 +19,12 @@ const SQUARE_PAYMENT_URL = "https://square.link/u/GQuWxfna";
 
 export default function LeaguesPage() {
   return (
-    <main className="min-h-screen bg-stone-100 text-slate-800">
-      <header className="border-b border-stone-300 bg-[#d7be82] px-4 py-3 text-emerald-950 sm:px-6">
-        <div className="mx-auto flex w-full max-w-7xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <Link
-            href="/"
-            className="shrink-0 text-xl font-bold tracking-tight hover:opacity-90 sm:text-2xl"
-          >
-            Little Musketeers Sports
-          </Link>
-          <Link
-            href="/"
-            className="self-start whitespace-nowrap text-sm font-medium text-emerald-950 hover:underline sm:self-auto"
-          >
-            &larr; Back to Home
-          </Link>
-        </div>
-      </header>
+    <main className="min-h-screen bg-white text-slate-800">
+      <SiteHeader />
 
-      <section className="border-b border-stone-300 bg-stone-100 px-4 py-8 text-emerald-950 sm:px-6 sm:py-10">
+      <section className="bg-green-950 px-5 py-14 text-white sm:px-8 sm:py-20">
         <div className="mx-auto max-w-7xl">
-          <span className="inline-flex rounded-full border border-stone-300 bg-stone-100 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
+          <span className="inline-flex rounded-full border border-yellow-400/50 px-4 py-1 text-xs font-bold uppercase tracking-wider text-yellow-300">
             Grades 1–4 &bull; Co-ed &bull; Saturdays
           </span>
           <div className="mt-4 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
@@ -46,7 +32,7 @@ export default function LeaguesPage() {
               <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
                 Co-ed Basketball League
               </h1>
-              <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700 sm:text-lg">
+              <p className="mt-3 max-w-3xl text-base leading-7 text-green-50 sm:text-lg">
                 Focused on skill development, teamwork, and game understanding
                 in a positive and structured environment.
               </p>
@@ -55,7 +41,7 @@ export default function LeaguesPage() {
               href={SQUARE_PAYMENT_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-12 shrink-0 items-center justify-center self-start rounded-lg bg-emerald-900 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-800 md:self-auto"
+              className="inline-flex min-h-12 shrink-0 items-center justify-center self-start rounded-lg bg-yellow-400 px-6 py-3 text-sm font-bold text-green-950 shadow-sm transition hover:bg-yellow-300 md:self-auto"
             >
               Register &amp; Pay: $175 &rarr;
             </a>
@@ -64,8 +50,8 @@ export default function LeaguesPage() {
       </section>
 
       <section className="mx-auto grid w-full max-w-7xl gap-5 px-4 py-6 sm:px-6 sm:py-8 lg:grid-cols-2 lg:px-8">
-        <div className="rounded-2xl border border-stone-200 border-t-4 border-t-emerald-800 bg-white p-5 shadow-sm sm:p-6">
-          <h2 className="text-lg font-bold text-emerald-950">
+        <div className="rounded-2xl border border-slate-200 border-t-4 border-t-green-900 bg-white p-5 shadow-sm sm:p-6">
+          <h2 className="text-lg font-bold text-green-950">
             Divisions &amp; Times
           </h2>
           <ul className="mt-3 space-y-2 text-sm text-slate-600">
@@ -84,9 +70,9 @@ export default function LeaguesPage() {
           </ul>
         </div>
 
-        <div className="flex flex-col justify-between rounded-2xl border border-stone-200 border-t-4 border-t-emerald-800 bg-white p-5 shadow-sm sm:p-6">
+        <div className="flex flex-col justify-between rounded-2xl border border-slate-200 border-t-4 border-t-green-900 bg-white p-5 shadow-sm sm:p-6">
           <div>
-            <h2 className="text-lg font-bold text-emerald-950">Program Fee</h2>
+            <h2 className="text-lg font-bold text-green-950">Program Fee</h2>
             <p className="mt-3 text-sm text-slate-600">
               <strong className="text-slate-900">$175</strong> — Pay online via
               Card or Apple Pay. After checkout, you&apos;ll be redirected to
@@ -97,7 +83,7 @@ export default function LeaguesPage() {
             href={SQUARE_PAYMENT_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-4 inline-block rounded-lg bg-emerald-900 px-5 py-2.5 text-center text-sm font-bold text-white shadow-sm transition hover:bg-emerald-800"
+            className="mt-4 inline-block rounded-lg bg-yellow-400 px-5 py-2.5 text-center text-sm font-bold text-green-950 shadow-sm transition hover:bg-yellow-300"
           >
             Register &amp; Pay: $175 &rarr;
           </a>
@@ -106,10 +92,10 @@ export default function LeaguesPage() {
         <section className="lg:col-span-2">
           <div className="flex flex-wrap items-end justify-between gap-2">
             <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-emerald-800">
+              <p className="text-xs font-bold uppercase tracking-wider text-green-800">
                 Season calendar
               </p>
-              <h2 className="mt-1 text-2xl font-bold text-emerald-950">
+              <h2 className="mt-1 text-2xl font-bold text-green-950">
                 Saturday Session Dates
               </h2>
             </div>
@@ -118,9 +104,9 @@ export default function LeaguesPage() {
             {schedule.map((item) => (
               <div
                 key={item.date}
-                className="flex flex-col justify-between gap-1 rounded-xl border border-stone-200 bg-white px-4 py-3 transition hover:border-stone-300 hover:bg-stone-100 sm:flex-row sm:items-center"
+                className="flex flex-col justify-between gap-1 rounded-xl border border-slate-200 bg-white px-4 py-3 transition hover:border-slate-300 hover:bg-slate-50 sm:flex-row sm:items-center"
               >
-                <span className="font-semibold text-emerald-950">
+                <span className="font-semibold text-green-950">
                   {item.date}
                 </span>
                 <span className="text-sm font-medium text-slate-600">
@@ -135,12 +121,13 @@ export default function LeaguesPage() {
         <div className="flex flex-wrap justify-center gap-3 lg:col-span-2">
           <Link
             href="/"
-            className="inline-block rounded-lg border-2 border-emerald-900 bg-stone-50 px-6 py-3 font-semibold text-emerald-900 transition hover:bg-stone-200"
+            className="inline-block rounded-lg border-2 border-green-900 bg-slate-50 px-6 py-3 font-semibold text-green-900 transition hover:bg-slate-200"
           >
             Back to Home
           </Link>
         </div>
       </section>
+      <SiteFooter />
     </main>
   );
 }
