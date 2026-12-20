@@ -293,7 +293,7 @@ export default function Home() {
             >
               View Announcements
             </Link>
-          </div>
+          </section>
         </div>
       </section>
 
