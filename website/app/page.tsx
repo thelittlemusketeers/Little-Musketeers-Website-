@@ -108,14 +108,13 @@ export default function Home() {
         <div className="mx-auto max-w-4xl">
           <h1
             id="hero-heading"
-            className="mx-auto max-w-3xl text-3xl font-black leading-tight tracking-tight sm:text-4xl"
+            className="mx-auto max-w-3xl text-2xl font-black leading-tight tracking-tight sm:text-4xl"
           >
             Find Your Game. Build Your Skills.
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-6 text-slate-700 sm:text-base">
-            The Little Musketeers Sports Program helps students in PK3 through
-            Grade 8 build athletic skills, confidence, and teamwork through
-            sports.
+            The Little Musketeers Sports Program helps students in PK3–Grade 8
+            build skills, confidence, and teamwork.
           </p>
           <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
             <a
