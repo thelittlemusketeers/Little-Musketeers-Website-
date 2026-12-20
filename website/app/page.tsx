@@ -78,18 +78,6 @@ export default function Home() {
               >
                 Programs
               </a>
-              <Link
-                className="whitespace-nowrap hover:text-amber-300"
-                href="/schedules"
-              >
-                Weekly Schedule
-              </Link>
-              <Link
-                className="whitespace-nowrap hover:text-amber-300"
-                href="/announcements"
-              >
-                Announcements
-              </Link>
               <a
                 className="whitespace-nowrap hover:text-amber-300"
                 href="#contact"
@@ -124,12 +112,6 @@ export default function Home() {
             >
               View Programs
             </a>
-            <Link
-              href="/schedules"
-              className="inline-flex min-h-11 items-center justify-center rounded-md border border-emerald-900 px-5 py-2.5 text-sm font-bold text-emerald-900 transition hover:bg-emerald-900/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500"
-            >
-              This Week&apos;s Schedule
-            </Link>
           </div>
         </div>
       </section>
@@ -187,50 +169,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section
-        id="parent-hub"
-        aria-label="Calendar and announcements"
-        className="scroll-mt-36 border-t border-slate-200 bg-slate-50 px-5 py-9 sm:px-8 sm:py-10"
-      >
-        <div className="mx-auto grid max-w-5xl gap-4 md:grid-cols-2">
-          <section className="flex flex-col justify-between rounded-2xl border border-emerald-100 bg-white p-5 shadow-md shadow-emerald-950/5">
-            <div>
-              <h2 className="text-xl font-bold text-emerald-950">Calendar</h2>
-              <p className="mt-2 text-slate-600">
-                View practice dates, game days, and session times.
-              </p>
-              <p className="mt-3 text-sm font-semibold text-emerald-900">
-                PK3 Saturday Sports dates coming soon.
-              </p>
-            </div>
-            <Link
-              href="/schedules"
-              className="mt-5 inline-block self-start rounded-lg bg-emerald-900 px-5 py-2.5 font-semibold text-white transition hover:bg-emerald-800"
-            >
-              View Calendar
-            </Link>
-          </section>
-
-          <section className="flex flex-col justify-between rounded-2xl border border-emerald-100 bg-white p-5 shadow-md shadow-emerald-950/5">
-            <div>
-              <h2 className="text-xl font-bold text-emerald-950">
-                Announcements
-              </h2>
-              <p className="mt-2 text-slate-600">
-                Check weather updates, schedule changes, and important parent
-                notices.
-              </p>
-            </div>
-            <Link
-              href="/announcements"
-              className="mt-5 inline-block self-start rounded-lg border-2 border-emerald-900 px-5 py-2.5 font-semibold text-emerald-900 transition hover:bg-emerald-50"
-            >
-              View Announcements
-            </Link>
-          </section>
-        </div>
-      </section>
-
       <footer
         id="contact"
         className="scroll-mt-36 bg-emerald-900 px-5 py-7 text-white sm:px-8"
@@ -251,12 +189,6 @@ export default function Home() {
               </a>
             </p>
           </div>
-          <Link
-            href="/announcements"
-            className="text-sm font-semibold text-white underline decoration-amber-400 underline-offset-4 hover:text-amber-300"
-          >
-            Parent announcements
-          </Link>
         </div>
       </footer>
     </main>

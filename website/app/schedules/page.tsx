@@ -252,12 +252,6 @@ export default function SchedulesPage() {
         {/* Bottom Navigation */}
         <div className="flex flex-wrap justify-center gap-4 pt-6">
           <Link
-            href="/announcements"
-            className="inline-block rounded-lg bg-emerald-900 px-6 py-3 font-semibold text-white transition hover:bg-emerald-800"
-          >
-            View Announcements
-          </Link>
-          <Link
             href="/"
             className="inline-block rounded-lg border-2 border-emerald-900 px-6 py-3 font-semibold text-emerald-900 transition hover:bg-emerald-50"
           >

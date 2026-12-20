@@ -125,12 +125,6 @@ export default function ClubSportsPage() {
         {/* Bottom Navigation */}
         <div className="flex flex-wrap justify-center gap-3">
           <Link
-            href="/schedules"
-            className="inline-block rounded-lg bg-emerald-900 px-6 py-3 font-semibold text-white transition hover:bg-emerald-800"
-          >
-            View Calendar
-          </Link>
-          <Link
             href="/"
             className="inline-block rounded-lg border-2 border-emerald-900 px-6 py-3 font-semibold text-emerald-900 transition hover:bg-emerald-50"
           >
