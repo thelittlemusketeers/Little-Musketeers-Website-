@@ -70,30 +70,6 @@ const programFilters: { id: ProgramFilter; label: string }[] = [
   { id: "camps", label: "Camps" },
 ];
 
-const parentUpdates = [
-  {
-    label: "Registration",
-    title: "Friday Club Sports registration is open",
-    description:
-      "Fridays, January 8–March 5, 3:00–5:00 PM. FUNdamentals weekday sessions begin January 11.",
-    href: "/club-sports",
-  },
-  {
-    label: "Schedule",
-    title: "Saturday basketball league",
-    description:
-      "Season runs January 30–March 20. Games are at 9:00 AM for Grades 1–2 and 10:00 AM for Grades 3–4.",
-    href: "/leagues",
-  },
-  {
-    label: "Weather & field updates",
-    title: "No weather notice currently posted",
-    description:
-      "Check Announcements for confirmed weather-related schedule changes before heading to a session.",
-    href: "/announcements",
-  },
-];
-
 export default function Home() {
   const [activeFilter, setActiveFilter] = useState<ProgramFilter>("all");
   const visiblePrograms =
@@ -109,40 +85,40 @@ export default function Home() {
       <header className="sticky top-0 z-50 shadow-sm">
         <nav
           aria-label="Main navigation"
-          className="border-b border-slate-200 bg-slate-100 px-4 text-emerald-950 sm:px-6"
+          className="border-b-4 border-amber-400 bg-emerald-900 px-4 text-white sm:px-6"
         >
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 py-3 sm:flex-row">
             <Link
               href="/"
-              className="shrink-0 text-lg font-extrabold tracking-tight text-emerald-950"
+              className="shrink-0 text-lg font-extrabold tracking-tight text-white"
             >
               Little Musketeers{" "}
-              <span className="text-emerald-800">Sports</span>
+              <span className="text-amber-400">Sports</span>
             </Link>
-            <div className="flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-2 pb-1 text-sm font-semibold text-emerald-900 sm:w-auto sm:justify-end sm:gap-6 sm:pb-0">
-              <Link className="whitespace-nowrap hover:text-amber-700" href="/">
+            <div className="flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-2 pb-1 text-sm font-semibold text-emerald-50 sm:w-auto sm:justify-end sm:gap-6 sm:pb-0">
+              <Link className="whitespace-nowrap hover:text-amber-300" href="/">
                 Home
               </Link>
               <a
-                className="whitespace-nowrap hover:text-amber-700"
+                className="whitespace-nowrap hover:text-amber-300"
                 href="#programs"
               >
                 Programs
               </a>
               <Link
-                className="whitespace-nowrap hover:text-amber-700"
+                className="whitespace-nowrap hover:text-amber-300"
                 href="/schedules"
               >
                 Weekly Schedule
               </Link>
               <Link
-                className="whitespace-nowrap hover:text-amber-700"
+                className="whitespace-nowrap hover:text-amber-300"
                 href="/announcements"
               >
                 Announcements
               </Link>
               <a
-                className="whitespace-nowrap hover:text-amber-700"
+                className="whitespace-nowrap hover:text-amber-300"
                 href="#contact"
               >
                 Contact / FAQ
@@ -154,24 +130,24 @@ export default function Home() {
 
       <section
         aria-labelledby="hero-heading"
-        className="warm-hero px-5 py-16 text-emerald-950 sm:px-8 sm:py-24"
+        className="border-b border-amber-200 bg-white px-5 py-16 text-center text-emerald-950 sm:px-8 sm:py-24"
       >
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-4xl">
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-800 sm:text-sm">
             Little Musketeers • PK3 through Grade 8
           </p>
           <h1
             id="hero-heading"
-            className="mt-4 max-w-3xl text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl"
+            className="mx-auto mt-4 max-w-3xl text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl"
           >
             Find Your Game. Build Your Skills.
           </h1>
-          <p className="mt-5 max-w-2xl text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">
+          <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">
             Little Musketeers Sports creates opportunities for students in PK3
             through Grade 8 to discover sports, develop athletic skills, build
             confidence, and experience the excitement of being part of a team.
           </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <a
               href="#programs"
               className="inline-flex min-h-12 items-center justify-center rounded-md bg-amber-400 px-6 py-3 text-sm font-bold text-emerald-950 transition hover:bg-amber-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-900"
@@ -279,102 +255,44 @@ export default function Home() {
 
       <section
         id="parent-hub"
-        aria-labelledby="parent-hub-heading"
-        className="scroll-mt-36 border-t border-emerald-100 bg-emerald-50 px-5 py-14 sm:px-8 sm:py-16"
+        aria-label="Calendar and announcements"
+        className="scroll-mt-36 border-t border-emerald-100 bg-emerald-50 px-6 py-12 sm:px-8"
       >
-        <div className="mx-auto max-w-6xl">
-          <div className="mb-7">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-800">
-              The latest for families
-            </p>
-            <h2
-              id="parent-hub-heading"
-              className="mt-2 text-3xl font-extrabold tracking-tight text-emerald-950 sm:text-4xl"
-            >
-              Parent Hub
-            </h2>
-          </div>
-
-          <div className="grid gap-6 lg:grid-cols-2">
-            <section
-              aria-labelledby="schedule-access-heading"
-              className="flex flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6"
-            >
-              <p className="text-xs font-bold uppercase tracking-wider text-amber-800">
-                Schedules &amp; registration
+        <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
+          <section className="flex flex-col justify-between rounded-2xl border border-emerald-100 bg-white p-6 shadow-md shadow-emerald-950/5">
+            <div>
+              <h2 className="text-2xl font-bold text-emerald-950">Calendar</h2>
+              <p className="mt-2 text-slate-600">
+                View practice dates, game days, and session times.
               </p>
-              <h3
-                id="schedule-access-heading"
-                className="mt-1 text-xl font-bold text-emerald-950"
-              >
-                Weekly Schedule
-              </h3>
-              <p className="mt-3 text-sm leading-6 text-slate-600">
-                Check session dates and times before heading out. Confirmed
-                changes will be posted in Announcements.
+              <p className="mt-3 text-sm font-semibold text-emerald-900">
+                PK3 Saturday Sports dates coming soon.
               </p>
-              <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
-                <Link
-                  href="/schedules"
-                  className="inline-flex min-h-11 items-center justify-center rounded-lg bg-emerald-900 px-4 py-2 text-sm font-bold text-white transition hover:bg-emerald-800"
-                >
-                  View weekly schedule
-                </Link>
-                <p className="text-sm text-slate-600">
-                  <span className="font-semibold text-emerald-950">
-                    PK3 Saturday Sports:
-                  </span>{" "}
-                  Dates coming soon.
-                </p>
-              </div>
-            </section>
-
-            <section
-              aria-labelledby="parent-updates-heading"
-              className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6"
+            </div>
+            <Link
+              href="/schedules"
+              className="mt-6 inline-block self-start rounded-lg bg-emerald-900 px-6 py-3 font-semibold text-white transition hover:bg-emerald-800"
             >
-              <div className="flex items-end justify-between gap-3">
-                <div>
-                  <p className="text-xs font-bold uppercase tracking-wider text-amber-800">
-                    Family information
-                  </p>
-                  <h3
-                    id="parent-updates-heading"
-                    className="mt-1 text-xl font-bold text-emerald-950"
-                  >
-                    Parent Announcements &amp; Weather Updates
-                  </h3>
-                </div>
-                <Link
-                  href="/announcements"
-                  className="shrink-0 text-sm font-bold text-emerald-900 underline decoration-amber-500 underline-offset-4 hover:text-emerald-800"
-                >
-                  All updates
-                </Link>
-              </div>
+              View Calendar
+            </Link>
+          </section>
 
-              <div className="mt-5 divide-y divide-slate-100">
-                {parentUpdates.map((update) => (
-                  <article key={update.label} className="py-4 first:pt-0">
-                    <p className="text-xs font-bold uppercase tracking-wide text-amber-800">
-                      {update.label}
-                    </p>
-                    <h4 className="mt-1 font-bold text-slate-800">
-                      {update.title}
-                    </h4>
-                    <p className="mt-1 text-sm leading-6 text-slate-600">
-                      {update.description}
-                    </p>
-                    <Link
-                      href={update.href}
-                      className="mt-2 inline-block text-sm font-semibold text-emerald-900 underline decoration-slate-300 underline-offset-4 hover:decoration-amber-400"
-                    >
-                      Read details
-                    </Link>
-                  </article>
-                ))}
-              </div>
-            </section>
+          <section className="flex flex-col justify-between rounded-2xl border border-emerald-100 bg-white p-6 shadow-md shadow-emerald-950/5">
+            <div>
+              <h2 className="text-2xl font-bold text-emerald-950">
+                Announcements
+              </h2>
+              <p className="mt-2 text-slate-600">
+                Check weather updates, schedule changes, and important parent
+                notices.
+              </p>
+            </div>
+            <Link
+              href="/announcements"
+              className="mt-6 inline-block self-start rounded-lg border-2 border-emerald-900 px-6 py-3 font-semibold text-emerald-900 transition hover:bg-emerald-50"
+            >
+              View Announcements
+            </Link>
           </div>
         </div>
       </section>
