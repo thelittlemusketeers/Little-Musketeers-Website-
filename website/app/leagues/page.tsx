@@ -19,7 +19,7 @@ const SQUARE_PAYMENT_URL = "https://square.link/u/GQuWxfna";
 export default function LeaguesPage() {
   return (
     <main className="min-h-screen bg-stone-100 text-slate-900">
-      <header className="border-b border-slate-200 bg-slate-100 px-4 py-3 text-emerald-950 sm:px-6">
+      <header className="border-b border-stone-300 bg-stone-200 px-4 py-3 text-emerald-950 sm:px-6">
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <Link
             href="/"

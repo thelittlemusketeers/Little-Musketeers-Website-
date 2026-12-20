@@ -58,7 +58,7 @@ export default function Home() {
       <header className="sticky top-0 z-50 shadow-sm">
         <nav
           aria-label="Main navigation"
-          className="border-b-4 border-amber-400 bg-emerald-900 px-4 text-white sm:px-6"
+          className="border-b-4 border-amber-300 bg-emerald-900 px-4 text-white sm:px-6"
         >
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 py-2.5 sm:flex-row">
             <Link
@@ -66,7 +66,7 @@ export default function Home() {
               className="shrink-0 text-lg font-extrabold tracking-tight text-white"
             >
               Little Musketeers{" "}
-              <span className="text-amber-400">Sports</span>
+              <span className="text-amber-300">Sports</span>
             </Link>
             <div className="flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-2 pb-1 text-sm font-semibold text-emerald-50 sm:w-auto sm:justify-end sm:gap-6 sm:pb-0">
               <Link className="whitespace-nowrap hover:text-amber-300" href="/">
@@ -91,7 +91,7 @@ export default function Home() {
 
       <section
         aria-labelledby="hero-heading"
-        className="border-b border-slate-200 bg-stone-100 px-5 py-12 text-center text-emerald-950 sm:px-8 sm:py-16"
+        className="border-b border-stone-300 bg-stone-100 px-5 py-12 text-center text-emerald-950 sm:px-8 sm:py-16"
       >
         <div className="mx-auto max-w-4xl">
           <h1
@@ -107,6 +107,20 @@ export default function Home() {
             and sportsmanship. Whether they’re just starting out or ready for a
             new challenge, there’s a place for everyone to grow and play.
           </p>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            <Link
+              href="/schedules"
+              className="inline-flex min-h-11 items-center justify-center rounded-md bg-emerald-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-900"
+            >
+              Master Schedule
+            </Link>
+            <Link
+              href="/announcements"
+              className="inline-flex min-h-11 items-center justify-center rounded-md border border-emerald-900 bg-stone-50 px-4 py-2 text-sm font-semibold text-emerald-900 transition hover:bg-stone-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-900"
+            >
+              Announcements
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -116,12 +130,9 @@ export default function Home() {
         className="scroll-mt-36 bg-stone-100 px-5 py-10 sm:px-8 sm:py-12"
       >
         <div className="mx-auto max-w-6xl">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-800">
-            Choose your next step
-          </p>
           <h2
             id="programs-heading"
-            className="mt-1 text-2xl font-extrabold tracking-tight text-emerald-950 sm:text-3xl"
+            className="text-2xl font-extrabold tracking-tight text-emerald-950 sm:text-3xl"
           >
             Programs
           </h2>
@@ -130,14 +141,14 @@ export default function Home() {
             {programs.map((program) => (
               <article
                 key={program.title}
-                className="flex min-h-56 flex-col rounded-xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:p-4"
+                className="flex min-h-56 flex-col rounded-xl border border-stone-200 border-t-4 border-t-emerald-800 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:p-4"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
+                  <span className="rounded-full border border-stone-300 bg-stone-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
                     {program.grades}
                   </span>
                   {program.status && (
-                    <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700">
+                    <span className="rounded-full bg-stone-100 px-3 py-1 text-xs font-semibold text-slate-700">
                       {program.status}
                     </span>
                   )}
@@ -171,7 +182,7 @@ export default function Home() {
           <div>
             <p className="font-bold">
               Little Musketeers{" "}
-              <span className="text-amber-400">Sports</span>
+              <span className="text-amber-300">Sports</span>
             </p>
             <p className="mt-1 text-sm text-white/75">
               Questions? Email us at{" "}
