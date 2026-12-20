@@ -105,14 +105,6 @@ export default function Home() {
             Grade 8 build athletic skills, confidence, and teamwork through
             sports.
           </p>
-          <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
-            <a
-              href="#programs"
-              className="inline-flex min-h-11 items-center justify-center rounded-md bg-amber-400 px-5 py-2.5 text-sm font-bold text-emerald-950 transition hover:bg-amber-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-900"
-            >
-              View Programs
-            </a>
-          </div>
         </div>
       </section>
 
