@@ -114,9 +114,10 @@ export default function Home() {
             Find Your Game. Build Your Skills.
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">
-            Little Musketeers Sports creates opportunities for students in PK3
-            through Grade 8 to discover sports, develop athletic skills, build
-            confidence, and experience the excitement of being part of a team.
+            The Little Musketeers Sports Program creates opportunities for
+            students in PK3 through Grade 8 to discover sports, develop
+            athletic skills, build confidence, and experience the excitement of
+            being part of a team.
           </p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <a
