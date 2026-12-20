@@ -139,24 +139,26 @@ export default function Home() {
         className="scroll-mt-36 bg-slate-50 px-5 py-10 sm:px-8 sm:py-12"
       >
         <div className="mx-auto max-w-6xl">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-800">
-            Choose your next step
-          </p>
-          <h2
-            id="programs-heading"
-            className="mt-1 text-2xl font-extrabold tracking-tight text-emerald-950 sm:text-3xl"
-          >
-            Programs
-          </h2>
+          <div className="text-center">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-800">
+              Choose your next step
+            </p>
+            <h2
+              id="programs-heading"
+              className="mt-1 text-2xl font-extrabold tracking-tight text-emerald-950 sm:text-3xl"
+            >
+              Programs
+            </h2>
+          </div>
 
-          <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mx-auto mt-4 grid max-w-5xl gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {programs.map((program) => (
               <article
                 key={program.title}
-                className="flex min-h-56 flex-col rounded-xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:p-4"
+                className="flex min-h-52 flex-col rounded-xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-3 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
+                  <span className="rounded-full border border-amber-300 bg-amber-100 px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
                     {program.grades}
                   </span>
                   {program.status && (
@@ -165,10 +167,10 @@ export default function Home() {
                     </span>
                   )}
                 </div>
-                <h3 className="mt-3 text-lg font-bold text-emerald-950">
+                <h3 className="mt-2 text-base font-bold text-emerald-950">
                   {program.title}
                 </h3>
-                <p className="mt-2 text-sm font-semibold text-slate-700">
+                <p className="mt-1.5 text-xs font-semibold text-slate-700">
                   {program.schedule}
                 </p>
                 <p className="mt-2 flex-1 text-sm leading-5 text-slate-600">
