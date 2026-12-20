@@ -13,15 +13,7 @@ export default function Home() {
       </header>
 
       {/* Welcome section */}
-      <section className="relative isolate overflow-hidden border-b border-amber-200 bg-gradient-to-br from-amber-50 via-white to-emerald-50 px-6 py-16 text-center sm:py-24">
-        <div
-          aria-hidden="true"
-          className="absolute -left-20 top-8 -z-10 h-48 w-48 rounded-full bg-amber-200/50 blur-3xl"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute -right-20 bottom-0 -z-10 h-56 w-56 rounded-full bg-emerald-200/50 blur-3xl"
-        />
+      <section className="warm-hero px-6 py-16 text-center sm:py-24">
         <div className="mx-auto max-w-4xl">
           <h2 className="mt-5 text-4xl font-extrabold tracking-tight text-emerald-950 sm:text-5xl">
             Find Your Game. Build Your Skills.

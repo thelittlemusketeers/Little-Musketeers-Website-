@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function ClubSportsPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-900">
+    <main className="min-h-screen bg-amber-50 text-slate-900">
       {/* Top Banner */}
       <header className="border-b-4 border-amber-400 bg-emerald-900 px-6 py-4 text-white">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
@@ -22,7 +22,7 @@ export default function ClubSportsPage() {
       </header>
 
       {/* Hero Section */}
-      <section className="border-b border-slate-200 bg-slate-100 px-6 py-12 text-center">
+      <section className="warm-hero px-6 py-12 text-center">
         <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
           Grades 3–8 &bull; Co-ed &bull; Fridays 3:00 PM – 5:00 PM
         </span>
@@ -36,8 +36,8 @@ export default function ClubSportsPage() {
 
       {/* Friday Sessions & Square Checkout */}
       <section className="mx-auto max-w-4xl space-y-6 px-6 py-12">
-        <div className="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-emerald-800 bg-white shadow-sm">
-          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-6 py-4">
+        <div className="overflow-hidden rounded-2xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white shadow-md shadow-emerald-950/5">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-amber-100 bg-amber-50 px-6 py-4">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-800">
                 Fridays &bull; 3:00 PM – 5:00 PM
@@ -52,9 +52,9 @@ export default function ClubSportsPage() {
           </div>
 
           {/* Individual Sport Sessions */}
-          <div className="grid gap-4 border-b border-slate-200 px-6 py-5 sm:grid-cols-2">
+          <div className="grid gap-4 border-b border-amber-100 px-6 py-5 sm:grid-cols-2">
             {/* Session 1: Volleyball */}
-            <div className="flex flex-col justify-between rounded-lg border border-slate-200 border-t-4 border-t-emerald-800 bg-slate-50 p-4">
+            <div className="flex flex-col justify-between rounded-xl border border-amber-100 border-t-4 border-t-emerald-800 bg-amber-50 p-4">
               <div>
                 <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
                   Session 1
@@ -77,7 +77,7 @@ export default function ClubSportsPage() {
             </div>
 
             {/* Session 2: Flag-Football */}
-            <div className="flex flex-col justify-between rounded-lg border border-slate-200 border-t-4 border-t-amber-400 bg-slate-50 p-4">
+            <div className="flex flex-col justify-between rounded-xl border border-amber-100 border-t-4 border-t-amber-400 bg-amber-50 p-4">
               <div>
                 <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">
                   Session 2
@@ -102,7 +102,7 @@ export default function ClubSportsPage() {
           </div>
 
           {/* 2-Sport Bundle Bar */}
-          <div className="flex flex-col justify-between gap-4 bg-white px-6 py-5 sm:flex-row sm:items-center">
+          <div className="flex flex-col justify-between gap-4 bg-amber-50 px-6 py-5 sm:flex-row sm:items-center">
             <div>
               <p className="text-xs font-bold uppercase text-emerald-800">
                 2-Sport Bundle &bull; Save $25

@@ -116,7 +116,7 @@ export default function SchedulesPage() {
   });
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-900">
+    <main className="min-h-screen bg-amber-50 text-slate-900">
       {/* Top Banner */}
       <header className="border-b-4 border-amber-400 bg-emerald-900 px-6 py-4 text-white">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
@@ -136,7 +136,7 @@ export default function SchedulesPage() {
       </header>
 
       {/* Hero Section */}
-      <section className="border-b border-slate-200 bg-slate-100 px-6 py-12 text-center">
+      <section className="warm-hero px-6 py-12 text-center">
         <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
           Winter / Spring 2027
         </span>
@@ -157,7 +157,7 @@ export default function SchedulesPage() {
                 className={`rounded-lg px-4 py-2 text-xs font-bold transition ${
                   programFilter === category
                     ? "bg-emerald-900 text-white shadow-sm"
-                    : "border border-slate-300 bg-white text-slate-700 hover:bg-emerald-50"
+                    : "border border-amber-200 bg-white text-slate-700 hover:bg-amber-50"
                 }`}
               >
                 {category === "All" ? "All Programs" : category}
@@ -177,7 +177,7 @@ export default function SchedulesPage() {
               className={`rounded-full px-3 py-1 text-xs font-semibold transition ${
                 dayFilter === day
                   ? "bg-amber-400 text-emerald-950 shadow-sm"
-                  : "border border-slate-200 bg-slate-50 text-slate-600 hover:bg-amber-50"
+                  : "border border-amber-100 bg-white text-slate-600 hover:bg-amber-50"
               }`}
             >
               {day}
@@ -189,7 +189,7 @@ export default function SchedulesPage() {
       {/* Chronological Schedule List */}
       <section className="mx-auto max-w-4xl space-y-4 px-6 py-12">
         {visibleSessions.length === 0 ? (
-          <div className="rounded-xl border border-slate-200 bg-white p-8 text-center text-sm text-slate-600 shadow-sm">
+          <div className="rounded-2xl border border-amber-100 bg-white p-8 text-center text-sm text-slate-600 shadow-md shadow-emerald-950/5">
             No sessions match both filters.{" "}
             <button
               onClick={() => {
@@ -205,7 +205,7 @@ export default function SchedulesPage() {
           visibleSessions.map((item, idx) => (
             <div
               key={`${item.program}-${item.title}-${idx}`}
-              className={`flex flex-col justify-between gap-4 rounded-xl border border-slate-200 border-t-4 bg-white p-6 shadow-sm sm:flex-row sm:items-center ${
+              className={`flex flex-col justify-between gap-4 rounded-2xl border border-amber-100 border-t-4 bg-white p-6 shadow-md shadow-emerald-950/5 sm:flex-row sm:items-center ${
                 item.sessionWave === "January Start"
                   ? "border-t-emerald-800"
                   : "border-t-amber-400"

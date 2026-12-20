@@ -18,7 +18,7 @@ const SQUARE_PAYMENT_URL = "https://square.link/u/GQuWxfna";
 
 export default function LeaguesPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-900">
+    <main className="min-h-screen bg-amber-50 text-slate-900">
       {/* Top Banner */}
       <header className="border-b-4 border-amber-400 bg-emerald-900 px-6 py-4 text-white">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
@@ -38,7 +38,7 @@ export default function LeaguesPage() {
       </header>
 
       {/* Hero Section */}
-      <section className="border-b border-slate-200 bg-slate-100 px-6 py-12 text-center">
+      <section className="warm-hero px-6 py-12 text-center">
         <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
           Grades 1–4 &bull; Co-ed &bull; Saturdays
         </span>
@@ -64,7 +64,7 @@ export default function LeaguesPage() {
       {/* Info Cards & Schedule */}
       <section className="mx-auto max-w-4xl space-y-8 px-6 py-12">
         <div className="grid gap-6 sm:grid-cols-2">
-          <div className="rounded-xl border border-slate-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-sm">
+          <div className="rounded-2xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5">
             <h2 className="text-lg font-bold text-emerald-950">
               Divisions &amp; Times
             </h2>
@@ -84,7 +84,7 @@ export default function LeaguesPage() {
             </ul>
           </div>
 
-          <div className="flex flex-col justify-between rounded-xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6 shadow-sm">
+          <div className="flex flex-col justify-between rounded-2xl border border-amber-100 border-t-4 border-t-amber-400 bg-white p-6 shadow-md shadow-emerald-950/5">
             <div>
               <h2 className="text-lg font-bold text-emerald-950">Program Fee</h2>
               <p className="mt-3 text-sm text-slate-600">
@@ -108,11 +108,11 @@ export default function LeaguesPage() {
           <h2 className="text-2xl font-bold text-emerald-950">
             Saturday Session Dates
           </h2>
-          <div className="mt-4 divide-y divide-slate-200 overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+          <div className="mt-4 divide-y divide-amber-100 overflow-hidden rounded-2xl border border-amber-100 bg-white shadow-md shadow-emerald-950/5">
             {schedule.map((item) => (
               <div
                 key={item.date}
-                className="flex flex-col justify-between px-6 py-4 transition hover:bg-slate-50 sm:flex-row sm:items-center"
+                className="flex flex-col justify-between px-6 py-4 transition hover:bg-amber-50 sm:flex-row sm:items-center"
               >
                 <span className="font-semibold text-emerald-900">
                   {item.date}
