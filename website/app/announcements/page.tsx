@@ -2,19 +2,19 @@ import Link from "next/link";
 
 export default function AnnouncementsPage() {
   return (
-    <main className="min-h-screen bg-stone-100 text-slate-900">
+    <main className="min-h-screen bg-stone-100 text-slate-800">
       {/* Top bar */}
-      <header className="border-b-4 border-amber-400 bg-emerald-900 px-6 py-4 text-white">
+      <header className="border-b-4 border-amber-300 bg-emerald-900 px-6 py-4 text-white">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
           <Link
             href="/"
             className="text-2xl font-bold tracking-tight hover:opacity-90"
           >
-            Little Musketeers <span className="text-amber-400">Sports</span>
+            Little Musketeers <span className="text-amber-300">Sports</span>
           </Link>
           <Link
             href="/"
-            className="text-sm font-medium text-emerald-100 hover:text-amber-300"
+            className="text-sm font-medium text-white hover:text-amber-300"
           >
             &larr; Back to Home
           </Link>
@@ -22,14 +22,14 @@ export default function AnnouncementsPage() {
       </header>
 
       {/* Page title */}
-      <section className="warm-hero px-6 py-12 text-center">
-        <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
+      <section className="border-b border-stone-300 bg-stone-100 px-6 py-12 text-center">
+        <span className="inline-block rounded-full border border-stone-300 bg-stone-100 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
           Winter / Spring 2027
         </span>
         <h1 className="mt-4 text-4xl font-extrabold text-emerald-950">
           Announcements
         </h1>
-        <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-600">
+        <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-700">
           Latest program updates, registration notices, and important reminders
           for families.
         </p>
@@ -38,9 +38,9 @@ export default function AnnouncementsPage() {
       {/* Announcements List */}
       <section className="mx-auto max-w-4xl space-y-6 px-6 py-12">
         {/* 1. Friday Club Sports Announcement */}
-        <article className="rounded-2xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5 sm:p-8">
+        <article className="rounded-2xl border border-stone-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5 sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
+            <span className="rounded-full border border-stone-300 bg-stone-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
               Starts January 8
             </span>
           </div>
@@ -55,7 +55,7 @@ export default function AnnouncementsPage() {
             and modified games.
           </p>
 
-          <ul className="mt-5 space-y-2 rounded-xl border border-amber-100 bg-amber-50 p-4 text-sm text-slate-800">
+          <ul className="mt-5 space-y-2 rounded-xl border border-stone-200 bg-stone-100 p-4 text-sm text-slate-800">
             <li>
               <strong>Session Dates:</strong> Fridays, January 8 – March 5
               (Volleyball in Jan; Flag-Football in Feb/Mar)
@@ -80,9 +80,9 @@ export default function AnnouncementsPage() {
         </article>
 
         {/* 2. FUNdamentals PK4-3 Announcement */}
-        <article className="rounded-2xl border border-amber-100 border-t-4 border-t-amber-400 bg-white p-6 shadow-md shadow-emerald-950/5 sm:p-8">
+        <article className="rounded-2xl border border-stone-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5 sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
+            <span className="rounded-full border border-stone-300 bg-stone-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
               Starts January 11
             </span>
           </div>
@@ -97,7 +97,7 @@ export default function AnnouncementsPage() {
             confidence, and teamwork.
           </p>
 
-          <ul className="mt-5 space-y-2 rounded-xl border border-amber-100 bg-amber-50 p-4 text-sm text-slate-800">
+          <ul className="mt-5 space-y-2 rounded-xl border border-stone-200 bg-stone-100 p-4 text-sm text-slate-800">
             <li>
               <strong>Mon / Wed (PK4 &amp; Kindergarten):</strong> Soccer (Jan 11 –
               Feb 8) &amp; Track &amp; Field (Feb 24 – Mar 24)
@@ -122,9 +122,9 @@ export default function AnnouncementsPage() {
         </article>
 
         {/* 3. Basketball League Announcement */}
-        <article className="rounded-2xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5 sm:p-8">
+        <article className="rounded-2xl border border-stone-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5 sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
+            <span className="rounded-full border border-stone-300 bg-stone-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-950">
               Starts January 30
             </span>
           </div>
@@ -139,7 +139,7 @@ export default function AnnouncementsPage() {
             positive, structured environment.
           </p>
 
-          <ul className="mt-5 space-y-2 rounded-xl border border-amber-100 bg-amber-50 p-4 text-sm text-slate-800">
+          <ul className="mt-5 space-y-2 rounded-xl border border-stone-200 bg-stone-100 p-4 text-sm text-slate-800">
             <li>
               <strong>Season Dates:</strong> Saturdays, January 30 – March 20
               (opens with Training Camp on Jan. 30)
@@ -157,7 +157,7 @@ export default function AnnouncementsPage() {
           <div className="mt-6">
             <Link
               href="/leagues"
-              className="inline-block rounded-lg bg-amber-400 px-6 py-3 text-sm font-bold text-emerald-950 shadow-sm transition hover:bg-amber-300"
+              className="inline-block rounded-lg bg-emerald-900 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-800"
             >
               View Full League Details &amp; Register &rarr;
             </Link>
@@ -165,7 +165,7 @@ export default function AnnouncementsPage() {
         </article>
 
         {/* Email-Only Contact Note */}
-        <div className="rounded-2xl border border-amber-100 bg-white px-6 py-4 text-center text-xs text-slate-600 shadow-md shadow-emerald-950/5">
+        <div className="rounded-2xl border border-stone-200 bg-white px-6 py-4 text-center text-xs text-slate-600 shadow-md shadow-emerald-950/5">
           Have a question? Email us anytime at{" "}
           <a
             href="mailto:VariableYSports@Gmail.com"
@@ -180,7 +180,7 @@ export default function AnnouncementsPage() {
         <div className="flex flex-wrap justify-center gap-4 pt-4">
           <Link
             href="/"
-            className="inline-block rounded-lg border-2 border-emerald-900 px-6 py-3 font-semibold text-emerald-900 transition hover:bg-emerald-50"
+            className="inline-block rounded-lg border-2 border-emerald-900 bg-stone-50 px-6 py-3 font-semibold text-emerald-900 transition hover:bg-stone-200"
           >
             Back to Home
           </Link>

@@ -116,19 +116,19 @@ export default function SchedulesPage() {
   });
 
   return (
-    <main className="min-h-screen bg-stone-100 text-slate-900">
+    <main className="min-h-screen bg-stone-100 text-slate-800">
       {/* Top Banner */}
-      <header className="border-b-4 border-amber-400 bg-emerald-900 px-6 py-4 text-white">
+      <header className="border-b-4 border-amber-300 bg-emerald-900 px-6 py-4 text-white">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
           <Link
             href="/"
             className="text-2xl font-bold tracking-tight hover:opacity-90"
           >
-            Little Musketeers <span className="text-amber-400">Sports</span>
+            Little Musketeers <span className="text-amber-300">Sports</span>
           </Link>
           <Link
             href="/"
-            className="text-sm font-medium text-emerald-100 hover:text-amber-300"
+            className="text-sm font-medium text-white hover:text-amber-300"
           >
             &larr; Back to Home
           </Link>
@@ -136,14 +136,14 @@ export default function SchedulesPage() {
       </header>
 
       {/* Hero Section */}
-      <section className="warm-hero px-6 py-12 text-center">
-        <span className="inline-block rounded-full border border-amber-300 bg-amber-100 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
+      <section className="border-b border-stone-300 bg-stone-100 px-6 py-12 text-center">
+        <span className="inline-block rounded-full border border-stone-300 bg-stone-100 px-4 py-1 text-xs font-bold uppercase tracking-wider text-emerald-950">
           Winter / Spring 2027
         </span>
         <h1 className="mt-4 text-4xl font-extrabold text-emerald-950">
           Master Schedule &amp; Calendar
         </h1>
-        <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-600">
+        <p className="mx-auto mt-3 max-w-2xl text-lg text-slate-700">
           Ordered by start date. Filter by program or day of the week to find your child&apos;s sessions.
         </p>
 
@@ -154,10 +154,11 @@ export default function SchedulesPage() {
               <button
                 key={category}
                 onClick={() => setProgramFilter(category)}
-                className={`rounded-lg px-4 py-2 text-xs font-bold transition ${
+                aria-pressed={programFilter === category}
+                className={`min-h-11 rounded-lg px-4 py-2 text-xs font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-900 ${
                   programFilter === category
                     ? "bg-emerald-900 text-white shadow-sm"
-                    : "border border-amber-200 bg-white text-slate-700 hover:bg-amber-50"
+                    : "border border-stone-300 bg-white text-emerald-950 hover:bg-stone-200"
                 }`}
               >
                 {category === "All" ? "All Programs" : category}
@@ -174,10 +175,11 @@ export default function SchedulesPage() {
             <button
               key={day}
               onClick={() => setDayFilter(day)}
-              className={`rounded-full px-3 py-1 text-xs font-semibold transition ${
+              aria-pressed={dayFilter === day}
+              className={`min-h-11 rounded-full px-3 py-1 text-xs font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-900 ${
                 dayFilter === day
-                  ? "bg-amber-400 text-emerald-950 shadow-sm"
-                  : "border border-amber-100 bg-white text-slate-600 hover:bg-amber-50"
+                  ? "bg-emerald-900 text-white shadow-sm"
+                  : "border border-stone-300 bg-white text-emerald-950 hover:bg-stone-200"
               }`}
             >
               {day}
@@ -189,7 +191,7 @@ export default function SchedulesPage() {
       {/* Chronological Schedule List */}
       <section className="mx-auto max-w-4xl space-y-4 px-6 py-12">
         {visibleSessions.length === 0 ? (
-          <div className="rounded-2xl border border-amber-100 bg-white p-8 text-center text-sm text-slate-600 shadow-md shadow-emerald-950/5">
+          <div className="rounded-2xl border border-stone-200 bg-white p-8 text-center text-sm text-slate-600 shadow-md shadow-emerald-950/5">
             No sessions match both filters.{" "}
             <button
               onClick={() => {
@@ -205,21 +207,17 @@ export default function SchedulesPage() {
           visibleSessions.map((item, idx) => (
             <div
               key={`${item.program}-${item.title}-${idx}`}
-              className={`flex flex-col justify-between gap-4 rounded-2xl border border-amber-100 border-t-4 bg-white p-6 shadow-md shadow-emerald-950/5 sm:flex-row sm:items-center ${
-                item.sessionWave === "January Start"
-                  ? "border-t-emerald-800"
-                  : "border-t-amber-400"
-              }`}
+              className="flex flex-col justify-between gap-4 rounded-2xl border border-stone-200 border-t-4 border-t-emerald-800 bg-white p-6 shadow-md shadow-emerald-950/5 sm:flex-row sm:items-center"
             >
               <div>
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-bold text-emerald-950">
+                  <span className="rounded-full border border-stone-300 bg-stone-100 px-2.5 py-0.5 text-xs font-bold text-emerald-950">
                     {item.program}
                   </span>
                   <span className="text-xs font-bold uppercase text-emerald-800">
                     {item.grades}
                   </span>
-                  <span className="text-xs font-semibold text-slate-400">
+                  <span className="text-xs font-semibold text-slate-600">
                     &bull; {item.sessionWave}
                   </span>
                 </div>
@@ -241,7 +239,7 @@ export default function SchedulesPage() {
 
               <Link
                 href={item.href}
-                className="inline-block shrink-0 rounded-lg border border-emerald-800 bg-white px-4 py-2 text-center text-xs font-bold text-emerald-900 transition hover:bg-emerald-50"
+                className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-lg bg-emerald-900 px-4 py-2 text-center text-xs font-bold text-white transition hover:bg-emerald-800"
               >
                 Register &rarr;
               </Link>
@@ -253,7 +251,7 @@ export default function SchedulesPage() {
         <div className="flex flex-wrap justify-center gap-4 pt-6">
           <Link
             href="/"
-            className="inline-block rounded-lg border-2 border-emerald-900 px-6 py-3 font-semibold text-emerald-900 transition hover:bg-emerald-50"
+            className="inline-block rounded-lg border-2 border-emerald-900 bg-stone-50 px-6 py-3 font-semibold text-emerald-900 transition hover:bg-stone-200"
           >
             Back to Home
           </Link>
