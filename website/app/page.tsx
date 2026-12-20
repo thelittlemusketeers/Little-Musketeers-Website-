@@ -1,15 +1,8 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
-
-type ProgramCategory = "pk3" | "pk4-grade3" | "grade3-8" | "camps" | "all-ages";
-type ProgramFilter = "all" | Exclude<ProgramCategory, "all-ages">;
 
 interface Program {
   title: string;
   grades: string;
-  category: ProgramCategory;
   schedule: string;
   description: string;
   status?: string;
@@ -21,7 +14,6 @@ const programs: Program[] = [
   {
     title: "FUNdamentals",
     grades: "Grades PK4–3",
-    category: "pk4-grade3",
     schedule: "Days & Times Coming Soon (Update in data file)",
     description: "Core sports skills, coordination, and playful games.",
     href: "/fundamentals",
@@ -29,7 +21,6 @@ const programs: Program[] = [
   {
     title: "Saturday Sports",
     grades: "PK3",
-    category: "pk3",
     schedule: "Saturday dates and times coming soon",
     description: "Saturday sports opportunities for PK3 students.",
     status: "Dates Coming Soon",
@@ -38,7 +29,6 @@ const programs: Program[] = [
   {
     title: "Club Sports",
     grades: "Grades 3–8",
-    category: "grade3-8",
     schedule: "Days & Times Coming Soon (Update in data file)",
     description: "Multi-sport sessions, friendly competitions, and games.",
     href: "/club-sports",
@@ -46,7 +36,6 @@ const programs: Program[] = [
   {
     title: "Leagues",
     grades: "All Ages",
-    category: "all-ages",
     schedule: "Season Dates Coming Soon",
     description: "Organized team play for different ages and skill levels.",
     href: "/leagues",
@@ -54,7 +43,6 @@ const programs: Program[] = [
   {
     title: "Summer Camp",
     grades: "All Ages",
-    category: "camps",
     schedule: "Seasonal dates and times coming soon",
     description: "Seasonal camp sessions, games, and summer fun.",
     status: "Coming Soon",
@@ -62,21 +50,7 @@ const programs: Program[] = [
   },
 ];
 
-const programFilters: { id: ProgramFilter; label: string }[] = [
-  { id: "all", label: "All Programs" },
-  { id: "pk3", label: "PK3" },
-  { id: "pk4-grade3", label: "PK4–Grade 3" },
-  { id: "grade3-8", label: "Grades 3–8" },
-  { id: "camps", label: "Camps" },
-];
-
 export default function Home() {
-  const [activeFilter, setActiveFilter] = useState<ProgramFilter>("all");
-  const visiblePrograms =
-    activeFilter === "all"
-      ? programs
-      : programs.filter((program) => program.category === activeFilter);
-
   return (
     <main
       id="home"
@@ -188,36 +162,8 @@ export default function Home() {
             </p>
           </div>
 
-          <div
-            aria-label="Filter programs by age or type"
-            className="mt-7 flex gap-2 overflow-x-auto pb-2"
-          >
-            {programFilters.map((filter) => {
-              const isActive = activeFilter === filter.id;
-
-              return (
-                <button
-                  key={filter.id}
-                  type="button"
-                  aria-pressed={isActive}
-                  onClick={() => setActiveFilter(filter.id)}
-                  className={`min-h-10 shrink-0 rounded-full border px-4 py-2 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-900 ${
-                    isActive
-                      ? "border-amber-400 bg-amber-400 text-emerald-950"
-                      : "border-slate-300 bg-white text-slate-700 hover:border-amber-400 hover:bg-amber-50"
-                  }`}
-                >
-                  {filter.label}
-                </button>
-              );
-            })}
-          </div>
-
-          <div
-            aria-live="polite"
-            className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
-          >
-            {visiblePrograms.map((program) => (
+          <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {programs.map((program) => (
               <article
                 key={program.title}
                 className="flex min-h-64 flex-col rounded-xl border border-amber-100 border-t-4 border-t-emerald-800 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:p-6"
