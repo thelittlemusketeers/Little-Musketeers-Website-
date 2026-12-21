@@ -86,7 +86,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl">
           <div className="max-w-2xl border-b-2 border-slate-300 pb-4">
             <h2 className="text-3xl font-black uppercase tracking-tight text-green-950 sm:text-4xl">Programs for every student.</h2>
-            <p className="mt-4 leading-7 text-slate-600">Select a grade</p>
+            <p className="mt-4 leading-7 text-slate-600">Select a grade → Select a program</p>
           </div>
           <div aria-label="Choose a grade group or camps" className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4" role="group">
             {filters.map((item) => (
@@ -96,7 +96,7 @@ export default function Home() {
                 aria-pressed={filter === item}
                 onClick={() => setFilter(filter === item ? null : item)}
                 className={`flex min-h-32 flex-col items-start justify-between rounded-xl border-2 p-5 text-left shadow-sm transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900 ${
-                  filter === item ? "border-green-950 bg-green-950 text-white" : "border-slate-300 bg-white text-green-950 hover:border-green-900"
+                  filter === item ? "border-green-950 bg-green-950 text-white" : "border-slate-300 bg-white text-green-950 hover:border-green-900 hover:bg-green-50 focus-visible:bg-green-50 active:bg-green-100"
                 }`}
               >
                 <span className="text-xl font-black">{item}</span>
@@ -128,10 +128,9 @@ export default function Home() {
                   key={program.title}
                   href={program.href}
                   aria-label={`${program.action}: ${program.title}`}
-                  className={`${cardClass} group transition hover:border-yellow-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900`}
+                  className={`${cardClass} transition hover:border-green-900 hover:bg-green-50 focus-visible:bg-green-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900 active:bg-green-100`}
                 >
                   {content}
-                  <span aria-hidden="true" className="text-xl font-bold text-green-800 transition group-hover:translate-x-1">→</span>
                 </Link>
               ) : (
                 <div key={program.title} className={cardClass}>{content}</div>
