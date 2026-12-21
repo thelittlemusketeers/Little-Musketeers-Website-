@@ -100,11 +100,6 @@ export default function Home() {
                 }`}
               >
                 <span className="text-xl font-black">{item}</span>
-                {item === "Camps" && (
-                  <span className={`text-sm font-bold ${filter === item ? "text-yellow-300" : "text-green-800"}`}>
-                    Explore camps
-                  </span>
-                )}
               </button>
             ))}
           </div>
