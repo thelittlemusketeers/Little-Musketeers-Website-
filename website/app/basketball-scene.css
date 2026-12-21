@@ -1,0 +1,113 @@
+.basketball-scene {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: 1.5rem;
+  box-shadow: 0 24px 60px rgb(0 0 0 / 20%);
+}
+
+.basketball-pause {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 0.4rem;
+  background: #103d30;
+  padding: 0.5rem 0.75rem;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.basketball-pause:focus-visible {
+  outline: 2px solid #facc15;
+  outline-offset: 3px;
+}
+
+.basketball-scene[data-paused="true"] * {
+  animation-play-state: paused;
+}
+
+.basketball-scene svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.basketball-countdown {
+  animation: basketball-countdown 12s steps(10, end) infinite;
+}
+
+.basketball-ball {
+  animation: basketball-shot 12s linear infinite;
+}
+
+.basketball-player-one,
+.basketball-player-two,
+.basketball-shooter {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+}
+
+.basketball-player-one {
+  animation: basketball-hustle 0.8s ease-in-out infinite alternate;
+}
+
+.basketball-player-two {
+  animation: basketball-hustle 0.95s ease-in-out -0.3s infinite alternate-reverse;
+}
+
+.basketball-shooter {
+  animation: basketball-shoot 12s ease-in-out infinite;
+}
+
+.basketball-celebration {
+  opacity: 0;
+  animation: basketball-celebrate 12s ease-out infinite;
+}
+
+@keyframes basketball-countdown {
+  0% { transform: translateY(0); }
+  83.333%, 100% { transform: translateY(-500px); }
+}
+
+@keyframes basketball-shot {
+  0%, 58% { transform: translate(0, 0); }
+  66.667% { transform: translate(70px, -95px); }
+  75% { transform: translate(170px, -135px); }
+  83.333% { transform: translate(251px, -65px); }
+  91.667%, 100% { transform: translate(251px, 55px); }
+}
+
+@keyframes basketball-hustle {
+  from { transform: rotate(-3deg) translateY(0); }
+  to { transform: rotate(3deg) translateY(-5px); }
+}
+
+@keyframes basketball-shoot {
+  0%, 54%, 72%, 100% { transform: translateY(0) rotate(0); }
+  62% { transform: translateY(-22px) rotate(-6deg); }
+}
+
+@keyframes basketball-celebrate {
+  0%, 82% { opacity: 0; }
+  85%, 98% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .basketball-countdown,
+  .basketball-ball,
+  .basketball-player-one,
+  .basketball-player-two,
+  .basketball-shooter,
+  .basketball-celebration {
+    animation: none;
+  }
+
+  .basketball-pause {
+    display: none;
+  }
+}

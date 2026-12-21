@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { BasketballScene } from "./basketball-scene";
 import { SiteFooter, SiteHeader } from "./site-chrome";
 
 type Filter = "PK3" | "PK4–Grade 3" | "Grades 3–8" | "Camps";
@@ -68,7 +69,7 @@ export default function Home() {
       <section className="relative overflow-hidden bg-green-950 text-white">
         <div aria-hidden="true" className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full border border-white/10 sm:h-[36rem] sm:w-[36rem]" />
         <div aria-hidden="true" className="pointer-events-none absolute -right-16 top-16 h-64 w-64 rounded-full border border-yellow-400/20 sm:h-96 sm:w-96" />
-        <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
+        <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-2 lg:gap-12">
           <div className="max-w-3xl">
             <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-yellow-300">
               <span className="h-px w-8 bg-yellow-400" /> Co-ed basketball league
@@ -85,6 +86,7 @@ export default function Home() {
               </Link>
             </div>
           </div>
+          <BasketballScene />
         </div>
       </section>
 
