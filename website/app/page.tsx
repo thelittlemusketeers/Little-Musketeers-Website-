@@ -15,8 +15,8 @@ const programs: ({
 } & ({ href: string; action: string } | { href?: never; action?: never }))[] = [
   {
     title: "FUNdamentals",
-    grades: "PK3, PK4 & Grades K–8 / All Grades",
-    filters: ["PK3", "PK4–Grade 3", "Grades 3–8"],
+    grades: "PK4 & Grades K–8",
+    filters: ["PK4–Grade 3", "Grades 3–8"],
     href: "/fundamentals",
     action: "View Details",
     accent: "border-t-green-900",
@@ -25,8 +25,6 @@ const programs: ({
     title: "Saturday Sports",
     grades: "PK3",
     filters: ["PK3"],
-    href: "mailto:VariableYSports@Gmail.com?subject=Saturday%20Sports%20Interest%20List&body=Please%20add%20me%20to%20the%20Saturday%20Sports%20interest%20list.",
-    action: "Join the Interest List",
     accent: "border-t-yellow-600",
   },
   {
@@ -39,8 +37,8 @@ const programs: ({
   },
   {
     title: "Leagues",
-    grades: "All Ages",
-    filters: ["PK3", "PK4–Grade 3", "Grades 3–8"],
+    grades: "See league details",
+    filters: ["PK4–Grade 3", "Grades 3–8"],
     href: "/leagues",
     action: "View Details",
     accent: "border-t-yellow-600",
@@ -119,9 +117,6 @@ export default function Home() {
                 <div>
                   <h3 className="text-lg font-black text-green-950">{program.title}</h3>
                   <p className="mt-1 text-sm font-semibold text-slate-600">{program.grades}</p>
-                  {program.href?.startsWith("mailto:") && (
-                    <p className="mt-1 text-xs text-slate-600">Email interest list</p>
-                  )}
                 </div>
               );
               const cardClass = `flex min-h-28 items-center justify-between gap-4 rounded-xl border border-slate-200 border-t-4 ${program.accent} bg-white p-5 shadow-sm`;
