@@ -84,7 +84,7 @@ export default function Home() {
                 Announcements <span aria-hidden="true" className="ml-3">→</span>
               </Link>
               <Link href="/schedules" className="inline-flex min-h-12 items-center justify-center rounded-md border border-white/50 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10">
-                View Master Schedule
+                View Schedule
               </Link>
             </div>
           </div>

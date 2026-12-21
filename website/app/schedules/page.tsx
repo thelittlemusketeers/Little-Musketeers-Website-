@@ -126,7 +126,7 @@ export default function SchedulesPage() {
           Winter / Spring 2027
         </span>
         <h1 className="mt-4 text-4xl font-extrabold">
-          Master Schedule &amp; Calendar
+          Program Schedule
         </h1>
         <p className="mx-auto mt-3 max-w-2xl text-lg text-green-50">
           Ordered by start date. Filter by program or day of the week to find your child&apos;s sessions.

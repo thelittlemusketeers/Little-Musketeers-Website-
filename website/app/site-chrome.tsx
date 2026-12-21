@@ -9,7 +9,7 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
           </Link>
           <div className="flex w-full items-center gap-4 overflow-x-auto whitespace-nowrap pb-1 text-sm font-semibold text-white sm:gap-6 lg:w-auto lg:pb-0">
             <a href={home ? "#programs" : "/#programs"} className="hover:text-yellow-300">Programs</a>
-            <Link href="/schedules" className="hover:text-yellow-300">Calendar</Link>
+            <Link href="/schedules" className="hover:text-yellow-300">Schedule</Link>
             <Link href="/announcements" className="hover:text-yellow-300">Announcements</Link>
             <a href="https://st-theresa-athletics.vercel.app/" className="rounded-md border border-yellow-400 px-3 py-2 text-yellow-300 transition hover:bg-yellow-400 hover:text-green-950">
               St. Theresa Athletics <span aria-hidden="true">↗</span>
