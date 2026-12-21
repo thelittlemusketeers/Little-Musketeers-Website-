@@ -8,12 +8,12 @@ const announcements = [
   {
     label: "Friday Club Sports",
     heading: "Friday Club Sports Now Available",
-    date: "Starts January 8",
+    schedule: "Fridays",
     grades: "Grades 3–8",
     description:
       "Registration is open for our co-ed Friday afternoon sessions featuring Volleyball and Flag-Football skill development, friendly competitions, and modified games.",
     details: [
-      <><strong>Session Dates:</strong> Fridays, January 8 – March 5 (Volleyball in Jan; Flag-Football in Feb/Mar)</>,
+      <><strong>Classes:</strong> 4 per sport</>,
       <><strong>Session Time:</strong> 3:00 PM – 5:00 PM</>,
       <><strong>Program Fee:</strong> $150 (1 Sport) | $275 (Both Sports — Save $25) via Square</>,
     ],
@@ -23,14 +23,16 @@ const announcements = [
   {
     label: "FUNdamentals",
     heading: "FUNdamentals Are Back",
-    date: "Starts January 11",
+    schedule: "Weekdays",
     grades: "Grades PK4–3",
     description:
-      "Weekday skill-building sessions across Soccer, Track & Field, Volleyball, and Flag Football designed to build coordination, confidence, and teamwork.",
+      "Weekday skill-building sessions across multiple sports designed to build coordination, confidence, and teamwork.",
     details: [
-      <><strong>Mon / Wed (PK4 &amp; Kindergarten):</strong> Soccer (Jan 11 – Feb 8) &amp; Track &amp; Field (Feb 24 – Mar 24)</>,
-      <><strong>Tue / Thu (Grades K–3):</strong> Volleyball for Grades 1–3 (Jan 12 – Feb 4) &amp; Flag Football for Grades K–2 (Feb 16 – Mar 11)</>,
+      <><strong>Mon / Wed:</strong> PK4 &amp; Kindergarten</>,
+      <><strong>Tue / Thu:</strong> Grades K–3</>,
+      <><strong>Classes:</strong> 8 per session</>,
       <><strong>Session Time:</strong> 5:00 PM – 5:40 PM</>,
+      <><strong>Program Fee:</strong> $200 per session | $340 for any two sessions</>,
     ],
     href: "/fundamentals",
     action: "View FUNdamentals & Register",
@@ -38,12 +40,12 @@ const announcements = [
   {
     label: "Basketball League",
     heading: "Co-ed Basketball League",
-    date: "Starts January 30",
+    schedule: "Saturdays",
     grades: "Grades 1–4",
     description:
       "Registration is now open for our Saturday Co-ed Basketball League focused on skill development, teamwork, and game understanding in a positive, structured environment.",
     details: [
-      <><strong>Season Dates:</strong> Saturdays, January 30 – March 20 (opens with Training Camp on Jan. 30)</>,
+      <><strong>Season:</strong> 8 Saturday sessions, including training camp and games</>,
       <><strong>Session Times:</strong> 9:00 AM (Grades 1 &amp; 2) | 10:00 AM (Grades 3 &amp; 4)</>,
       <><strong>Program Fee:</strong> $175 — Pay online via Square (or Check payable to Variable Y Sports)</>,
     ],
@@ -96,7 +98,7 @@ export default function AnnouncementsPage() {
               </div>
               <div className="relative max-w-2xl">
                 <span className="inline-block rounded bg-yellow-400 px-3 py-1 text-xs font-black uppercase tracking-wide text-green-950">
-                  {announcement.date}
+                  {announcement.schedule}
                 </span>
                 <h2 className="mt-5 text-3xl font-black leading-tight sm:text-5xl">
                   {announcement.heading}
