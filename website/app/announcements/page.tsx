@@ -69,7 +69,7 @@ export default function AnnouncementsPage() {
           Winter / Spring 2027
         </span>
         <h1 className="mt-4 text-4xl font-black uppercase sm:text-5xl">
-          Announcements
+          Highlights
         </h1>
         <p className="mx-auto mt-3 max-w-2xl text-lg text-green-50">
           Latest program updates, registration notices, and important reminders for families.
@@ -78,7 +78,7 @@ export default function AnnouncementsPage() {
 
       <section
         className="mx-auto max-w-5xl px-5 py-12 sm:px-8 sm:py-16"
-        aria-label="Program announcements"
+        aria-label="Program highlights"
         aria-roledescription="carousel"
       >
         <div aria-live="polite" aria-atomic="true">
@@ -128,7 +128,7 @@ export default function AnnouncementsPage() {
           <button
             type="button"
             onClick={() => moveSlide(-1)}
-            aria-label="Previous announcement"
+            aria-label="Previous highlight"
             className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-green-900 bg-white text-2xl font-bold text-green-950 transition hover:bg-green-950 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900"
           >
             <span aria-hidden="true">←</span>
@@ -139,14 +139,14 @@ export default function AnnouncementsPage() {
           <button
             type="button"
             onClick={() => moveSlide(1)}
-            aria-label="Next announcement"
+            aria-label="Next highlight"
             className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-green-900 bg-white text-2xl font-bold text-green-950 transition hover:bg-green-950 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900"
           >
             <span aria-hidden="true">→</span>
           </button>
         </div>
 
-        <div aria-label="Choose an announcement" className="mt-5 flex flex-wrap justify-center gap-2">
+        <div aria-label="Choose a highlight" className="mt-5 flex flex-wrap justify-center gap-2">
           {announcements.map((item, index) => (
             <button
               key={item.label}
