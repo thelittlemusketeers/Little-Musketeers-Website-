@@ -11,6 +11,7 @@ const programs: ({
   title: string;
   grades?: string;
   description?: string;
+  status?: string;
   filters: Filter[];
 } & ({ href: string; action: string } | { href?: never; action?: never }))[] = [
   {
@@ -24,6 +25,7 @@ const programs: ({
   {
     title: "Saturday Sports",
     description: "A playful introduction to movement and sports.",
+    status: "Coming soon",
     filters: ["PK3"],
   },
   {
@@ -43,6 +45,7 @@ const programs: ({
   {
     title: "Summer Camp",
     grades: "Grades PK4–7",
+    status: "Coming soon",
     filters: ["Camps"],
   },
 ];
@@ -113,6 +116,9 @@ export default function Home() {
                   )}
                   {program.description && (
                     <p className="mt-1 text-sm text-slate-600">{program.description}</p>
+                  )}
+                  {program.status && (
+                    <p className="mt-2 text-sm font-bold text-green-800">{program.status}</p>
                   )}
                 </div>
               );
