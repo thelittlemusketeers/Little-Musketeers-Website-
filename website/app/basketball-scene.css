@@ -46,17 +46,27 @@
 
 .basketball-player-one,
 .basketball-player-two,
+.basketball-passer,
+.basketball-teammate,
 .basketball-shooter {
   transform-box: fill-box;
   transform-origin: center bottom;
 }
 
 .basketball-player-one {
-  animation: basketball-hustle 0.8s ease-in-out infinite alternate;
+  animation: basketball-defense-one 2.4s ease-in-out infinite alternate;
 }
 
 .basketball-player-two {
-  animation: basketball-hustle 0.95s ease-in-out -0.3s infinite alternate-reverse;
+  animation: basketball-defense-two 2.7s ease-in-out -0.3s infinite alternate;
+}
+
+.basketball-passer {
+  animation: basketball-passer-run 12s ease-in-out infinite;
+}
+
+.basketball-teammate {
+  animation: basketball-teammate-run 12s ease-in-out infinite;
 }
 
 .basketball-shooter {
@@ -74,25 +84,53 @@
 }
 
 @keyframes basketball-shot {
-  0%, 58% { transform: translate(0, 0); }
+  0%, 8.333% { transform: translate(-137px, 67px); }
+  14.583% { transform: translate(-41px, -13px); }
+  20.833%, 27.083% { transform: translate(94px, 82px); }
+  34.375% { transform: translate(44px, -21px); }
+  41.667%, 58% { transform: translate(0, 0); }
   66.667% { transform: translate(70px, -95px); }
   75% { transform: translate(170px, -135px); }
   83.333% { transform: translate(251px, -65px); }
   91.667%, 100% { transform: translate(251px, 55px); }
 }
 
-@keyframes basketball-hustle {
-  from { transform: rotate(-3deg) translateY(0); }
-  to { transform: rotate(3deg) translateY(-5px); }
+@keyframes basketball-defense-one {
+  0% { transform: translate(0, 0) rotate(-4deg); }
+  50% { transform: translate(18px, -7px) rotate(4deg); }
+  100% { transform: translate(34px, 0) rotate(-4deg); }
+}
+
+@keyframes basketball-defense-two {
+  0% { transform: translate(0, 0) rotate(4deg); }
+  50% { transform: translate(-16px, -7px) rotate(-4deg); }
+  100% { transform: translate(-28px, 0) rotate(4deg); }
+}
+
+@keyframes basketball-passer-run {
+  0%, 8.333%, 100% { transform: translate(0, 0); }
+  18% { transform: translate(16px, -7px) rotate(5deg); }
+  33% { transform: translate(32px, 0) rotate(-4deg); }
+  50% { transform: translate(48px, -8px) rotate(4deg); }
+  75% { transform: translate(30px, 0) rotate(-4deg); }
+}
+
+@keyframes basketball-teammate-run {
+  0%, 20.833%, 27.083%, 100% { transform: translate(0, 0); }
+  10% { transform: translate(-22px, -7px) rotate(-5deg); }
+  42% { transform: translate(24px, -7px) rotate(5deg); }
+  60% { transform: translate(38px, 0) rotate(-4deg); }
+  82% { transform: translate(18px, -6px) rotate(4deg); }
 }
 
 @keyframes basketball-shoot {
-  0%, 54%, 72%, 100% { transform: translateY(0) rotate(0); }
+  0%, 41.667%, 54%, 72%, 100% { transform: translateY(0) rotate(0); }
+  20% { transform: translate(-20px, -7px) rotate(-4deg); }
   62% { transform: translateY(-22px) rotate(-6deg); }
 }
 
 @keyframes basketball-celebrate {
-  0%, 82% { opacity: 0; }
+  0%, 83.333% { opacity: 0; }
   85%, 98% { opacity: 1; }
   100% { opacity: 0; }
 }
@@ -102,6 +140,8 @@
   .basketball-ball,
   .basketball-player-one,
   .basketball-player-two,
+  .basketball-passer,
+  .basketball-teammate,
   .basketball-shooter,
   .basketball-celebration {
     animation: none;

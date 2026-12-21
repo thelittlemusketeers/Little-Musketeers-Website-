@@ -82,11 +82,11 @@ export function BasketballScene() {
         <path d="M502 153 L509 182 M518 153 V187 M535 153 L528 185 M503 164 H542 M506 175 H539" stroke="#f8fafc" strokeOpacity=".8" strokeWidth="2" />
         <ellipse cx="522" cy="146" rx="28" ry="5" fill="#e47736" stroke="#923c1f" strokeWidth="3" />
 
-        <Player x={96} y={260} skin="#a9623b" hair="#30221b" jersey="#15805b" number="3" className="basketball-player-one" />
+        <Player x={96} y={260} skin="#a9623b" hair="#30221b" jersey="#15805b" number="3" className="basketball-passer" />
         <Player x={161} y={215} skin="#ebba89" hair="#4b2d23" jersey="#e2aa26" number="4" pose="defending" className="basketball-player-two" />
         <Player x={232} y={250} skin="#b66f4c" hair="#2b211d" jersey="#15805b" number="7" pose="shooting" className="basketball-shooter" />
         <Player x={328} y={239} skin="#d89c70" hair="#39241b" jersey="#e2aa26" number="8" pose="defending" className="basketball-player-one" />
-        <Player x={404} y={273} skin="#855137" hair="#241915" jersey="#15805b" number="5" className="basketball-player-two" />
+        <Player x={404} y={273} skin="#855137" hair="#241915" jersey="#15805b" number="5" className="basketball-teammate" />
         <Player x={477} y={239} skin="#e9b18b" hair="#633b26" jersey="#e2aa26" number="2" pose="defending" className="basketball-player-one" />
 
         <g className="basketball-ball">
