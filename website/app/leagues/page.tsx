@@ -37,14 +37,6 @@ export default function LeaguesPage() {
                 in a positive and structured environment.
               </p>
             </div>
-            <a
-              href={SQUARE_PAYMENT_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-12 shrink-0 items-center justify-center self-start rounded-lg bg-yellow-400 px-6 py-3 text-sm font-bold text-green-950 shadow-sm transition hover:bg-yellow-300 md:self-auto"
-            >
-              Register &amp; Pay: $175 &rarr;
-            </a>
           </div>
         </div>
       </section>
