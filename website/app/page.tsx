@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { SiteFooter, SiteHeader } from "./site-chrome";
 
-type Filter = "PK3" | "PK4–Grade 3" | "Grades 3–8" | "Camps";
+type Filter = "PK3" | "PK4–3rd Grade" | "Grades 3–8" | "Camps";
 
 // Update program details, links, and filter groups here.
 const programs: ({
@@ -17,7 +17,7 @@ const programs: ({
     title: "FUNdamentals",
     grades: "PK4–Grade 3",
     description: "Build skills, confidence, and a love of sports through fun, active play.",
-    filters: ["PK4–Grade 3"],
+    filters: ["PK4–3rd Grade"],
     href: "/fundamentals",
     action: "View Details",
   },
@@ -36,18 +36,18 @@ const programs: ({
   {
     title: "Leagues",
     grades: "See league details",
-    filters: ["PK4–Grade 3"],
+    filters: [],
     href: "/leagues",
     action: "View Details",
   },
   {
     title: "Summer Camp",
     grades: "Grades PK4–7",
-    filters: ["PK4–Grade 3", "Camps"],
+    filters: ["PK4–3rd Grade", "Camps"],
   },
 ];
 
-const filters: Filter[] = ["PK3", "PK4–Grade 3", "Grades 3–8", "Camps"];
+const filters: Filter[] = ["PK3", "PK4–3rd Grade", "Grades 3–8", "Camps"];
 
 export default function Home() {
   const [filter, setFilter] = useState<Filter | null>(null);
@@ -109,7 +109,7 @@ export default function Home() {
               const content = (
                 <div>
                   <h3 className="text-lg font-black text-green-950">{program.title}</h3>
-                  {program.grades && !(filter === "PK4–Grade 3" && program.title === "FUNdamentals") && (
+                  {program.grades && !(filter === "PK4–3rd Grade" && program.title === "FUNdamentals") && (
                     <p className="mt-1 text-sm font-semibold text-slate-600">{program.grades}</p>
                   )}
                   {program.description && (
