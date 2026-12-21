@@ -15,7 +15,7 @@ const programs: ({
 } & ({ href: string; action: string } | { href?: never; action?: never }))[] = [
   {
     title: "FUNdamentals",
-    grades: "PK4 & Grades K–8",
+    grades: "PK4–Grade 3",
     filters: ["PK4–Grade 3", "Grades 3–8"],
     href: "/fundamentals",
     action: "View Details",
@@ -116,7 +116,9 @@ export default function Home() {
               const content = (
                 <div>
                   <h3 className="text-lg font-black text-green-950">{program.title}</h3>
-                  <p className="mt-1 text-sm font-semibold text-slate-600">{program.grades}</p>
+                  {!(filter === "PK4–Grade 3" && program.title === "FUNdamentals") && (
+                    <p className="mt-1 text-sm font-semibold text-slate-600">{program.grades}</p>
+                  )}
                 </div>
               );
               const cardClass = `flex min-h-28 items-center justify-between gap-4 rounded-xl border border-slate-200 border-t-4 ${program.accent} bg-white p-5 shadow-sm`;
