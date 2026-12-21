@@ -86,7 +86,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl">
           <div className="max-w-2xl border-b-2 border-slate-300 pb-4">
             <h2 className="text-3xl font-black uppercase tracking-tight text-green-950 sm:text-4xl">Programs for every student.</h2>
-            <p className="mt-4 leading-7 text-slate-600">Find your game <span aria-hidden="true">↓</span></p>
+            <p className="mt-4 leading-7 text-slate-600">Select a grade</p>
           </div>
           <div aria-label="Choose a grade group or camps" className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4" role="group">
             {filters.map((item) => (
@@ -100,9 +100,11 @@ export default function Home() {
                 }`}
               >
                 <span className="text-xl font-black">{item}</span>
-                <span className={`text-sm font-bold ${filter === item ? "text-yellow-300" : "text-green-800"}`}>
-                  {item === "Camps" && "Explore camps"} <span aria-hidden="true">→</span>
-                </span>
+                {item === "Camps" && (
+                  <span className={`text-sm font-bold ${filter === item ? "text-yellow-300" : "text-green-800"}`}>
+                    Explore camps
+                  </span>
+                )}
               </button>
             ))}
           </div>
