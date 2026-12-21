@@ -1,16 +1,10 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
 import { SiteFooter, SiteHeader } from "./site-chrome";
 
-type Filter = "All" | "PK3" | "PK4–Grade 3" | "Grades 3–8" | "Camps";
-
-// Update program links and filter groups here.
+// Update program details and links here.
 const programs: {
   title: string;
   grades: string;
-  filters: Filter[];
   href: string;
   action: string;
   accent: string;
@@ -18,7 +12,6 @@ const programs: {
   {
     title: "FUNdamentals",
     grades: "Grades PK3–8 / All Grades",
-    filters: ["PK3", "PK4–Grade 3", "Grades 3–8"],
     href: "/fundamentals",
     action: "View Details",
     accent: "border-t-green-900",
@@ -26,7 +19,6 @@ const programs: {
   {
     title: "Saturday Sports",
     grades: "PK3",
-    filters: ["PK3"],
     href: "mailto:VariableYSports@Gmail.com?subject=Saturday%20Sports%20Interest%20List&body=Please%20add%20me%20to%20the%20Saturday%20Sports%20interest%20list.",
     action: "Join the Interest List",
     accent: "border-t-yellow-600",
@@ -34,7 +26,6 @@ const programs: {
   {
     title: "Club Sports",
     grades: "Grades 3–8",
-    filters: ["Grades 3–8"],
     href: "/club-sports",
     action: "View Details",
     accent: "border-t-green-900",
@@ -42,7 +33,6 @@ const programs: {
   {
     title: "Leagues",
     grades: "All Ages",
-    filters: ["PK3", "PK4–Grade 3", "Grades 3–8"],
     href: "/leagues",
     action: "View Details",
     accent: "border-t-yellow-600",
@@ -50,21 +40,13 @@ const programs: {
   {
     title: "Summer Camp",
     grades: "Grades PK4–7",
-    filters: ["PK4–Grade 3", "Grades 3–8", "Camps"],
     href: "mailto:VariableYSports@Gmail.com?subject=Summer%20Camp%20Interest%20List&body=Please%20add%20me%20to%20the%20Summer%20Camp%20interest%20list.",
     action: "Join the Interest List",
     accent: "border-t-green-900",
   },
 ];
 
-const filters: Filter[] = ["All", "PK3", "PK4–Grade 3", "Grades 3–8", "Camps"];
-
 export default function Home() {
-  const [filter, setFilter] = useState<Filter>("All");
-  const visiblePrograms = programs.filter(
-    (program) => filter === "All" || program.filters.includes(filter),
-  );
-
   return (
     <main id="home" className="min-h-screen bg-white text-slate-800">
       <SiteHeader home />
@@ -101,23 +83,8 @@ export default function Home() {
             <h2 className="text-3xl font-black tracking-tight text-green-950 sm:text-4xl">Programs for every athlete.</h2>
             <p className="mt-4 leading-7 text-slate-600">From first steps to team play, there&apos;s a place to learn, grow, and have fun.</p>
           </div>
-          <div aria-label="Filter programs" className="mt-8 flex flex-wrap gap-2">
-            {filters.map((item) => (
-              <button
-                key={item}
-                type="button"
-                aria-pressed={filter === item}
-                onClick={() => setFilter(item)}
-                className={`min-h-11 rounded-full border px-4 py-2 text-sm font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900 ${
-                  filter === item ? "border-yellow-600 bg-yellow-400 text-green-950" : "border-slate-300 bg-white text-green-950 hover:bg-slate-100"
-                }`}
-              >
-                {item === "All" ? "All Programs" : item}
-              </button>
-            ))}
-          </div>
-          <div className="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {visiblePrograms.map((program) => (
+          <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {programs.map((program) => (
               <Link
                 key={program.title}
                 href={program.href}
