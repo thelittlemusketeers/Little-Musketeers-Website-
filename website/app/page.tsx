@@ -103,7 +103,6 @@ export default function Home() {
               </button>
             ))}
           </div>
-          <p className="mt-2 text-sm text-slate-600">Select a filter again to clear it.</p>
           <div className="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {visiblePrograms.map((program) => {
               const content = (
