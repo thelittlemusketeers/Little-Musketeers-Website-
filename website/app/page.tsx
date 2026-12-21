@@ -51,6 +51,12 @@ const programs: ({
 ];
 
 const filters: Filter[] = ["PK3", "PK4–3rd Grade", "Grades 3–8", "Camps"];
+const filterDetails: Record<Filter, string> = {
+  PK3: "Saturdays",
+  "PK4–3rd Grade": "Monday–Thursday",
+  "Grades 3–8": "Fridays",
+  Camps: "Coming soon",
+};
 
 export default function Home() {
   const [filter, setFilter] = useState<Filter | null>(null);
@@ -103,6 +109,9 @@ export default function Home() {
                 }`}
               >
                 <span className="text-xl font-black">{item}</span>
+                <span className={`mt-2 text-sm font-bold ${filter === item ? "text-yellow-300" : "text-green-800"}`}>
+                  {filterDetails[item]}
+                </span>
               </button>
             ))}
           </div>
