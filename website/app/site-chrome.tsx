@@ -26,7 +26,6 @@ export function SiteFooter() {
       <div className="mx-auto flex max-w-7xl flex-col justify-between gap-6 sm:flex-row sm:items-end">
         <div>
           <p className="text-lg font-extrabold">Little Musketeers Sports</p>
-          <p className="mt-2 text-sm text-green-100">One for all. All for one.</p>
         </div>
         <div className="text-sm">
           <p className="text-green-100">Questions? We&apos;re here to help.</p>
