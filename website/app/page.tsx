@@ -12,7 +12,6 @@ const programs: ({
   grades?: string;
   description?: string;
   filters: Filter[];
-  accent: string;
 } & ({ href: string; action: string } | { href?: never; action?: never }))[] = [
   {
     title: "FUNdamentals",
@@ -21,13 +20,11 @@ const programs: ({
     filters: ["PK4–Grade 3"],
     href: "/fundamentals",
     action: "View Details",
-    accent: "border-t-green-900",
   },
   {
     title: "Saturday Sports",
     description: "A playful introduction to movement and sports.",
     filters: ["PK3"],
-    accent: "border-t-yellow-600",
   },
   {
     title: "Club Sports",
@@ -35,7 +32,6 @@ const programs: ({
     filters: ["Grades 3–8"],
     href: "/club-sports",
     action: "View Details",
-    accent: "border-t-green-900",
   },
   {
     title: "Leagues",
@@ -43,13 +39,11 @@ const programs: ({
     filters: ["PK4–Grade 3"],
     href: "/leagues",
     action: "View Details",
-    accent: "border-t-yellow-600",
   },
   {
     title: "Summer Camp",
     grades: "Grades PK4–7",
     filters: ["PK4–Grade 3", "Camps"],
-    accent: "border-t-green-900",
   },
 ];
 
@@ -65,22 +59,22 @@ export default function Home() {
     <main id="home" className="min-h-screen bg-white text-slate-800">
       <SiteHeader home />
 
-      <section className="relative overflow-hidden bg-green-950 text-white">
+      <section className="relative overflow-hidden border-b-4 border-yellow-400 bg-gradient-to-r from-green-950 via-green-900 to-green-950 text-white">
         <div aria-hidden="true" className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full border border-white/10 sm:h-[36rem] sm:w-[36rem]" />
         <div aria-hidden="true" className="pointer-events-none absolute -right-16 top-16 h-64 w-64 rounded-full border border-yellow-400/20 sm:h-96 sm:w-96" />
         <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
           <div className="max-w-3xl">
-            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-yellow-300">
-              <span className="h-px w-8 bg-yellow-400" /> Co-ed basketball league
+            <p className="inline-flex items-center rounded bg-yellow-400 px-3 py-1 text-xs font-black uppercase tracking-wide text-green-950">
+              Co-ed basketball league
             </p>
-            <h1 className="mt-5 text-4xl font-black leading-[1.08] tracking-tight sm:text-6xl">
-              Ready to <span className="text-yellow-300">play?</span>
+            <h1 className="mt-5 text-4xl font-black uppercase leading-[1.08] tracking-tight sm:text-6xl">
+              Ready to play?
             </h1>
-            <p className="mt-6 max-w-2xl text-base leading-7 text-green-50 sm:text-lg sm:leading-8">
+            <p className="mt-6 max-w-2xl text-base font-bold leading-7 text-yellow-300 sm:text-lg sm:leading-8">
               Join our co-ed basketball league for grades 1–4.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/leagues" className="inline-flex min-h-12 items-center justify-center rounded-md bg-yellow-400 px-6 py-3 text-sm font-bold text-green-950 transition hover:bg-yellow-300">
+              <Link href="/leagues" className="inline-flex min-h-12 items-center justify-center rounded-md bg-yellow-400 px-6 py-3 text-sm font-black uppercase text-green-950 transition hover:bg-yellow-300">
                 Explore the League <span aria-hidden="true" className="ml-3">→</span>
               </Link>
             </div>
@@ -88,10 +82,10 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="programs" className="scroll-mt-40 px-5 py-16 sm:px-8 sm:py-20">
+      <section id="programs" className="scroll-mt-40 bg-slate-100 px-5 py-16 sm:px-8 sm:py-20">
         <div className="mx-auto max-w-7xl">
-          <div className="max-w-2xl">
-            <h2 className="text-3xl font-black tracking-tight text-green-950 sm:text-4xl">Programs for every student.</h2>
+          <div className="max-w-2xl border-b-2 border-slate-300 pb-4">
+            <h2 className="text-3xl font-black uppercase tracking-tight text-green-950 sm:text-4xl">Programs for every student.</h2>
             <p className="mt-4 leading-7 text-slate-600">From first steps to team play, there&apos;s a place to learn, grow, and have fun.</p>
           </div>
           <div aria-label="Filter programs" className="mt-8 flex flex-wrap gap-2" role="group">
@@ -101,8 +95,8 @@ export default function Home() {
                 type="button"
                 aria-pressed={filter === item}
                 onClick={() => setFilter(filter === item ? null : item)}
-                className={`min-h-11 rounded-full border px-4 py-2 text-sm font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900 ${
-                  filter === item ? "border-yellow-600 bg-yellow-400 text-green-950" : "border-slate-300 bg-white text-green-950 hover:bg-slate-100"
+                className={`min-h-11 rounded border px-4 py-2 text-xs font-extrabold uppercase transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900 ${
+                  filter === item ? "border-green-950 bg-green-950 text-yellow-300" : "border-slate-300 bg-white text-slate-700 hover:border-green-900"
                 }`}
               >
                 {item}
@@ -123,14 +117,14 @@ export default function Home() {
                   )}
                 </div>
               );
-              const cardClass = `flex min-h-28 items-center justify-between gap-4 rounded-xl border border-slate-200 border-t-4 ${program.accent} bg-white p-5 shadow-sm`;
+              const cardClass = "flex min-h-28 items-center justify-between gap-4 rounded-lg border border-slate-300 bg-white p-5";
 
               return program.href ? (
                 <Link
                   key={program.title}
                   href={program.href}
                   aria-label={`${program.action}: ${program.title}`}
-                  className={`${cardClass} group transition hover:border-slate-300 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900`}
+                  className={`${cardClass} group transition hover:border-yellow-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900`}
                 >
                   {content}
                   <span aria-hidden="true" className="text-xl font-bold text-green-800 transition group-hover:translate-x-1">→</span>

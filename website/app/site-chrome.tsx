@@ -2,12 +2,12 @@ import Link from "next/link";
 
 export function SiteHeader({ home = false }: { home?: boolean }) {
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-green-900 shadow-lg">
+    <header className="sticky top-0 z-50 border-b-2 border-yellow-400 bg-green-950 shadow-lg">
         <nav aria-label="Main navigation" className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8">
           <Link href="/" className="flex items-center gap-3 whitespace-nowrap text-white">
             <span className="text-sm font-extrabold tracking-tight sm:text-lg">Little Musketeers Sports</span>
           </Link>
-          <div className="flex w-full items-center gap-4 overflow-x-auto whitespace-nowrap pb-1 text-sm font-semibold text-white sm:gap-6 lg:w-auto lg:pb-0">
+          <div className="flex w-full items-center gap-4 overflow-x-auto whitespace-nowrap pb-1 text-sm font-extrabold uppercase text-white sm:gap-6 lg:w-auto lg:pb-0">
             <a href={home ? "#programs" : "/#programs"} className="hover:text-yellow-300">Programs</a>
             <Link href="/schedules" className="hover:text-yellow-300">Schedule</Link>
             <Link href="/announcements" className="hover:text-yellow-300">Announcements</Link>
@@ -22,7 +22,7 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
 
 export function SiteFooter() {
   return (
-    <footer id="contact" className="scroll-mt-40 bg-green-950 px-5 py-10 text-white sm:px-8">
+    <footer id="contact" className="scroll-mt-40 border-t-2 border-yellow-400 bg-green-950 px-5 py-10 text-white sm:px-8">
       <div className="mx-auto flex max-w-7xl flex-col justify-between gap-6 sm:flex-row sm:items-end">
         <div>
           <p className="text-lg font-extrabold">Little Musketeers Sports</p>
