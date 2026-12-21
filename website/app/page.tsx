@@ -72,7 +72,7 @@ export default function Home() {
       <section className="relative overflow-hidden bg-green-950 text-white">
         <div aria-hidden="true" className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full border border-white/10 sm:h-[36rem] sm:w-[36rem]" />
         <div aria-hidden="true" className="pointer-events-none absolute -right-16 top-16 h-64 w-64 rounded-full border border-yellow-400/20 sm:h-96 sm:w-96" />
-        <div className="relative mx-auto max-w-7xl px-5 pt-16 sm:px-8 sm:pt-24">
+        <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
           <div className="max-w-3xl">
             <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-yellow-300">
               <span className="h-px w-8 bg-yellow-400" /> A foundation for every athlete
@@ -91,14 +91,6 @@ export default function Home() {
                 View Master Schedule
               </Link>
             </div>
-          </div>
-          <div className="mt-16 grid grid-cols-1 divide-y divide-white/15 border-t border-white/15 sm:mt-24 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
-            {["PK3 to Grade 8 Pathway", "Multi-Sport Foundation", "St. Theresa Athletics Led"].map((item, index) => (
-              <div key={item} className="flex items-center gap-4 py-5 sm:px-6 sm:first:pl-0">
-                <span className="text-xs font-bold text-yellow-300">0{index + 1}</span>
-                <span className="text-sm font-bold">{item}</span>
-              </div>
-            ))}
           </div>
         </div>
       </section>
