@@ -43,7 +43,7 @@ const programs: ({
   {
     title: "Summer Camp",
     grades: "Grades PK4–7",
-    filters: ["PK4–3rd Grade", "Camps"],
+    filters: ["Camps"],
   },
 ];
 
@@ -136,7 +136,7 @@ export default function Home() {
         </div>
       </section>
 
-      <SiteFooter />
+      <SiteFooter home />
     </main>
   );
 }
