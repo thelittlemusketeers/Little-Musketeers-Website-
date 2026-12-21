@@ -9,7 +9,8 @@ type Filter = "PK3" | "PK4–Grade 3" | "Grades 3–8" | "Camps";
 // Update program details, links, and filter groups here.
 const programs: ({
   title: string;
-  grades: string;
+  grades?: string;
+  description?: string;
   filters: Filter[];
   accent: string;
 } & ({ href: string; action: string } | { href?: never; action?: never }))[] = [
@@ -23,7 +24,7 @@ const programs: ({
   },
   {
     title: "Saturday Sports",
-    grades: "PK3",
+    description: "A playful introduction to movement and sports.",
     filters: ["PK3"],
     accent: "border-t-yellow-600",
   },
@@ -116,8 +117,11 @@ export default function Home() {
               const content = (
                 <div>
                   <h3 className="text-lg font-black text-green-950">{program.title}</h3>
-                  {!(filter === "PK4–Grade 3" && program.title === "FUNdamentals") && (
+                  {program.grades && !(filter === "PK4–Grade 3" && program.title === "FUNdamentals") && (
                     <p className="mt-1 text-sm font-semibold text-slate-600">{program.grades}</p>
+                  )}
+                  {program.description && (
+                    <p className="mt-1 text-sm text-slate-600">{program.description}</p>
                   )}
                 </div>
               );
