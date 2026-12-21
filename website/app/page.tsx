@@ -52,7 +52,7 @@ const filters: Filter[] = ["PK3", "PK4–3rd Grade", "Grades 3–8", "Camps"];
 export default function Home() {
   const [filter, setFilter] = useState<Filter | null>(null);
   const visiblePrograms = programs.filter(
-    (program) => filter === null || program.filters.includes(filter),
+    (program) => filter !== null && program.filters.includes(filter),
   );
 
   return (
@@ -86,20 +86,23 @@ export default function Home() {
         <div className="mx-auto max-w-7xl">
           <div className="max-w-2xl border-b-2 border-slate-300 pb-4">
             <h2 className="text-3xl font-black uppercase tracking-tight text-green-950 sm:text-4xl">Programs for every student.</h2>
-            <p className="mt-4 leading-7 text-slate-600">From first steps to team play, there&apos;s a place to learn, grow, and have fun.</p>
+            <p className="mt-4 leading-7 text-slate-600">Choose a grade group or explore camps.</p>
           </div>
-          <div aria-label="Filter programs" className="mt-8 flex flex-wrap gap-2" role="group">
+          <div aria-label="Choose a grade group or camps" className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4" role="group">
             {filters.map((item) => (
               <button
                 key={item}
                 type="button"
                 aria-pressed={filter === item}
                 onClick={() => setFilter(filter === item ? null : item)}
-                className={`min-h-11 rounded border px-4 py-2 text-xs font-extrabold uppercase transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900 ${
-                  filter === item ? "border-green-950 bg-green-950 text-yellow-300" : "border-slate-300 bg-white text-slate-700 hover:border-green-900"
+                className={`flex min-h-32 flex-col items-start justify-between rounded-xl border-2 p-5 text-left shadow-sm transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900 ${
+                  filter === item ? "border-green-950 bg-green-950 text-white" : "border-slate-300 bg-white text-green-950 hover:border-green-900"
                 }`}
               >
-                {item}
+                <span className="text-xl font-black">{item}</span>
+                <span className={`text-sm font-bold ${filter === item ? "text-yellow-300" : "text-green-800"}`}>
+                  {item === "Camps" ? "Explore camps" : "Explore programs"} <span aria-hidden="true">→</span>
+                </span>
               </button>
             ))}
           </div>
