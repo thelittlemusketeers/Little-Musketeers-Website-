@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { SiteFooter, SiteHeader } from "./site-chrome";
 
-type Filter = "PK3" | "PK4–Grade 3" | "Club Sports" | "Camps";
+type Filter = "PK3" | "PK4–Grade 3" | "Grades 3–8" | "Camps";
 
 // Update program details, links, and filter groups here.
 const programs: ({
@@ -31,9 +31,8 @@ const programs: ({
   },
   {
     title: "Club Sports",
-    grades: "Grades 3–8",
-    description: "Explore multiple sports on Fridays while building skills, confidence, and teamwork.",
-    filters: ["Club Sports"],
+    description: "Two-hour Friday sports courses packed with skill-building, competitive play, and fun!",
+    filters: ["Grades 3–8"],
     href: "/club-sports",
     action: "View Details",
     accent: "border-t-green-900",
@@ -54,7 +53,7 @@ const programs: ({
   },
 ];
 
-const filters: Filter[] = ["PK3", "PK4–Grade 3", "Club Sports", "Camps"];
+const filters: Filter[] = ["PK3", "PK4–Grade 3", "Grades 3–8", "Camps"];
 
 export default function Home() {
   const [filter, setFilter] = useState<Filter | null>(null);
