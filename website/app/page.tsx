@@ -72,20 +72,17 @@ export default function Home() {
         <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
           <div className="max-w-3xl">
             <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-yellow-300">
-              <span className="h-px w-8 bg-yellow-400" /> A foundation for every athlete
+              <span className="h-px w-8 bg-yellow-400" /> Co-ed basketball league
             </p>
             <h1 className="mt-5 text-4xl font-black leading-[1.08] tracking-tight sm:text-6xl">
-              Find Your Game.<br /><span className="text-yellow-300">Build Your Skills.</span>
+              Ready to <span className="text-yellow-300">play?</span>
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-7 text-green-50 sm:text-lg sm:leading-8">
-              Open to every student from PK3 through Grade 8, Little Musketeers delivers high-energy, multi-sport training centered on real fundamentals, teamwork, and sportsmanship. Whether your child is stepping onto the field for the first time or sharpening their competitive edge, every session builds confident athletes and great teammates.
+              Join our co-ed basketball league for grades 1–4.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/announcements" className="inline-flex min-h-12 items-center justify-center rounded-md bg-yellow-400 px-6 py-3 text-sm font-bold text-green-950 transition hover:bg-yellow-300">
-                Announcements <span aria-hidden="true" className="ml-3">→</span>
-              </Link>
-              <Link href="/schedules" className="inline-flex min-h-12 items-center justify-center rounded-md border border-white/50 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10">
-                View Schedule
+              <Link href="/leagues" className="inline-flex min-h-12 items-center justify-center rounded-md bg-yellow-400 px-6 py-3 text-sm font-bold text-green-950 transition hover:bg-yellow-300">
+                Explore the League <span aria-hidden="true" className="ml-3">→</span>
               </Link>
             </div>
           </div>
