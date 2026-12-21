@@ -7,14 +7,12 @@ import { SiteFooter, SiteHeader } from "./site-chrome";
 type Filter = "PK3" | "PK4–Grade 3" | "Grades 3–8" | "Camps";
 
 // Update program details, links, and filter groups here.
-const programs: {
+const programs: ({
   title: string;
   grades: string;
   filters: Filter[];
-  href: string;
-  action: string;
   accent: string;
-}[] = [
+} & ({ href: string; action: string } | { href?: never; action?: never }))[] = [
   {
     title: "FUNdamentals",
     grades: "Grades PK3–8 / All Grades",
@@ -51,8 +49,6 @@ const programs: {
     title: "Summer Camp",
     grades: "Grades PK4–7",
     filters: ["PK4–Grade 3", "Grades 3–8", "Camps"],
-    href: "mailto:VariableYSports@Gmail.com?subject=Summer%20Camp%20Interest%20List&body=Please%20add%20me%20to%20the%20Summer%20Camp%20interest%20list.",
-    action: "Join the Interest List",
     accent: "border-t-green-900",
   },
 ];
@@ -118,23 +114,32 @@ export default function Home() {
           </div>
           <p className="mt-2 text-sm text-slate-600">Select a filter again to clear it.</p>
           <div className="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {visiblePrograms.map((program) => (
-              <Link
-                key={program.title}
-                href={program.href}
-                aria-label={`${program.action}: ${program.title}`}
-                className={`group flex min-h-28 items-center justify-between gap-4 rounded-xl border border-slate-200 border-t-4 ${program.accent} bg-white p-5 shadow-sm transition hover:border-slate-300 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900`}
-              >
+            {visiblePrograms.map((program) => {
+              const content = (
                 <div>
                   <h3 className="text-lg font-black text-green-950">{program.title}</h3>
                   <p className="mt-1 text-sm font-semibold text-slate-600">{program.grades}</p>
-                  {program.href.startsWith("mailto:") && (
+                  {program.href?.startsWith("mailto:") && (
                     <p className="mt-1 text-xs text-slate-600">Email interest list</p>
                   )}
                 </div>
-                <span aria-hidden="true" className="text-xl font-bold text-green-800 transition group-hover:translate-x-1">→</span>
-              </Link>
-            ))}
+              );
+              const cardClass = `flex min-h-28 items-center justify-between gap-4 rounded-xl border border-slate-200 border-t-4 ${program.accent} bg-white p-5 shadow-sm`;
+
+              return program.href ? (
+                <Link
+                  key={program.title}
+                  href={program.href}
+                  aria-label={`${program.action}: ${program.title}`}
+                  className={`${cardClass} group transition hover:border-slate-300 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900`}
+                >
+                  {content}
+                  <span aria-hidden="true" className="text-xl font-bold text-green-800 transition group-hover:translate-x-1">→</span>
+                </Link>
+              ) : (
+                <div key={program.title} className={cardClass}>{content}</div>
+              );
+            })}
           </div>
         </div>
       </section>
