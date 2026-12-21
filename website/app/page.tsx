@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { SiteFooter, SiteHeader } from "./site-chrome";
 
-type Filter = "PK3" | "PK4–Grade 3" | "Grades 3–8" | "Camps";
+type Filter = "PK3" | "PK4–Grade 3" | "Club Sports" | "Camps";
 
 // Update program details, links, and filter groups here.
 const programs: ({
@@ -18,7 +18,7 @@ const programs: ({
     title: "FUNdamentals",
     grades: "PK4–Grade 3",
     description: "Build skills, confidence, and a love of sports through fun, active play.",
-    filters: ["PK4–Grade 3", "Grades 3–8"],
+    filters: ["PK4–Grade 3"],
     href: "/fundamentals",
     action: "View Details",
     accent: "border-t-green-900",
@@ -32,7 +32,8 @@ const programs: ({
   {
     title: "Club Sports",
     grades: "Grades 3–8",
-    filters: ["Grades 3–8"],
+    description: "Explore multiple sports on Fridays while building skills, confidence, and teamwork.",
+    filters: ["Club Sports"],
     href: "/club-sports",
     action: "View Details",
     accent: "border-t-green-900",
@@ -40,7 +41,7 @@ const programs: ({
   {
     title: "Leagues",
     grades: "See league details",
-    filters: ["PK4–Grade 3", "Grades 3–8"],
+    filters: ["PK4–Grade 3"],
     href: "/leagues",
     action: "View Details",
     accent: "border-t-yellow-600",
@@ -48,12 +49,12 @@ const programs: ({
   {
     title: "Summer Camp",
     grades: "Grades PK4–7",
-    filters: ["PK4–Grade 3", "Grades 3–8", "Camps"],
+    filters: ["PK4–Grade 3", "Camps"],
     accent: "border-t-green-900",
   },
 ];
 
-const filters: Filter[] = ["PK3", "PK4–Grade 3", "Grades 3–8", "Camps"];
+const filters: Filter[] = ["PK3", "PK4–Grade 3", "Club Sports", "Camps"];
 
 export default function Home() {
   const [filter, setFilter] = useState<Filter | null>(null);
