@@ -47,7 +47,7 @@ const announcements = [
     details: [
       <><strong>Season:</strong> 8 Saturday sessions, including training camp and games</>,
       <><strong>Session Times:</strong> 9:00 AM (Grades 1 &amp; 2) | 10:00 AM (Grades 3 &amp; 4)</>,
-      <><strong>Program Fee:</strong> $175 — Pay online via Square (or Check payable to Variable Y Sports)</>,
+      <><strong>Program Fee:</strong> $175 — Pay online via Square</>,
     ],
     href: "/leagues",
     action: "View Full League Details & Register",
