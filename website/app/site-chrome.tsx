@@ -2,18 +2,9 @@ import Link from "next/link";
 
 export function SiteHeader({ home = false }: { home?: boolean }) {
   return (
-    <>
-      <div className="bg-green-950 px-5 py-2 text-center text-[11px] font-semibold tracking-wide text-white sm:text-xs">
-        <span className="text-yellow-300">WEEKLY SCHEDULE</span>
-        {" · "}Check announcements for updates{" · "}
-        <a href="mailto:VariableYSports@Gmail.com" className="underline underline-offset-2">
-          Questions? VariableYSports@Gmail.com
-        </a>
-      </div>
-      <header className="sticky top-0 z-50 border-b border-white/10 bg-green-900 shadow-lg">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-green-900 shadow-lg">
         <nav aria-label="Main navigation" className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8">
           <Link href="/" className="flex items-center gap-3 whitespace-nowrap text-white">
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border-2 border-yellow-400 text-sm font-black tracking-tight text-yellow-300">LM</span>
             <span className="text-sm font-extrabold tracking-tight sm:text-lg">Little Musketeers Sports</span>
           </Link>
           <div className="flex w-full items-center gap-4 overflow-x-auto whitespace-nowrap pb-1 text-sm font-semibold text-white sm:gap-6 lg:w-auto lg:pb-0">
@@ -25,8 +16,7 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
             </a>
           </div>
         </nav>
-      </header>
-    </>
+    </header>
   );
 }
 

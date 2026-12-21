@@ -65,12 +65,6 @@ const programs: {
 
 const filters: Filter[] = ["All", "PK3", "PK4–Grade 3", "Grades 3–8", "Camps"];
 
-const announcements = [
-  { label: "CLUB SPORTS", title: "Friday Sports Club", detail: "Volleyball and flag football sessions for grades 3–8." },
-  { label: "FUNDAMENTALS", title: "Weekday skill-building", detail: "Explore soccer, track & field, volleyball, and flag football." },
-  { label: "LEAGUES", title: "Saturday basketball", detail: "Co-ed basketball for grades 1–4." },
-];
-
 export default function Home() {
   const [filter, setFilter] = useState<Filter>("All");
   const visiblePrograms = programs.filter(
@@ -151,38 +145,6 @@ export default function Home() {
                 </div>
               </article>
             ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-slate-50 px-5 py-16 sm:px-8 sm:py-20">
-        <div className="mx-auto max-w-7xl">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-green-800">For our families</p>
-          <h2 className="mt-2 text-3xl font-black tracking-tight text-green-950 sm:text-4xl">The Parent Hub</h2>
-          <div className="mt-8 grid gap-5 lg:grid-cols-2">
-            <article className="rounded-xl border border-slate-200 border-t-4 border-t-yellow-600 bg-white p-7 sm:p-8">
-              <p className="text-xs font-bold uppercase tracking-widest text-green-800">A note to our community</p>
-              <h3 className="mt-3 text-2xl font-black text-green-950">Welcome from the Athletic Director</h3>
-              <p className="mt-4 leading-7 text-slate-600">
-                Welcome to Little Musketeers Sports, where young athletes can discover new games, develop their skills, and build friendships. We believe great teammates are made through encouragement, teamwork, and the joy of playing together.
-              </p>
-              <p className="mt-5 text-sm font-bold text-green-900">Little Musketeers Athletics</p>
-            </article>
-            <article className="rounded-xl border border-slate-200 bg-white p-7 sm:p-8">
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <h3 className="text-2xl font-black text-green-950">Announcements &amp; Updates</h3>
-                <Link href="/announcements" className="text-sm font-bold text-green-900 underline decoration-yellow-600 decoration-2 underline-offset-4">View all →</Link>
-              </div>
-              <div className="mt-4 divide-y divide-slate-200">
-                {announcements.map((item) => (
-                  <div key={item.title} className="py-4">
-                    <p className="text-[10px] font-bold tracking-widest text-green-800">{item.label}</p>
-                    <h4 className="mt-1 font-bold text-green-950">{item.title}</h4>
-                    <p className="mt-1 text-sm text-slate-600">{item.detail}</p>
-                  </div>
-                ))}
-              </div>
-            </article>
           </div>
         </div>
       </section>
