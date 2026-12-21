@@ -17,6 +17,7 @@ const programs: ({
   {
     title: "FUNdamentals",
     grades: "PK4–Grade 3",
+    description: "Build skills, confidence, and a love of sports through fun, active play.",
     filters: ["PK4–Grade 3", "Grades 3–8"],
     href: "/fundamentals",
     action: "View Details",
