@@ -15,7 +15,7 @@ const programs: ({
 } & ({ href: string; action: string } | { href?: never; action?: never }))[] = [
   {
     title: "FUNdamentals",
-    grades: "Grades PK3–8 / All Grades",
+    grades: "PK3, PK4 & Grades K–8 / All Grades",
     filters: ["PK3", "PK4–Grade 3", "Grades 3–8"],
     href: "/fundamentals",
     action: "View Details",
