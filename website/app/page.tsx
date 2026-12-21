@@ -101,7 +101,7 @@ export default function Home() {
               >
                 <span className="text-xl font-black">{item}</span>
                 <span className={`text-sm font-bold ${filter === item ? "text-yellow-300" : "text-green-800"}`}>
-                  {item === "Camps" ? "Explore camps" : "Explore programs"} <span aria-hidden="true">→</span>
+                  {item === "Camps" && "Explore camps"} <span aria-hidden="true">→</span>
                 </span>
               </button>
             ))}
