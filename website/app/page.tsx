@@ -136,7 +136,7 @@ export default function Home() {
         </div>
       </section>
 
-      <SiteFooter home />
+      <SiteFooter />
     </main>
   );
 }
