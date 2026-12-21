@@ -96,9 +96,9 @@ export default function Home() {
               Open to every student from PK3 through Grade 8, Little Musketeers delivers high-energy, multi-sport training centered on real fundamentals, teamwork, and sportsmanship. Whether your child is stepping onto the field for the first time or sharpening their competitive edge, every session builds confident athletes and great teammates.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="#programs" className="inline-flex min-h-12 items-center justify-center rounded-md bg-yellow-400 px-6 py-3 text-sm font-bold text-green-950 transition hover:bg-yellow-300">
-                Explore Programs <span aria-hidden="true" className="ml-3">→</span>
-              </a>
+              <Link href="/announcements" className="inline-flex min-h-12 items-center justify-center rounded-md bg-yellow-400 px-6 py-3 text-sm font-bold text-green-950 transition hover:bg-yellow-300">
+                Announcements <span aria-hidden="true" className="ml-3">→</span>
+              </Link>
               <Link href="/schedules" className="inline-flex min-h-12 items-center justify-center rounded-md border border-white/50 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10">
                 View Master Schedule
               </Link>
