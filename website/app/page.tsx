@@ -6,11 +6,10 @@ import { SiteFooter, SiteHeader } from "./site-chrome";
 
 type Filter = "All" | "PK3" | "PK4–Grade 3" | "Grades 3–8" | "Camps";
 
-// Update program descriptions and filter groups here.
+// Update program links and filter groups here.
 const programs: {
   title: string;
   grades: string;
-  description: string;
   filters: Filter[];
   href: string;
   action: string;
@@ -19,7 +18,6 @@ const programs: {
   {
     title: "FUNdamentals",
     grades: "Grades PK3–8 / All Grades",
-    description: "Build core skills and confidence through playful, purposeful sports.",
     filters: ["PK3", "PK4–Grade 3", "Grades 3–8"],
     href: "/fundamentals",
     action: "View Details",
@@ -28,7 +26,6 @@ const programs: {
   {
     title: "Saturday Sports",
     grades: "PK3",
-    description: "A welcoming introduction to movement and play. Dates coming soon.",
     filters: ["PK3"],
     href: "mailto:VariableYSports@Gmail.com?subject=Saturday%20Sports%20Interest%20List&body=Please%20add%20me%20to%20the%20Saturday%20Sports%20interest%20list.",
     action: "Join the Interest List",
@@ -37,7 +34,6 @@ const programs: {
   {
     title: "Club Sports",
     grades: "Grades 3–8",
-    description: "Multi-sport sessions, friendly competitions, and games.",
     filters: ["Grades 3–8"],
     href: "/club-sports",
     action: "View Details",
@@ -46,7 +42,6 @@ const programs: {
   {
     title: "Leagues",
     grades: "All Ages",
-    description: "Organized team play for different ages and skill levels.",
     filters: ["PK3", "PK4–Grade 3", "Grades 3–8"],
     href: "/leagues",
     action: "View Details",
@@ -55,7 +50,6 @@ const programs: {
   {
     title: "Summer Camp",
     grades: "Grades PK4–7",
-    description: "Seasonal camp sessions, games, and summer fun.",
     filters: ["PK4–Grade 3", "Grades 3–8", "Camps"],
     href: "mailto:VariableYSports@Gmail.com?subject=Summer%20Camp%20Interest%20List&body=Please%20add%20me%20to%20the%20Summer%20Camp%20interest%20list.",
     action: "Join the Interest List",
@@ -126,24 +120,27 @@ export default function Home() {
                   filter === item ? "border-yellow-600 bg-yellow-400 text-green-950" : "border-slate-300 bg-white text-green-950 hover:bg-slate-100"
                 }`}
               >
-                {item}
+                {item === "All" ? "All Programs" : item}
               </button>
             ))}
           </div>
           <div className="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {visiblePrograms.map((program) => (
-              <article key={program.title} className={`flex flex-col rounded-xl border border-slate-200 border-t-4 ${program.accent} bg-white p-6 shadow-sm`}>
+              <Link
+                key={program.title}
+                href={program.href}
+                aria-label={`${program.action}: ${program.title}`}
+                className={`group flex min-h-28 items-center justify-between gap-4 rounded-xl border border-slate-200 border-t-4 ${program.accent} bg-white p-5 shadow-sm transition hover:border-slate-300 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900`}
+              >
                 <div>
-                  <span className="rounded-full bg-green-950 px-3 py-1 text-xs font-bold text-white">{program.grades}</span>
+                  <h3 className="text-lg font-black text-green-950">{program.title}</h3>
+                  <p className="mt-1 text-sm font-semibold text-slate-600">{program.grades}</p>
+                  {program.href.startsWith("mailto:") && (
+                    <p className="mt-1 text-xs text-slate-600">Email interest list</p>
+                  )}
                 </div>
-                <h3 className="mt-5 text-xl font-black text-green-950">{program.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-slate-600">{program.description}</p>
-                <div className="mt-auto pt-6">
-                  <Link href={program.href} className="flex min-h-11 w-full items-center justify-center rounded-md bg-yellow-400 px-4 py-3 text-sm font-bold text-green-950 transition hover:bg-yellow-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-900">
-                    {program.action} <span aria-hidden="true" className="ml-2">→</span>
-                  </Link>
-                </div>
-              </article>
+                <span aria-hidden="true" className="text-xl font-bold text-green-800 transition group-hover:translate-x-1">→</span>
+              </Link>
             ))}
           </div>
         </div>
