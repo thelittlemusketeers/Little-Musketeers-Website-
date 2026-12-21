@@ -91,7 +91,7 @@ export default function Home() {
       <section id="programs" className="scroll-mt-40 px-5 py-16 sm:px-8 sm:py-20">
         <div className="mx-auto max-w-7xl">
           <div className="max-w-2xl">
-            <h2 className="text-3xl font-black tracking-tight text-green-950 sm:text-4xl">Programs for every athlete.</h2>
+            <h2 className="text-3xl font-black tracking-tight text-green-950 sm:text-4xl">Programs for every student.</h2>
             <p className="mt-4 leading-7 text-slate-600">From first steps to team play, there&apos;s a place to learn, grow, and have fun.</p>
           </div>
           <div aria-label="Filter programs" className="mt-8 flex flex-wrap gap-2" role="group">
